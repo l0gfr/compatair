@@ -1,6 +1,7 @@
 import { EventEmitter } from 'node:events';
 import { describe, expect, it } from 'vitest';
 import { sourceUrl, sourceInventory, sourceCheckSelection, requestSource, followSource, checkSource, annotateKnownSourceFailure, healthSummary, sourceHealthSummaryMarkdown } from './source-link-health.mjs';
+import { sourceHealthOutcome } from '../source-health-outcome.mjs';
 
 describe('source link health', () => {
 	it('limits diagnostics to one exact inventory URL and labels partial success', () => {
@@ -91,6 +92,26 @@ describe('source link health', () => {
 		expect(healthSummary([{ state: 'unverified' }])).toMatchObject({ anomalies: 0, auditUnavailable: true });
 		expect(healthSummary([{ state: 'broken' }, { state: 'unsafe' }]).anomalies).toBe(2);
 		expect(healthSummary([]).auditUnavailable).toBe(true);
+	});
+	it('reports observed link anomalies without treating a complete monitoring run as an outage', () => {
+		const results = [{ state: 'reachable' }, { state: 'broken' }, { state: 'unavailable' }, { state: 'reachable', recovered: true }];
+		const report = { scope: { kind: 'inventory' }, sourceRevision: 'a'.repeat(40), sourceWorkingTreeDirty: false, summary: healthSummary(results) };
+		expect(sourceHealthOutcome(report, { monitor: true, expectedRevision: report.sourceRevision })).toEqual({ status: 'warning', reason: 'source-anomalies' });
+		expect(sourceHealthOutcome(report)).toEqual({ status: 'failure', reason: 'source-anomalies' });
+		expect(sourceHealthOutcome({ ...report, summary: healthSummary([{ state: 'reachable' }]) }, { monitor: true })).toEqual({ status: 'success' });
+		expect(report.summary).toMatchObject({ checked: 4, broken: 1, unavailable: 1, recovered: 1, anomalies: 3 });
+	});
+	it('fails monitoring on policy violations, missing coverage or incorrect provenance', () => {
+		const scope = { kind: 'inventory' };
+		const report = { scope, sourceRevision: 'a'.repeat(40), sourceWorkingTreeDirty: false, summary: healthSummary([{ state: 'reachable' }]) };
+		const options = { monitor: true, expectedRevision: report.sourceRevision };
+		expect(sourceHealthOutcome({ ...report, summary: healthSummary([{ state: 'reachable' }, { state: 'unsafe' }]) }, options)).toEqual({ status: 'failure', reason: 'destination-unsafe' });
+		for (const results of [[], [{ state: 'unverified' }], [{ state: 'broken' }, { state: 'unavailable' }]]) {
+			expect(sourceHealthOutcome({ ...report, summary: healthSummary(results) }, options)).toEqual({ status: 'failure', reason: 'audit-unavailable' });
+		}
+		for (const change of [{ scope: { kind: 'single-url' } }, { sourceWorkingTreeDirty: true }, { sourceRevision: 'b'.repeat(40) }]) {
+			expect(sourceHealthOutcome({ ...report, ...change }, options)).toEqual({ status: 'failure', reason: 'inventory-provenance' });
+		}
 	});
 	it('keeps a recently reviewed historical 404 visible while alerting only on a change', () => {
 		const url = 'https://example.com/archived.pdf';

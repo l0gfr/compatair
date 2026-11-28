@@ -22,7 +22,9 @@ Le contrôle vérifie l’accessibilité HTTP, pas la permanence du contenu : un
 
 ## Signalement des anomalies
 
-Une anomalie confirmée provoque l’échec du contrôle GitHub et conserve `source-health-report.json` comme artefact pendant 30 jours, avec URL, statut, version de l’inventaire et références concernées. Aucun message de succès, courriel, commentaire ou issue n’est créé par ces workflows. Les préférences personnelles de notification GitHub restent distinctes des contrôles du dépôt.
+Le workflow conserve le rapport JSON complet de chaque inventaire pendant 30 jours, avec URL, statut, version de l’inventaire et références concernées. Les erreurs HTTP individuelles et les rétablissements à examiner figurent dans le résumé et déclenchent un avertissement GitHub, y compris lorsqu’ils sont nouveaux. Chaque source concernée reste à examiner avant une admission SEO.
+
+Le job échoue si l’inventaire ne contient aucune source accessible, si une destination est refusée par les contrôles réseau, si la provenance du rapport est incohérente ou si une étape échoue. L’enregistrement du rapport est obligatoire à l’issue d’un contrôle réussi. La commande locale `pnpm sources:check` et le diagnostic d’une URL restent stricts : une anomalie entraîne un code de sortie non nul. Le workflow utilise `pnpm sources:check --monitor` pour l’inventaire complet. Aucun courriel, commentaire ou ticket n’est envoyé par le workflow.
 
 Une erreur historique explicitement documentée dans `source-availability.ts`, avec date, statut GET 404 et empreinte d’une copie conservée, reste visible dans le compteur des liens cassés. La même URL répondant encore exactement 404 peut être reconnue pendant 30 jours sans répéter l’alerte. Elle est toujours interrogée. Un autre statut, une autre URL finale, un problème de sécurité ou l’expiration de cette période produit une nouvelle anomalie ; un rétablissement HTTP est aussi signalé pour faire réexaminer l’avertissement public. Aucune valeur technique ni preuve historique n’est réécrite par ce mécanisme.
 

@@ -205,7 +205,7 @@ describe('release boundary policy', () => {
 		expect(securityWorkflow).toContain('workflow_dispatch:');
 	});
 
-	it('guards source history before merging and reports source anomalies without success messages', () => {
+	it('guards source history before merging and always retains completed source reports', () => {
 		const ci = readFileSync(new URL('../.github/workflows/ci.yml', import.meta.url), 'utf8');
 		const health = readFileSync(new URL('../.github/workflows/source-health.yml', import.meta.url), 'utf8');
 		expect(ci).toContain('PR_BASE_SHA: ${{ github.event.pull_request.base.sha }}');
@@ -214,7 +214,9 @@ describe('release boundary policy', () => {
 		expect(health).toContain("cron: '17 6 * * 1'");
 		expect(health).toContain('contents: read');
 		expect(parseDocument(health).toJS().on.push.paths).toContain('docs/editorial/**');
-		expect(health).toContain("failure() && hashFiles('source-health-report.json') != ''");
+		const report = parseDocument(health).toJS().jobs.sources.steps.find((step: { name: string }) => step.name === 'Save source audit evidence');
+		expect(report.if).toContain("!cancelled() && (steps.source_check.outcome == 'success' || hashFiles('source-health-report.json') != '')");
+		expect(report.with).toMatchObject({ path: 'source-health-report.json', 'if-no-files-found': 'error', 'retention-days': 30 });
 		expect(health).not.toContain('secrets.');
 	});
 
@@ -229,7 +231,7 @@ describe('release boundary policy', () => {
 		expect(setup.id).toBe('node');
 		expect(job.steps.some((step: { uses?: string }) => step.uses?.startsWith('actions/cache/restore@'))).toBe(false);
 		expect(job.steps.some((step: { uses?: string }) => step.uses?.startsWith('actions/cache/save@'))).toBe(false);
-		for (const command of ['pnpm catalog:check', 'pnpm audit:editorial', 'pnpm test', 'pnpm sources:check']) {
+		for (const command of ['pnpm catalog:check', 'pnpm audit:editorial', 'pnpm test', 'pnpm sources:check --monitor']) {
 			const step = job.steps.find((candidate: { run?: string }) => candidate.run?.split('\n').map(line => line.trim()).includes(command));
 			expect(step).toBeDefined();
 			expect(step.if).toBeUndefined();
@@ -239,6 +241,7 @@ describe('release boundary policy', () => {
 		expect(checker).toContain('collectVersionedSourceInventory');
 		expect(checker).not.toContain('dist/');
 		const diagnostic = job.steps.find((step: { name: string }) => step.name === 'Check external sources and purchase links');
+		expect(diagnostic.id).toBe('source_check');
 		expect(diagnostic.env.SOURCE_CHECK_URL).toBe('${{ inputs.source_url }}');
 		expect(diagnostic.run).toContain('pnpm sources:check --url "$SOURCE_CHECK_URL"');
 		expect(diagnostic.run).not.toContain('${{');
