@@ -138349,6 +138349,2078 @@
           "sha256": "4b7031e1241ee0eb55670ad65be51632de7889cb438621ac6a654be274ff665d"
         }
       ]
+    },
+    {
+      "path": "/outils-pneumatiques/burineur-kuani-ki-4727-r/",
+      "contentHash": "7086207b63f056682bdb217041c5bde3b46b00a55691a39096e6e6987d718ed5",
+      "neighbors": [
+        "/outils-pneumatiques/burineur-kuani-ki-4728-r/"
+      ],
+      "contextHash": "990b39b203b0dad93b11f1d754ca74ad988f6d83b0141770f49f8e46fe910bd2",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue KUANI p. 69, KI-4727-R à emmanchement rond et échappement avant : 2 500 coups/min, course 75 mm, 395 mm et 7 kg. Le KI-4728-R a une course de 90 mm et 2 300 coups/min. La course et la cadence distinguent les usages d'enlèvement. Les 283 L/min sont moyens, sans pression de mesure appariée.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.kuani.com/TW/ImgKuani/%E7%B6%9C%E5%90%88%E5%9E%8B%E9%8C%84%20202310-001-R2-2503%20%E5%A3%93%E7%B8%AE.pdf#page=69",
+          "sha256": "569aacfbb59d7f84482da0eff26f47c6a89293c02b85c46fc33d30338b0a6bba"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/cle-a-chocs-kuani-ki-1221a/",
+      "contentHash": "8bd838e2d8c9b3aac2de489b512e33d8cdc555a5fed09b93c9856f8b13b2e062",
+      "neighbors": [
+        "/outils-pneumatiques/cle-a-chocs-kuani-ki-1221/",
+        "/outils-pneumatiques/cle-a-chocs-kuani-ki-1321/"
+      ],
+      "contextHash": "5300822102649738345c5e9489cf101d4faf96c7026bb9e171eb9b87f7695f33",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue KUANI p. 17, KI-1221A papillon compact à carré 1/4 pouce, 10 000 tr/min à vide, 140 mm, maximum de 108 Nm à 5 secondes. Le KI-1221 affiche 12 000 tr/min avec le même maximum, et le KI-1321 passe au carré 3/8 pouce. Comparer la sortie et la vitesse sans déduire un gain de serrage. Les 57 L/min sont moyens, sans pression de mesure appariée.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.kuani.com/TW/ImgKuani/%E7%B6%9C%E5%90%88%E5%9E%8B%E9%8C%84%20202310-001-R2-2503%20%E5%A3%93%E7%B8%AE.pdf#page=17",
+          "sha256": "569aacfbb59d7f84482da0eff26f47c6a89293c02b85c46fc33d30338b0a6bba"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/cle-a-cliquet-kuani-ki-2223/",
+      "contentHash": "d0564c2e1c592b0b4eefc914b8f1cdbffb6f0eebdd4271077f2646396d5fb8cd",
+      "neighbors": [
+        "/outils-pneumatiques/cle-a-cliquet-kuani-ki-2224/",
+        "/outils-pneumatiques/cle-a-cliquet-kuani-ki-2227/"
+      ],
+      "contextHash": "01152978c09d8e3ccdc9acc37fc810c2fe67fff6ff323e0b0f759c46a38e2902",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue KUANI p. 26, KI-2223 à carré 1/4 pouce, 700 tr/min à vide, maximum de 68 Nm et longueur de 164 mm. Le KI-2224 à même vitesse mesure 190 mm et donne 61 Nm. Le KI-2227 descend à 250 tr/min et 27 Nm. Les différences portent sur la portée et la cadence. Les 88 L/min sont moyens, sans pression de mesure appariée.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.kuani.com/TW/ImgKuani/%E7%B6%9C%E5%90%88%E5%9E%8B%E9%8C%84%20202310-001-R2-2503%20%E5%A3%93%E7%B8%AE.pdf#page=26",
+          "sha256": "569aacfbb59d7f84482da0eff26f47c6a89293c02b85c46fc33d30338b0a6bba"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/derouilleur-a-aiguilles-kuani-ki-4722-p/",
+      "contentHash": "01448318cd80b0bd5779fd8f61de2539b114a8fc6f2bd222e3346a35a8f01e08",
+      "neighbors": [
+        "/outils-pneumatiques/derouilleur-a-aiguilles-kuani-ki-4724-p/",
+        "/outils-pneumatiques/derouilleur-a-aiguilles-kuani-ki-4725-p/"
+      ],
+      "contextHash": "a01575de663dddb4d54c532a98251ac2c5f075fb99be449d416bbacc37b74065",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue KUANI p. 65, KI-4722-P à 19 aiguilles de 3 × 180 mm, 3 700 coups/min, course 33 mm. Les KI-4724-P et KI-4725-P montent à 23 ou 28 aiguilles et raccourcissent la course à 27 ou 28 mm. Le choix du faisceau est propre à la référence. Les 283 L/min sont moyens, sans pression de mesure appariée.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.kuani.com/TW/ImgKuani/%E7%B6%9C%E5%90%88%E5%9E%8B%E9%8C%84%20202310-001-R2-2503%20%E5%A3%93%E7%B8%AE.pdf#page=65",
+          "sha256": "569aacfbb59d7f84482da0eff26f47c6a89293c02b85c46fc33d30338b0a6bba"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/fouloir-kuani-ki-4795a/",
+      "contentHash": "17eeef19a2f1516e9d1a25bbd568617e8d445804adb3709a11c961b56a400814",
+      "neighbors": [
+        "/outils-pneumatiques/fouloir-kuani-ki-4793a/",
+        "/outils-pneumatiques/fouloir-kuani-ki-4794a/"
+      ],
+      "contextHash": "5f323dffd23d392d27a525309538aaa13bdd70be66d636227481f9cbac94c606",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue KUANI p. 68, KI-4795A avec course de 123 mm, 800 coups/min et longueur de 500 à 660 mm. Comparer aux 85 mm et 1 000 coups/min du KI-4794A et aux 58 mm et 1 500 coups/min du KI-4793A. Le débattement et la portée distinguent ces fouloirs. Les 700 L/min sont moyens, sans pression de mesure appariée.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.kuani.com/TW/ImgKuani/%E7%B6%9C%E5%90%88%E5%9E%8B%E9%8C%84%20202310-001-R2-2503%20%E5%A3%93%E7%B8%AE.pdf#page=68",
+          "sha256": "569aacfbb59d7f84482da0eff26f47c6a89293c02b85c46fc33d30338b0a6bba"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/meuleuse-kuani-ki-6216-6l/",
+      "contentHash": "3f170900addcc03d4d27cfe2866839b08c20b107ba0f56a22501bdd685df080b",
+      "neighbors": [
+        "/outils-pneumatiques/meuleuse-kuani-ki-6216/",
+        "/outils-pneumatiques/meuleuse-kuani-ki-6216a-6l/"
+      ],
+      "contextHash": "8ce5353313df286b576782bc4f12799983cf7ef6879aca3e7bc812e5f3be9035",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue KUANI p. 85, KI-6216-6L à pince de 6 mm, 20 000 tr/min à vide, corps de 370 mm, 2 kg. Le KI-6216 de même vitesse mesure 220 mm, le 6216A-6L pèse 1,60 kg à même longueur. L'accès et la masse sont à comparer pour choisir la version. Les 139 L/min sont moyens, sans pression de mesure appariée.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.kuani.com/TW/ImgKuani/%E7%B6%9C%E5%90%88%E5%9E%8B%E9%8C%84%20202310-001-R2-2503%20%E5%A3%93%E7%B8%AE.pdf#page=85",
+          "sha256": "569aacfbb59d7f84482da0eff26f47c6a89293c02b85c46fc33d30338b0a6bba"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/perceuse-kuani-ki-5007/",
+      "contentHash": "d509298e9b345cb0806db914dc928d0fe975be781ffdc55f1d3153f323082090",
+      "neighbors": [
+        "/outils-pneumatiques/perceuse-kuani-ki-5002/",
+        "/outils-pneumatiques/perceuse-kuani-ki-5003/"
+      ],
+      "contextHash": "bacc957e2d10505121e2f0f80667c757b7b04046a83cfd100326e5e8a5538b04",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue KUANI p. 73 : la perceuse de dépointage KI-5007 reçoit un embout de 8 mm et son porte-embout de 8 mm, tourne à 1 800 tr/min et mesure 293 mm. Le KI-5003 accepte un embout de 6,5 mm à la même vitesse, le KI-5002 annonce 1 400 tr/min. La capacité de l'embout distingue le choix, sans confondre embout et porte-embout. Les 110 L/min sont moyens, sans pression appariée.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.kuani.com/TW/ImgKuani/%E7%B6%9C%E5%90%88%E5%9E%8B%E9%8C%84%20202310-001-R2-2503%20%E5%A3%93%E7%B8%AE.pdf#page=73",
+          "sha256": "569aacfbb59d7f84482da0eff26f47c6a89293c02b85c46fc33d30338b0a6bba"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/ponceuse-bande-kuani-ki-6411-x1l/",
+      "contentHash": "410addba36f94b1fdb132415dcb78af102bf01554955acf251f86dbea1ec452c",
+      "neighbors": [
+        "/outils-pneumatiques/ponceuse-bande-kuani-ki-6412a/",
+        "/outils-pneumatiques/ponceuse-bande-kuani-ki-6413/"
+      ],
+      "contextHash": "858a4e9c1e9317f8fc2f4aac1f947b954455d448fb12e8b17559b6b78e027c8a",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue KUANI p. 80, KI-6411-X1L : bande 10 × 330 mm, 18 000 tr/min à vide, longueur de 305 mm, 0,80 kg. Les KI-6413 et KI-6412A utilisent des bandes 20 × 457 et 60 × 260 mm. Cette distinction détermine les consommables et l'accès. Les 57 L/min sont moyens, sans pression de mesure appariée.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.kuani.com/TW/ImgKuani/%E7%B6%9C%E5%90%88%E5%9E%8B%E9%8C%84%20202310-001-R2-2503%20%E5%A3%93%E7%B8%AE.pdf#page=80",
+          "sha256": "569aacfbb59d7f84482da0eff26f47c6a89293c02b85c46fc33d30338b0a6bba"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/scie-kuani-ki-4835b/",
+      "contentHash": "d322d6d588366973506229b5b1ff616fc6a5953277bc9958274bdfd9c48b273a",
+      "neighbors": [
+        "/outils-pneumatiques/scie-kuani-ki-4815-b/",
+        "/outils-pneumatiques/scie-kuani-ki-4835/"
+      ],
+      "contextHash": "b666dad626cb6598159d0a5557c1a684d8a7e1601aed89b33fa7ae7390e44b31",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue KUANI p. 55, KI-4835B avec amortissement des vibrations, acier jusqu'à 3 mm dans le tableau, course 14 mm et 10 000 courses/min, corps de 245 mm. Le KI-4835 à même course et cadence mesure 227 mm, le KI-4815-B donne 10 mm de course. La longueur et l'amortissement distinguent le montage. Les 62 L/min sont moyens, sans pression de mesure appariée.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.kuani.com/TW/ImgKuani/%E7%B6%9C%E5%90%88%E5%9E%8B%E9%8C%84%20202310-001-R2-2503%20%E5%A3%93%E7%B8%AE.pdf#page=55",
+          "sha256": "569aacfbb59d7f84482da0eff26f47c6a89293c02b85c46fc33d30338b0a6bba"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/visseuse-kuani-ki-3206/",
+      "contentHash": "f6ff5507dfd330020b7f512f69fa67b1df33150e70267d2e294fb48e2a123b2e",
+      "neighbors": [
+        "/outils-pneumatiques/visseuse-kuani-ki-3211/",
+        "/outils-pneumatiques/visseuse-kuani-ki-3276/"
+      ],
+      "contextHash": "0dd951a75dc717c50d3ecc784eec6fe73641abd4d19e4c0e48d711ec970ac3ed",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue KUANI p. 50, KI-3206 composite, sortie hexagonale 1/4 pouce, 11 000 tr/min à vide, 157 mm et 0,72 kg. Les KI-3276 et KI-3211 affichent 3 000 et 1 800 tr/min et des corps de 206 et 265 mm. Choisir le gabarit et la cadence sans déduire un couple d'après la vitesse. Les 54 L/min sont moyens, sans pression de mesure appariée.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.kuani.com/TW/ImgKuani/%E7%B6%9C%E5%90%88%E5%9E%8B%E9%8C%84%20202310-001-R2-2503%20%E5%A3%93%E7%B8%AE.pdf#page=50",
+          "sha256": "569aacfbb59d7f84482da0eff26f47c6a89293c02b85c46fc33d30338b0a6bba"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/cle-a-chocs-jet-j-3800p-505976/",
+      "contentHash": "3a0d7ed42de8aa9f8255452b9f18dee371341dd1d8cddd128438557ac6156428",
+      "neighbors": [
+        "/outils-pneumatiques/cle-a-chocs-jet-j-1700p-505983/",
+        "/outils-pneumatiques/cle-a-chocs-jet-j-3800d-505977/"
+      ],
+      "contextHash": "3eb70f9f4c57c46c74d417ff581df7d5da9c5f4fb8533a8bc03fc98e0eab9fea",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue JET p. 54, ligne 505976 J-3800P : carré 1 pouce, retenue par bague, plage 280–1 120 ft-lb et maximum 1 400 ft-lb. La 505977 J-3800D garde ces couples, mais sa poignée D et sa longueur publiée de 13 pouces diffèrent du corps pistolet de 11 1/16 pouces. La J-1700P est en 1/2 pouce. Le montage et la poignée commandent le choix. La pression de mesure des 8 CFM n’est pas établie.",
+      "sourceDocuments": [
+        {
+          "url": "https://d29c95q8mcesvj.cloudfront.net/wysiwyg/pdf/414700_Catalog.pdf#page=54",
+          "sha256": "9381736270fc03a7d3233abbb4c97f401cc4f8f453822e2b9eabc85c4e4f6ec6"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/cle-a-cliquet-jet-jsm-3330/",
+      "contentHash": "029ca362b9d0f3ce31897c06a8f47bc433e3af9851d5d048f11fdbe4fe0fec2b",
+      "neighbors": [
+        "/outils-pneumatiques/cle-a-cliquet-jet-jsm-30/",
+        "/outils-pneumatiques/cle-a-cliquet-jet-jsm-3430/"
+      ],
+      "contextHash": "257cfb19095b15740aef5dcd8a3b3708d5960174e462b55c1c3d89c296438784",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue JET p. 60, JSM-3330 : carré et retenue à bille de 3/8 pouce, 50 ft-lb et 150 tr/min dans la table. Le JSM-3430 adopte le carré 1/2 pouce pour le même couple et la même vitesse. Le JSM-30 de 3/8 utilise aussi un autre corps, à 2,5 lb contre 2 5/8. La compatibilité de douille distingue le choix. Pression de mesure des 2,6 CFM non établie.",
+      "sourceDocuments": [
+        {
+          "url": "https://d29c95q8mcesvj.cloudfront.net/wysiwyg/pdf/414700_Catalog.pdf#page=60",
+          "sha256": "9381736270fc03a7d3233abbb4c97f401cc4f8f453822e2b9eabc85c4e4f6ec6"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/meuleuse-jet-jns-7032/",
+      "contentHash": "42e39d44e6853837da3858c771052c703cb86cb152531b0e0a7ce0cced9c036e",
+      "neighbors": [
+        "/outils-pneumatiques/meuleuse-jet-jns-7033/",
+        "/outils-pneumatiques/meuleuse-jet-jns-7034/"
+      ],
+      "contextHash": "43479730de88bf51dd3fcb51a9b680e96caa99e5cf6c65b9e8a08a15d1a38de9",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue JET p. 63, JNS-7032 à pince de 1/4 pouce, 25 000 tr/min à vide, corps de 6 pouces et 1 lb. Les JNS-7033 et JNS-7034 tournent à 22 000 et 20 000 tr/min et mesurent 8 et 7 2/3 pouces. La différence concerne le dégagement et la vitesse admissible de l'accessoire. Pression de mesure des 2,2 CFM non établie.",
+      "sourceDocuments": [
+        {
+          "url": "https://d29c95q8mcesvj.cloudfront.net/wysiwyg/pdf/414700_Catalog.pdf#page=63",
+          "sha256": "9381736270fc03a7d3233abbb4c97f401cc4f8f453822e2b9eabc85c4e4f6ec6"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/perceuse-jet-jsm-705/",
+      "contentHash": "1542d7898d04b97cfa42d3552561c01e9f544e499addb2d68b667d44376385c4",
+      "neighbors": [
+        "/outils-pneumatiques/perceuse-jet-jsm-704/",
+        "/outils-pneumatiques/perceuse-jet-jsm-725/"
+      ],
+      "contextHash": "8004eeccc06869bd274324412936a54f10ab9a79d7201f977735e0464c28a729",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue JET p. 67, JSM-705 réversible, mandrin 3/8 pouce et 1 800 tr/min à vide, 6,5 pouces. La JSM-704 passe à 1/2 pouce et 800 tr/min; la JSM-725 conserve 3/8 pouce et 1 800 tr/min dans un corps de 7 pouces. Comparer le mandrin et le dégagement avant le débit. Pression de mesure des 5,4 CFM non établie.",
+      "sourceDocuments": [
+        {
+          "url": "https://d29c95q8mcesvj.cloudfront.net/wysiwyg/pdf/414700_Catalog.pdf#page=67",
+          "sha256": "9381736270fc03a7d3233abbb4c97f401cc4f8f453822e2b9eabc85c4e4f6ec6"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/ponceuse-bande-jet-jsm-612/",
+      "contentHash": "cb51a20d6e9df54ba7eac2b12c6f5fc15100de2ac8007331834f01cef33b48b2",
+      "neighbors": [
+        "/outils-pneumatiques/ponceuse-bande-jet-jsm-610/",
+        "/outils-pneumatiques/ponceuse-bande-jet-jsm-6100/"
+      ],
+      "contextHash": "483753c19c1bea2b91999cf5c7bbbd9810a7da50f7bc58b5087278b9f7296eec",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue JET p. 70, JSM-612 : bande 1/2 × 24 pouces et 20 000 tr/min à vide. Le JSM-610 à la même vitesse utilise 3/8 × 13 pouces; le JSM-6100 aussi, avec tête orientable. La longueur et la largeur de bande changent les consommables et les surfaces accessibles. La pression de mesure des 3,8 CFM n'est pas publiée.",
+      "sourceDocuments": [
+        {
+          "url": "https://d29c95q8mcesvj.cloudfront.net/wysiwyg/pdf/414700_Catalog.pdf#page=70",
+          "sha256": "9381736270fc03a7d3233abbb4c97f401cc4f8f453822e2b9eabc85c4e4f6ec6"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/visseuse-jet-jsm-8272/",
+      "contentHash": "0b06533de7ab176f1d76e653da58484375a3a017b6dca31f5081d0d7975b2e7d",
+      "neighbors": [
+        "/outils-pneumatiques/visseuse-jet-jsm-8372/",
+        "/outils-pneumatiques/visseuse-jet-jsm-8472/"
+      ],
+      "contextHash": "8b8d4e1c0de46dfa49666848e568f60df6194d3c65085d954b275fc5c9b146e9",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue JET p. 68, JSM-8272 à embrayage réglable, embout 1/4 pouce, 1 800 tr/min et plage de 45 à 115 in-lb. La JSM-8372 à embrayage réglable tourne à 800 tr/min et sa plage atteint 145 in-lb. La JSM-8472 de même vitesse utilise un embrayage positif. Confirmer l'embout et l'embrayage selon le montage. Pression de mesure des 0,3 CFM non établie.",
+      "sourceDocuments": [
+        {
+          "url": "https://d29c95q8mcesvj.cloudfront.net/wysiwyg/pdf/414700_Catalog.pdf#page=68",
+          "sha256": "9381736270fc03a7d3233abbb4c97f401cc4f8f453822e2b9eabc85c4e4f6ec6"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/cle-a-chocs-gison-gw-13t/",
+      "contentHash": "ec7f9dbfca6c5ea39e723e1f5613583422fbe02ed1b90da82cf64fb1fa57d7cc",
+      "neighbors": [
+        "/outils-pneumatiques/cle-a-chocs-gison-gw-13j/",
+        "/outils-pneumatiques/cle-a-chocs-gison-gw-13t1/"
+      ],
+      "contextHash": "03be239ee2ea0ed0046fb6cfc66a522fed841d05f4fe3d3bd83aa496b5d96865",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue GISON p. 19, GW-13T : carré 3/8 pouce, mécanisme Twin Hammer, maximum déclaré 475 Nm et corps de 142 mm. La GW-13T1 du même carré est plus courte à 108 mm et la GW-13J emploie un Jumbo Hammer. Garder distinctes sortie, longueur et architecture de choc. Les 0,71 m³/min ne précisent pas le régime; 90 psi est la pression recommandée de la page.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.gison.com.tw/Templates/att/GISON-Air-Tools-Pneumatic-Tools-Catalogs-2018-2019-en-A4.pdf?lng=en#page=19",
+          "sha256": "a2a15bbc194483ea2ed75229c0aea942929e93844a169903e6690ba1a2cb6077"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/cle-a-cliquet-gison-gp-854j2/",
+      "contentHash": "9c8620437b8f1013f45d62e4a3e5d89564698d7d7886cb2564a86246305adcef",
+      "neighbors": [
+        "/outils-pneumatiques/cle-a-cliquet-gison-gp-854j/",
+        "/outils-pneumatiques/cle-a-cliquet-gison-gp-855j2/"
+      ],
+      "contextHash": "90ff73251de27020cce37c749c5fa61bee0a447426296418934b379e2ac3d2f2",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue GISON p. 22, GP-854J2 : cliquet traversant, sortie publiée de 1/4 pouce, 41 Nm dans la table, 167 mm et 0,50 kg. Le GP-854J mesure 210 mm et le GP-855J2 265 mm. Cette longueur distingue le dégagement autour d'un écrou. Les 0,54 m³/min ne précisent pas le régime; 90 psi est la pression recommandée.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.gison.com.tw/Templates/att/GISON-Air-Tools-Pneumatic-Tools-Catalogs-2018-2019-en-A4.pdf?lng=en#page=22",
+          "sha256": "a2a15bbc194483ea2ed75229c0aea942929e93844a169903e6690ba1a2cb6077"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/derouilleur-a-aiguilles-gison-gp-851e/",
+      "contentHash": "45141b67d2cb5232f42634fd4a49af5bb401407e5dc1b5555c3316b399e360d3",
+      "neighbors": [
+        "/outils-pneumatiques/derouilleur-a-aiguilles-gison-gp-851/",
+        "/outils-pneumatiques/derouilleur-a-aiguilles-gison-gp-8511/"
+      ],
+      "contextHash": "3e1e019289d85295e4df692b5867127e87f020116e1d8cb2b724205b8bd9dbbf",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue GISON p. 54, GP-851E à double fonction : 19 aiguilles de 3 mm, 4 400 coups/min, corps de 410 mm et 2,90 kg. Le GP-851 est à 460 mm et le GP-8511 à 290 mm. La longueur et la masse aident à choisir l'accès sans changer le faisceau pour un autre modèle. Les 0,42 m³/min ne précisent pas le régime; 90 psi est une recommandation.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.gison.com.tw/Templates/att/GISON-Air-Tools-Pneumatic-Tools-Catalogs-2018-2019-en-A4.pdf?lng=en#page=54",
+          "sha256": "a2a15bbc194483ea2ed75229c0aea942929e93844a169903e6690ba1a2cb6077"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/meuleuse-gison-gp-8241/",
+      "contentHash": "6c11ff8e58195b183360d4f871bd1661fd9d0cf5af514b9e08e85c9d70413d19",
+      "neighbors": [
+        "/outils-pneumatiques/meuleuse-gison-gp-824/",
+        "/outils-pneumatiques/meuleuse-gison-gp-824b/"
+      ],
+      "contextHash": "8bf1cbaf9963f2e89f494bb8562374e5e7eba4d7afc3974eea59ab1e58e36c68",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue GISON p. 33, GP-8241 : micro-meuleuse avec meule de 30 mm dans la table, 22 000 tr/min à vide, 136 mm et 0,54 kg. La GP-824 atteint la même vitesse dans un corps de 168 mm, la GP-824B annonce 25 000 tr/min. Vérifier le montage et la vitesse de la meule pour ce corps. Les 0,21 m³/min de régime non précisé restent documentaires.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.gison.com.tw/Templates/att/GISON-Air-Tools-Pneumatic-Tools-Catalogs-2018-2019-en-A4.pdf?lng=en#page=33",
+          "sha256": "a2a15bbc194483ea2ed75229c0aea942929e93844a169903e6690ba1a2cb6077"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/perceuse-gison-gp-330stn/",
+      "contentHash": "520442d7238d0192cfeebf94b32c5c756808a4b323f711565e9c7616ba4dbb47",
+      "neighbors": [
+        "/outils-pneumatiques/perceuse-gison-gp-330/",
+        "/outils-pneumatiques/perceuse-gison-gp-330st/"
+      ],
+      "contextHash": "fb8e7a1a47d355363ec6228cd5ffa0d12229cd4595c2f4be1c914927d62fe947",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue GISON p. 59, GP-330STN : mandrin 3/8 pouce, 3 600 tr/min à vide, 218 mm et 1,08 kg. La GP-330ST garde 218 mm mais tourne à 2 600 tr/min et la GP-330 est à 2 500 tr/min. La vitesse de broche est l'écart utile à montage comparable. Les 0,64 m³/min ne précisent pas le régime; 90 psi est la recommandation.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.gison.com.tw/Templates/att/GISON-Air-Tools-Pneumatic-Tools-Catalogs-2018-2019-en-A4.pdf?lng=en#page=59",
+          "sha256": "a2a15bbc194483ea2ed75229c0aea942929e93844a169903e6690ba1a2cb6077"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/polisseuse-gison-gp-830/",
+      "contentHash": "8baa40bfbfe04fc69bed354a03261637d7644bd280194939a59c533e04b2ec56",
+      "neighbors": [
+        "/outils-pneumatiques/polisseuse-gison-gp-821p/",
+        "/outils-pneumatiques/polisseuse-gison-gp-930/"
+      ],
+      "contextHash": "9f8129e2cf1981ec1002dbbdf5a81f0a5c91fbafd4369dc74662e320aa10e233",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue GISON p. 46, GP-830 : plateau 7 pouces, variantes de broche 5/8-11 et M14, 2 500 tr/min à vide, 382 mm. La GP-930 mesure 453 mm pour 2 200 tr/min; la GP-821P 190 mm pour 2 000 tr/min. La tête, la longueur et la vitesse différencient l'accès et le choix du plateau. Les 0,43 m³/min de régime non précisé restent hors dimensionnement.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.gison.com.tw/Templates/att/GISON-Air-Tools-Pneumatic-Tools-Catalogs-2018-2019-en-A4.pdf?lng=en#page=46",
+          "sha256": "a2a15bbc194483ea2ed75229c0aea942929e93844a169903e6690ba1a2cb6077"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/ponceuse-bande-gison-gp-902e/",
+      "contentHash": "cd0e59b79d43f9c0c8959bbfec37ff96e4beb1ffee4bfc097d45bf0425a45693",
+      "neighbors": [
+        "/outils-pneumatiques/ponceuse-bande-gison-gp-902/",
+        "/outils-pneumatiques/ponceuse-bande-gison-gp-902a/"
+      ],
+      "contextHash": "9d1446366ee2bfecd2fbd28869e7281aa71adb0a2bd47b7b40c1bff53285971b",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue GISON p. 45, GP-902E : bande 13 × 610 mm, 18 000 tr/min à vide, 430 mm. La GP-902 utilise une bande 10 × 330 mm, la GP-902A une bande 20 × 520 mm à cette vitesse. Les consommables et la portée ne sont pas interchangeables. Les 0,64 m³/min ne précisent pas le régime; la consigne 90 psi n'établit pas de point de mesure.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.gison.com.tw/Templates/att/GISON-Air-Tools-Pneumatic-Tools-Catalogs-2018-2019-en-A4.pdf?lng=en#page=45",
+          "sha256": "a2a15bbc194483ea2ed75229c0aea942929e93844a169903e6690ba1a2cb6077"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/ponceuse-rotative-gison-gp-823sa3/",
+      "contentHash": "2adc7946c4015e4e66850aafd44ea9d46d78b5db5b618019e931129cd19c934f",
+      "neighbors": [
+        "/outils-pneumatiques/ponceuse-rotative-gison-gp-823sa2/",
+        "/outils-pneumatiques/ponceuse-rotative-gison-gp-823sc3/"
+      ],
+      "contextHash": "a9bbd76abb4290d9c0637503f146303e606d9173658277ace2803a152ae3128e",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue GISON p. 44, GP-823SA3 : mini-ponceuse rotative à plateau 3 pouces, 18 000 tr/min, corps de 115 mm et 0,51 kg. La GP-823SA2 reçoit un plateau de 2 pouces et pèse 0,37 kg; la GP-823SC3 monte à 0,80 kg. Distinguer diamètre de plateau et gabarit avant le circuit d'air. Les 0,56 m³/min n'ont pas de régime explicite.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.gison.com.tw/Templates/att/GISON-Air-Tools-Pneumatic-Tools-Catalogs-2018-2019-en-A4.pdf?lng=en#page=44",
+          "sha256": "a2a15bbc194483ea2ed75229c0aea942929e93844a169903e6690ba1a2cb6077"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/ponceuse-vibrante-gison-gp-937s/",
+      "contentHash": "8809f49fa2f264d4df21657ccbf6ce5c367859b0ada6fc9d8ad62ec06e20b1f7",
+      "neighbors": [
+        "/outils-pneumatiques/ponceuse-vibrante-gison-gp-927/",
+        "/outils-pneumatiques/ponceuse-vibrante-gison-gp-937sd/"
+      ],
+      "contextHash": "827d011c67c2a230468456653f1004cdcca0f9ff683d34a05f24906708f510ea",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue GISON p. 41, GP-937S sans aspiration : semelle 74 × 145 mm, 8 000 tr/min et 155 mm. La GP-937SD conserve semelle et vitesse mais ajoute une aspiration autonome et mesure 133 mm. La GP-927 annonce 20 000 tr/min. L'évacuation des poussières est une différence de configuration vérifiable. Les 0,34 m³/min ne précisent pas le régime.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.gison.com.tw/Templates/att/GISON-Air-Tools-Pneumatic-Tools-Catalogs-2018-2019-en-A4.pdf?lng=en#page=41",
+          "sha256": "a2a15bbc194483ea2ed75229c0aea942929e93844a169903e6690ba1a2cb6077"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/riveteuse-gison-gp-836lc2/",
+      "contentHash": "e425e145e048cb03ee437ed0df2735e26297dd81381821897bc8db22adfb93b1",
+      "neighbors": [
+        "/outils-pneumatiques/riveteuse-gison-gp-836lc/",
+        "/outils-pneumatiques/riveteuse-gison-gp-836lc1/"
+      ],
+      "contextHash": "bd518eea046022b5cac99d1c9b1634580d6a5cb7727c266afa0326c0ffb27d9c",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue GISON p. 70, GP-836LC2 : pose d'écrous, transmission par engrenage, 450 tr/min, 210 mm et 1,80 kg. Tailles publiées 6, 8, 10 mm et 1/4, 5/16, 3/8 pouce. La GP-836LC est à embrayage et 2 500 tr/min; la LC1 est à 700 tr/min. Vérifier le filetage et le mécanisme avant de choisir. Les 0,42 m³/min de régime non précisé ne qualifient pas le besoin.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.gison.com.tw/Templates/att/GISON-Air-Tools-Pneumatic-Tools-Catalogs-2018-2019-en-A4.pdf?lng=en#page=70",
+          "sha256": "a2a15bbc194483ea2ed75229c0aea942929e93844a169903e6690ba1a2cb6077"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/visseuse-gison-gp-861c/",
+      "contentHash": "43dc6f20939b2f40aaa64390c7c850671a2979c32d9e00bcc5f6fcc06add9a56",
+      "neighbors": [
+        "/outils-pneumatiques/visseuse-gison-gp-861h/",
+        "/outils-pneumatiques/visseuse-gison-gp-861j/"
+      ],
+      "contextHash": "29b3a519f19a1340d2e8fd8a786ecec9f0b294fc3086d1239661032568b5873d",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue GISON p. 64, GP-861C : variante courte, sortie 1/4 pouce, 1 000 tr/min à vide, 0,70 kg et couple publié de 0,39 à 0,78 Nm dans le tableau. Les GP-861H et GP-861J sont d'autres références de la même gamme, dont la GP-861J appelle un flexible publié de 6,5 mm contre 5 mm pour la C. Préserver ces différences de montage; les 0,28 m³/min restent sans régime établi.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.gison.com.tw/Templates/att/GISON-Air-Tools-Pneumatic-Tools-Catalogs-2018-2019-en-A4.pdf?lng=en#page=64",
+          "sha256": "a2a15bbc194483ea2ed75229c0aea942929e93844a169903e6690ba1a2cb6077"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/burineur-deprag-hc010-h10b-6060006a/",
+      "contentHash": "5ba800f03a90e106d7dcf02c7c21bdbe0bbe2abdfbb9e7118196a5457acab0ed",
+      "neighbors": [
+        "/outils-pneumatiques/burineur-deprag-hc012-h14b-831332a/",
+        "/outils-pneumatiques/burineur-deprag-hc040-h19b-6060008a/"
+      ],
+      "contextHash": "ab6b9575e17725a72cdcc4a2005adb30e1bf3850bb81e3e978991396c1d11408",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue DEPRAG p. 23, code 6060006A : corps droit, hexagone 10 × 25 mm, 9 000 coups/min, masse 1,0 kg et flexible 6 mm. Le HC012-H14B à gâchette pistolet est à 4 500 coups/min, le HC040-H19B reçoit l'hexagone 19 × 50 et descend à 2 700. Choisir l'emmanchement et la cadence avant l'air; le tableau ne donne pas de débit apparié.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.depragindustrial.cz/files/eshop/products-dokumenty/deprag_complete_product_line_24__en.pdf#page=23",
+          "sha256": "7de335b0a26e42cbb8bdc58dd6786731f8acb69bc92a8435a472f9e3e2ac3621"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/cle-a-chocs-deprag-smp026-1-2-zex-6061104a/",
+      "contentHash": "03d82716ba67e3303a73ccd4555b76357775bb5bfa934ef5be3cbd44c1ad889e",
+      "neighbors": [
+        "/outils-pneumatiques/cle-a-chocs-deprag-smp030-1-2-za-6061166a/",
+        "/outils-pneumatiques/cle-a-chocs-deprag-smp068-3-4-zex-6061097a/"
+      ],
+      "contextHash": "4e6acfa7d8f9f15ac7a5935373644c7415c00f5b787480d3564434a9f8959021",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue DEPRAG p. 31, code 6061104A : carré 1/2 pouce, M10 à M16, couple maximal déclaré 260 Nm, 10 000 tr/min à vide et 14 impacts/s. La SMP030-1/2 ZA distingue son maximum de 300 Nm d'une plage de travail; la SMP068-3/4 ZEX élargit le carré et les vis visées. Le maximum n'est pas un couple de serrage garanti. Aucun débit de calcul apparié à la pression dans la ligne.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.depragindustrial.cz/files/eshop/products-dokumenty/deprag_complete_product_line_24__en.pdf#page=31",
+          "sha256": "7de335b0a26e42cbb8bdc58dd6786731f8acb69bc92a8435a472f9e3e2ac3621"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/derouilleur-a-aiguilles-deprag-sn25-831126a/",
+      "contentHash": "a0a75fd8544773cafa565b66f280c4530e5dac5b74dc505029d126431f9dcbad",
+      "neighbors": [
+        "/outils-pneumatiques/derouilleur-a-aiguilles-deprag-sn10-831124a/",
+        "/outils-pneumatiques/derouilleur-a-aiguilles-deprag-sn23-831125a/"
+      ],
+      "contextHash": "979fa923245f80a241265e66fb2843e9a5cd9ad2cd49dbb4dc79aaff49bc5628",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue DEPRAG p. 25, code 831126A : SN25, 23 aiguilles de 3 × 180 mm et 4 000 coups/min, tuyau de 10 mm. Le SN23 utilise 12 aiguilles de même taille; le SN10, 29 aiguilles de 2 × 150 mm. Le faisceau distingue l'outil sans assimiler la cadence à une consommation. Les 6,3 bar qualifient les caractéristiques de la table, sans débit moteur.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.depragindustrial.cz/files/eshop/products-dokumenty/deprag_complete_product_line_24__en.pdf#page=25",
+          "sha256": "7de335b0a26e42cbb8bdc58dd6786731f8acb69bc92a8435a472f9e3e2ac3621"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/fouloir-deprag-hr069-mk2b-2701091a/",
+      "contentHash": "cb5f909aec88f7b15844ab78f9a70928a80cf6c75a4e6c8cbc4c4814d074d289",
+      "neighbors": [
+        "/outils-pneumatiques/fouloir-deprag-hr042-mk2b-2701441a/",
+        "/outils-pneumatiques/fouloir-deprag-hr093-mk2b-2701571a/"
+      ],
+      "contextHash": "dd5ce7923c015d07396545b9e04990ae9044676f82c03f5d03302e10e083ad4e",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue DEPRAG p. 24, code 2701091A : 850 impacts/min, course 120 mm, piston 28 mm, cône Morse 2 et 6,9 kg. Le HR042-MK2B conserve course et cadence pour 4,2 kg; le HR093-MK2B passe à 160 mm et 650 impacts/min. La masse, la course et l'interface de montage différencient les configurations. Le tableau à 6,3 bar ne donne pas de débit.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.depragindustrial.cz/files/eshop/products-dokumenty/deprag_complete_product_line_24__en.pdf#page=24",
+          "sha256": "7de335b0a26e42cbb8bdc58dd6786731f8acb69bc92a8435a472f9e3e2ac3621"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/lime-alternative-deprag-fs911-370bu-6061407a/",
+      "contentHash": "02690eec0d3dc073e7a07946147ded593830537c848186ea99704853b8de4b94",
+      "neighbors": [
+        "/outils-pneumatiques/lime-alternative-deprag-fs404-900bu-6061293a/",
+        "/outils-pneumatiques/lime-alternative-deprag-fs905-630by-6061238a/"
+      ],
+      "contextHash": "37dbb7773143194b71d43fbf272c4839a8bf0501c8d4e41b0be0cdfffac5a185",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue DEPRAG p. 32, code 6061407A : lime alternative FS911 à 3 700 courses/min à vide, course 9 mm et queue de lime 6,5 mm. La FS404 annonce 9 000 courses/min avec queue 3 mm et course 4 mm, la FS905 6 300 avec queue de 5 mm. L'outil rapporté distingue les usages. Les conditions de table à 6,3 bar ne comportent pas un débit apparié.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.depragindustrial.cz/files/eshop/products-dokumenty/deprag_complete_product_line_24__en.pdf#page=32",
+          "sha256": "7de335b0a26e42cbb8bdc58dd6786731f8acb69bc92a8435a472f9e3e2ac3621"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/marteau-a-river-deprag-hc010-hr14d-2103441b/",
+      "contentHash": "e9b51fd24b5755f40a47a606644b5671ab3a828ac219aa445168870bba71a732",
+      "neighbors": [
+        "/outils-pneumatiques/marteau-a-river-deprag-hc023-hr14d-2103461b/",
+        "/outils-pneumatiques/marteau-a-river-deprag-hc023-r14d-2103461a/"
+      ],
+      "contextHash": "6e4e2fd096ff2e06eeeb168b0ff35341a45dec0bdc6d26313755d1f7d2eaf251",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue DEPRAG p. 23, code 2103441B : corps à poignée poing, emmanchement rond-hexagonal, 3 000 coups/min et rivets jusqu'à 5 mm en aluminium ou 3 mm en acier. Le HC023-HR14D a une cadence inférieure (2 000) et des capacités 6/5 mm; le HC023-R14D a un emmanchement rond. Conserver matière, capacité et montage séparés. Aucun point de consommation dimensionnant.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.depragindustrial.cz/files/eshop/products-dokumenty/deprag_complete_product_line_24__en.pdf#page=23",
+          "sha256": "7de335b0a26e42cbb8bdc58dd6786731f8acb69bc92a8435a472f9e3e2ac3621"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/perceuse-deprag-da035-036sxc-3149191b/",
+      "contentHash": "0aa9310da0f8dc20d90d56c945473761bd4578a2e5dc6cd18c55e848655fd3d3",
+      "neighbors": [
+        "/outils-pneumatiques/perceuse-deprag-da025-140sxc-3148954a/",
+        "/outils-pneumatiques/perceuse-deprag-da035-140sxc-3149191a/"
+      ],
+      "contextHash": "bd092e476abff4f4024584bec654f42b83b94844e70b44b030571e112ec3087c",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue DEPRAG p. 19, code 3149191B : 0,35 kW, 3 600 tr/min à vide, tuyau 10 mm, 1 kg sans raccord, capacité acier annoncée 6 mm. La DA035-140SXC de même puissance et la DA025-140SXC sont à 14 000 tr/min. Choisir la vitesse et la capacité du foret sans déduire un débit ou un régime de la puissance.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.depragindustrial.cz/files/eshop/products-dokumenty/deprag_complete_product_line_24__en.pdf#page=19",
+          "sha256": "7de335b0a26e42cbb8bdc58dd6786731f8acb69bc92a8435a472f9e3e2ac3621"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/polisseuse-deprag-pa025-021sx-3149172c/",
+      "contentHash": "fdbc38efb467cebbc0ab2ed558c538070959468c769d1439f2052a0b5a08a263",
+      "neighbors": [
+        "/outils-pneumatiques/polisseuse-deprag-pa025-011sx-3149172d/",
+        "/outils-pneumatiques/polisseuse-deprag-pa025-036sx-3149172b/"
+      ],
+      "contextHash": "e7fea2e6ed44e439f5d675ef4e762761f821db2aea20d6d65b58795aeaca4939",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue DEPRAG p. 16, code 3149172C : polisseuse à engrenage, 0,25 kW, 2 100 tr/min à vide et plateau caoutchouc de 120 mm avec filetage M14. Les PA025-011SX et PA025-036SX utilisent le même diamètre à 1 100 et 3 600 tr/min. Le réglage du procédé et la vitesse admissible de l'accessoire sont propres à la variante. Aucun débit apparié.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.depragindustrial.cz/files/eshop/products-dokumenty/deprag_complete_product_line_24__en.pdf#page=16",
+          "sha256": "7de335b0a26e42cbb8bdc58dd6786731f8acb69bc92a8435a472f9e3e2ac3621"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/ponceuse-bande-deprag-gba030-013bx-200-830498a/",
+      "contentHash": "c14a1d9993f8f6cd514f71b2c0172c4c4a75b474bffea4d019fcceb01cda312a",
+      "neighbors": [
+        "/outils-pneumatiques/ponceuse-bande-deprag-gb050-025bx-6060932a/",
+        "/outils-pneumatiques/ponceuse-bande-deprag-gba030-013cx-200-830498b/"
+      ],
+      "contextHash": "4e42b1a9d106239fe68fb01448790bdf2ec0a2b6ba5eca5d2c1b9d3da01a6fd2",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue DEPRAG p. 14, code 830498A : bande 13 × 305 mm, 19 m/s, moteur 0,3 kW, 20 000 tr/min à vide et 0,9 kg. La variante CX de même bande pèse 1,2 kg et le GB050 est à 0,5 kW, 16 000 tr/min. Le format de bande et la configuration de l'outil déterminent l'accès. La vitesse de bande n'est pas un débit d'air.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.depragindustrial.cz/files/eshop/products-dokumenty/deprag_complete_product_line_24__en.pdf#page=14",
+          "sha256": "7de335b0a26e42cbb8bdc58dd6786731f8acb69bc92a8435a472f9e3e2ac3621"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/scie-deprag-ppp35ax-830503a/",
+      "contentHash": "8ce5a764d4de571517bb0a1c5fbc545e0fa93d681b4b23e4020abc59ac566726",
+      "neighbors": [
+        "/outils-pneumatiques/scie-deprag-ss150-280bx-6060835a/"
+      ],
+      "contextHash": "61ec9230b79c3c7537e6e7d548972369ccfe48093d5ecbb46a654106bbe0655f",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue DEPRAG p. 30, code 830503A : scie de 1,1 kW, 380 courses/min à vide, course 68 mm, lame maximale 350 mm et flexible 19 mm. L'autre scie SS150-280BX conserve une course de 68 mm mais publie 280 courses/min et des puissances liées à ses propres pressions. La lame, la cadence et la configuration de pression distinguent le choix. Aucun point débit-pression dans la table.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.depragindustrial.cz/files/eshop/products-dokumenty/deprag_complete_product_line_24__en.pdf#page=30",
+          "sha256": "7de335b0a26e42cbb8bdc58dd6786731f8acb69bc92a8435a472f9e3e2ac3621"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/taraudeuse-deprag-dp015-006zrb10-3235131c/",
+      "contentHash": "c4cc931e6b531939051fe888f592daed7c75a7af27afaeb7e155d595c89d94db",
+      "neighbors": [
+        "/outils-pneumatiques/taraudeuse-deprag-dp030-007zrb12-3023731a/",
+        "/outils-pneumatiques/taraudeuse-deprag-dp040-003zrb16-302964-a/"
+      ],
+      "contextHash": "1102c676d0726b8acb428f0b1080ab08e2e0eb838a63aa3cfe24f496d00888e5",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue DEPRAG p. 21, code 3235131C : 0,15 kW, 620 tr/min à droite et 660 à gauche, taraudage M5 acier et M6 aluminium, cône B10. Les DP030-007ZRB12 et DP040-003ZRB16 relèvent d'autres montages B12/B16 et donnent des vitesses distinctes. Les capacités par matière ne se substituent pas. Aucun débit dimensionnant dans la ligne.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.depragindustrial.cz/files/eshop/products-dokumenty/deprag_complete_product_line_24__en.pdf#page=21",
+          "sha256": "7de335b0a26e42cbb8bdc58dd6786731f8acb69bc92a8435a472f9e3e2ac3621"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/tronconneuse-deprag-sh150-180bx-6061125a/",
+      "contentHash": "93acd96c455841f7cee68f07380bceefc38a02afb274052a373773a8d5f752a3",
+      "neighbors": [
+        "/outils-pneumatiques/scie-deprag-ppp35ax-830503a/"
+      ],
+      "contextHash": "0ffd17252abca068f7ba545fa6e8f98605015a177389cf420ed32748d41b53cd",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue DEPRAG p. 30, code 6061125A : tronçonneuse à chaîne 1,5 kW, 18 000 tr/min à vide, guide maximal 350 mm. Le fabricant distingue 340 mm de coupe d'un côté et 690 des deux côtés, avec 6,3 bar hors zone EX et 4 bar en zone EX. La PPP35AX du même catalogue est une scie à lame alternative de course 68 mm. Ne pas transposer ses accessoires, capacités ou conditions. Pas de débit qualifié.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.depragindustrial.cz/files/eshop/products-dokumenty/deprag_complete_product_line_24__en.pdf#page=30",
+          "sha256": "7de335b0a26e42cbb8bdc58dd6786731f8acb69bc92a8435a472f9e3e2ac3621"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/m7-nc-3911/",
+      "contentHash": "ec0a792533406fd1760746aa5f5ae965916bb60a40330d406bc17c905afe7986",
+      "neighbors": [
+        "/outils-pneumatiques/m7-nc-3111/",
+        "/outils-pneumatiques/m7-nc-3210/"
+      ],
+      "contextHash": "16a5a72fe3bcde0fef734e017290eefcbe56e116b104b7f2dab9455b6ff3a0c3",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Fiche M7 NC-3911 : mécanisme Twin Dog, carré 3/8, plage 7–60 Nm et maximum 135 Nm, corps de 240 mm. Les NC-3111 et NC-3210 au même carré ont des plages 95–176 et 136–407 Nm et des corps plus courts. Choisir par gabarit et plage, sans prendre le maximum comme consigne. Les 198 L/min sont moyens; 6,3 bar est la pression de service publiée.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.mighty-seven.com/product/690",
+          "sha256": "efa5ab7f310e601935d53a1808f36ed8914203e92203b2ed8523ff8293974d8d"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/m7-ne-3305/",
+      "contentHash": "c6b3a3db8368d0060bc9bf3ebe4ca2a73862f97a9cdd64896d13d2132673ca94",
+      "neighbors": [
+        "/outils-pneumatiques/m7-ne-2905/",
+        "/outils-pneumatiques/m7-ne-4305/"
+      ],
+      "contextHash": "a163745e9347f0949d7abb00aafc4e6a81f515a4a05e73a5a80ce8c9fddb9521",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Fiche M7 NE-3305 : cliquet à long manche de 390 mm, carré 3/8, 160 tr/min et plage 20–75 Nm. Le NE-4305 utilise 1/2 pouce pour la même longueur et plage; le NE-2905 reçoit 1/4 pouce et mesure 290 mm. La douille et la portée décident. Les 142 L/min sont une moyenne; 6,3 bar est la pression de service indiquée.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.mighty-seven.com/product/135",
+          "sha256": "8c5f9a769da274f56f186eec1e39895b45771d40223d529ce2ac79813dd07007"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/m7-qa-131-a-b/",
+      "contentHash": "66a4b46ab815262b061538b334c6d19f1d0d775a576890069ee01f43bcae1bfb",
+      "neighbors": [
+        "/outils-pneumatiques/m7-qa-101-a-b/",
+        "/outils-pneumatiques/m7-qa-111-a-b/"
+      ],
+      "contextHash": "b5f107d067abe25014b5a653a4b270424c27092fdefc88c99632e98063cfa337",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Fiche M7 QA-131 A/B : meuleuse à échappement avant, pince donnée 1/8 pouce et 3 mm, 30 000 tr/min à vide et corps 170 mm. Les QA-101 et QA-111 listent deux pinces et tournent à 25 000 tr/min dans des corps de 119 et 155 mm. Vérifier le diamètre exact de l'accessoire et sa vitesse admissible. Les 396 L/min sont moyens, sans en déduire un débit à la pression de service de 6,3 bar.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.mighty-seven.com/product/151",
+          "sha256": "9324046fd140b50fde47acf68b9b1ff69e77b5890f145a794464bc8ecdeb4cda"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/m7-qb-43/",
+      "contentHash": "e269716ecf451e5260fa03b66486679d2a373682cc275c7da2e27121a87eb05b",
+      "neighbors": [
+        "/outils-pneumatiques/m7-qb-42/",
+        "/outils-pneumatiques/m7-qb-45/"
+      ],
+      "contextHash": "6206b4d2c78cdc5494376a9caf02541c1617087293d07b0a80d841fba08132d0",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Fiche M7 QB-43 : aspiration autonome, plateaux 127 ou 152 mm, orbite 5 mm, 10 000 tr/min à vide. Les QB-42 de mêmes diamètres ont des longueurs 153/166 mm contre 206/221; la QB-45 est listée en plateau 152 mm avec orbites 5 ou 2,5 mm. Le plateau et la collecte de poussière aident à choisir. Les 109 L/min sont moyens; 6,3 bar est la pression de service.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.mighty-seven.com/product/246",
+          "sha256": "88d8b5a564d045fbbbce3d49224015034a152cade0fcda5c0f23cd49f66fbf1e"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/m7-qc-264/",
+      "contentHash": "64471a0b0a4b1127a7852e6796fd196b505a205b49a505096113974eb4828dac",
+      "neighbors": [
+        "/outils-pneumatiques/m7-qc-234/",
+        "/outils-pneumatiques/m7-qc-254/"
+      ],
+      "contextHash": "97b496a14ecf5b83367b0475c5175494aa5ddb5d3ba7ad0af7543498d8350c47",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Fiche M7 QC-264 : tronçonneuse d'angle à disque de 100 mm, 15 000 tr/min à vide et corps de 232 mm. Les QC-234 et QC-254 de même diamètre tournent à 16 000 et 20 000 tr/min dans des corps de 355 et 206 mm. L'encombrement et la vitesse admissible du disque distinguent la référence. Les 141 L/min sont moyens; le champ 6,3 bar ne les transforme pas en débit en charge.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.mighty-seven.com/product/278",
+          "sha256": "193ababee04403f15b6da8398182ce57b1305709c16fcf0a41157a35a768d656"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/m7-qp-215/",
+      "contentHash": "d86901d61c11c4b767049caf161066919c943c217f7a1bcf0ed205f3dbcbddb6",
+      "neighbors": [
+        "/outils-pneumatiques/m7-qp-111/",
+        "/outils-pneumatiques/m7-qp-113/"
+      ],
+      "contextHash": "9a3b6b9b8887a0e2395dbf6c21354dd90e76cd2a671c7fd52f2caddf809ada7b",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Fiche M7 QP-215 à plateau 127 mm, broche 7/16-20 et 16 000 tr/min à vide. Les QP-111 et QP-113 utilisent des plateaux 26 et 76 mm et des filetages différents. Le diamètre, le filetage et la vitesse sont à vérifier ensemble. Les 184 L/min restent une moyenne avec 6,3 bar de service publié.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.mighty-seven.com/product/267",
+          "sha256": "3070b64df61c2e5977687044263c12b8c286b0245229ae3e244d679cd2e3389c"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/m7-qp-335/",
+      "contentHash": "b2c316d19a8230c40aef606877f3517c63b3e5637c6aeb9f9f9f5724c7224037",
+      "neighbors": [
+        "/outils-pneumatiques/m7-qp-123/",
+        "/outils-pneumatiques/m7-qp-415/"
+      ],
+      "contextHash": "4ff84f1d0f1104e3596f3dad685eac46fad98f64de227c4cbeda3b2669c99694",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Fiche M7 QP-335 : polisseuse verticale, plateau 127 mm, broche 5/16-24 et 3 000 tr/min à vide. La QP-415 conserve diamètre et filetage mais tourne à 2 500 tr/min; la QP-123 a un plateau 76 mm à 2 100 tr/min. Le procédé, le diamètre et la vitesse séparent ces configurations. Les 103 L/min sont une moyenne, sans extrapolation à un besoin maximal.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.mighty-seven.com/product/271",
+          "sha256": "a9a1a3c08062ab536b8750e82da38850aa53fbb4e19f04319d7b9db54209b161"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/m7-ra-1162/",
+      "contentHash": "8cb3fd1d63e949fe4de7670c6f18e265a501c15cd9ad6aa26bfcc809db8bec4b",
+      "neighbors": [
+        "/outils-pneumatiques/m7-ra-1132/",
+        "/outils-pneumatiques/m7-ra-1142/"
+      ],
+      "contextHash": "d8ec7b3212762c12eb3cd6145b1cee48a2d2f7cdaa4c0e9dd4320b9ce6efae2e",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Fiche M7 RA-1162 : visseuse à embrayage réglable, embout 1/4 pouce, 2–8 Nm et 600 tr/min à vide. Les RA-1132 et RA-1142 annoncent 1–3 Nm et 2 200 ou 1 700 tr/min. Le réglage et la vitesse distinguent les assemblages visés. Les 170 L/min sont moyens et la pression publiée de 6,3 bar est un repère de service.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.mighty-seven.com/product/384",
+          "sha256": "e4dbcaf29c3445185d09c80d0c9884cce36685ae783ea2a29b9d2ca8c32e42a5"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/m7-sc-342c/",
+      "contentHash": "2e594639caee0c4487c694bc30f571f0aeff86e511c548c6dc06ad924660ffaa",
+      "neighbors": [
+        "/outils-pneumatiques/m7-sc-332c/",
+        "/outils-pneumatiques/m7-sc-341c/"
+      ],
+      "contextHash": "cbaa6f8786d60a8ba1b8565cf85c0dbba97747533a1a231d0ed468105f897ef8",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Fiche M7 SC-342C : marteau à emmanchement hexagonal de 10 mm, course de 92 mm et 2 200 coups/min. Le SC-332C garde cadence et course mais a une queue ronde; le SC-341C hexagonal passe à 71 mm et 3 000 coups/min. Le burin et la course ne sont pas interchangeables. Les 232 L/min sont moyens; 6,3 bar de service ne qualifie pas un débit en charge.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.mighty-seven.com/product/401",
+          "sha256": "34b2e646049297580b7624ad47d9f17978a9f0e7e4bc1fd4972680c5220a5830"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/cle-a-chocs-sp-air-sp-1148f/",
+      "contentHash": "3953ef7a77ab8f3bc4e63191ee6bb90327f1c43c2b0c24abe7c331d9400bd8f2",
+      "neighbors": [
+        "/outils-pneumatiques/cle-a-chocs-sp-air-sp-1138/",
+        "/outils-pneumatiques/cle-a-chocs-sp-air-sp-1143/"
+      ],
+      "contextHash": "34b27875590e625f0dcfc5d373617f6dc13afdb37e661a65a8c260ae24fef676",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue SP AIR p. 10, code 370182 : carré 1/2 pouce, Twin Dog, 55–475 Nm, 6 000 tr/min, 197 mm et échappement avant. Les SP-1143 et SP-1138 affichent 8 000 et 12 500 tr/min pour des corps de 163 et 180 mm. L'accès et le trajet de l'échappement sont à vérifier. Le tableau porte 0,62 MPa, sans qualifier le régime de consommation.",
+      "sourceDocuments": [
+        {
+          "url": "https://spair.vessel.co.jp/download/SP_catalog_all_E.pdf#page=10",
+          "sha256": "85aa3c367832416b252ecf5c0bc354487a760e41de3e8a2e9cf0090670d16ba5"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/cle-a-cliquet-sp-air-sp-1765/",
+      "contentHash": "1460de55bb4a10335e82e3417329e899f2af1def6ed0f61eae0453e1111a8825",
+      "neighbors": [
+        "/outils-pneumatiques/cle-a-cliquet-sp-air-sp-1762/",
+        "/outils-pneumatiques/cle-a-cliquet-sp-air-sp-7765/"
+      ],
+      "contextHash": "7d698bf148c678faa03571462eda270ba0c02bdc1256e8d1746a98529d354dfa",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue SP AIR p. 3, code 370189 : carré 3/8 pouce, 10–41 Nm, 500 tr/min à vide, longueur 176 mm et échappement arrière. Le SP-1762 est à 310 tr/min et 165 mm, le SP-7765 à 250 et 205 mm. Choisir le dégagement et la vitesse selon l'assemblage. Les 0,4 m³/min du rang ne précisent pas le régime; 0,62 MPa est la pression indiquée de table.",
+      "sourceDocuments": [
+        {
+          "url": "https://spair.vessel.co.jp/download/SP_catalog_all_E.pdf#page=3",
+          "sha256": "85aa3c367832416b252ecf5c0bc354487a760e41de3e8a2e9cf0090670d16ba5"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/meuleuse-sp-air-sp-1523/",
+      "contentHash": "6cd6967dd067e33cb08f42c29fef4e446a48f558e5450284a90a2f640fb90088",
+      "neighbors": [
+        "/outils-pneumatiques/meuleuse-sp-air-sp-1200/",
+        "/outils-pneumatiques/meuleuse-sp-air-sp-1220/"
+      ],
+      "contextHash": "63cf04da06e33076a2fa629511e3725d59eb66802e350bc87b9384cfd31eb000",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue SP AIR p. 20, code 370090 : meuleuse avec écrou de pince, 3 800 tr/min à vide, 192 mm et évacuation arrière. Les SP-1220 et SP-1200 à pince sont à 23 000 et 28 000 tr/min. Une vitesse admissible d'accessoire doit être contrôlée avec la configuration exacte. Les 0,4 m³/min ne précisent pas le régime et la table indique 0,62 MPa.",
+      "sourceDocuments": [
+        {
+          "url": "https://spair.vessel.co.jp/download/SP_catalog_all_E.pdf#page=20",
+          "sha256": "85aa3c367832416b252ecf5c0bc354487a760e41de3e8a2e9cf0090670d16ba5"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/perceuse-sp-air-sp-1525/",
+      "contentHash": "acbd3419e06909d5a549453f87642340a4de8cd645a1e09bb402b34ab867ba7a",
+      "neighbors": [
+        "/outils-pneumatiques/perceuse-sp-air-sp-1522/",
+        "/outils-pneumatiques/perceuse-sp-air-sp-1527/"
+      ],
+      "contextHash": "cb7282aa431eae3c284a19553fac911125916d5962f9a2c608a336811d39dd43",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue SP AIR p. 12, code 370075 : perceuse réversible, mandrin 1–10 mm, 2 200 tr/min à vide et 195 mm. La SP-1522 a la même plage de mandrin à 2 500 tr/min, la SP-1527 monte à 13 mm mais descend à 500 tr/min. La gamme de forets et la vitesse sont les différences propres. Les 0,4 m³/min de régime non précisé restent documentaires.",
+      "sourceDocuments": [
+        {
+          "url": "https://spair.vessel.co.jp/download/SP_catalog_all_E.pdf#page=12",
+          "sha256": "85aa3c367832416b252ecf5c0bc354487a760e41de3e8a2e9cf0090670d16ba5"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/ponceuse-orbitale-sp-air-sp-3606-a5m/",
+      "contentHash": "83bb85f337f232558b1f64a72c79b723cc17ef9477e4aaa8efe2a9128361de32",
+      "neighbors": [
+        "/outils-pneumatiques/ponceuse-orbitale-sp-air-sp-3605-a5m/",
+        "/outils-pneumatiques/ponceuse-orbitale-sp-air-sp-3606df-a5m/"
+      ],
+      "contextHash": "04cf6ca32b32c75f2ffbfb3d572a4ec11db264b1338fa708a40073d7da719d44",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue SP AIR p. 14, code 370191 : orbite 5 mm, plateau autoagrippant à filetage 5/16-24 UNF, 10 000 tr/min, longueur 228 mm. La SP-3605-A5M garde le filetage et l'orbite dans 215 mm; la SP-3606DF-A5M est une configuration distincte de la gamme. Le corps et le raccordement doivent être vérifiés séparément. Les 0,3 m³/min ne précisent pas le régime de mesure.",
+      "sourceDocuments": [
+        {
+          "url": "https://spair.vessel.co.jp/download/SP_catalog_all_E.pdf#page=14",
+          "sha256": "85aa3c367832416b252ecf5c0bc354487a760e41de3e8a2e9cf0090670d16ba5"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/pistolet-peinture-hvlp-prowin-k-528s-17/",
+      "contentHash": "c5c0f238e35cba43b1533becb9522bf01fb6f634e5fa369db7b75bcf0c06651a",
+      "neighbors": [
+        "/outils-pneumatiques/pistolet-peinture-hvlp-prowin-k-528g-17/",
+        "/outils-pneumatiques/pistolet-peinture-hvlp-prowin-k-528m-17/"
+      ],
+      "contextHash": "63f726ee140073ee0937d5728ecca0307254aa02a6efe58df1c727ee1b98176a",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue ProWin p. 17, SG018-528-17 : buse 1,7 mm et largeur de jet publiée 300 mm. Les K-528G-17 et K-528M-17 à la même buse affichent 310 mm et une consommation documentaire différente. Préserver le montage de la variante S et les conditions de réglage du liquide. Les 260 L/min ne sont pas un point de mesure apparié.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.prowin-tools.com/wp-content/uploads/2023/05/Air-Painting-ToolsNew.pdf#page=17",
+          "sha256": "2cd45573cff8decba50b2fbbfe2127d8e4bc1c3f1fdb6550e2f2467703941213"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/lime-bande-prowin-as-802/",
+      "contentHash": "38b6e046ecd912b83ccb0f6eec345fa8ad4369597e2f367afb2e0ab428566cfa",
+      "neighbors": [
+        "/outils-pneumatiques/lime-bande-prowin-as-803/",
+        "/outils-pneumatiques/lime-bande-prowin-as-901d/"
+      ],
+      "contextHash": "a7ccea232f0e5b8a03a9fd8c4c8d503e39d43515d6959fdf8ffcc4a49c4f5987",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue ProWin p. 69, AS-802 à bande 10 × 330 mm, 16 000 tr/min et 260 mm. Les AS-803 et AS-901D emploient 20 × 520 et 60 × 260 mm. Le consommable et la longueur changent le dégagement sans déduire un rendement de ponçage. Les 359 L/min ne précisent pas le régime ni la pression de mesure.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.prowin-tools.com/wp-content/uploads/2023/05/Air-Painting-ToolsNew.pdf#page=69",
+          "sha256": "2cd45573cff8decba50b2fbbfe2127d8e4bc1c3f1fdb6550e2f2467703941213"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/pistolet-peinture-lvlp-prowin-kl-410m-10/",
+      "contentHash": "c858f3e222652bd04a63c8477cf964d7f4227a076667eafbfa8c02032f79e8c5",
+      "neighbors": [
+        "/outils-pneumatiques/pistolet-peinture-lvlp-prowin-kl-410m-12/",
+        "/outils-pneumatiques/pistolet-peinture-lvlp-prowin-kl-410m-13/"
+      ],
+      "contextHash": "2a9979c4695b612a4fec83a91d153ed313153639ff622b86734c7eb47436fe91",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue ProWin p. 13, SG028-410-10 : buse 1,0 mm pour une largeur de jet de 290 mm. Les KL-410M-12 et -13 utilisent 1,2 et 1,3 mm et 300 mm dans la table. Les 270 L/min communs ne permettent pas d'ignorer la buse et ne donnent pas un point de consommation apparié.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.prowin-tools.com/wp-content/uploads/2023/05/Air-Painting-ToolsNew.pdf#page=13",
+          "sha256": "2cd45573cff8decba50b2fbbfe2127d8e4bc1c3f1fdb6550e2f2467703941213"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/pistolet-peinture-prowin-k-100g-08/",
+      "contentHash": "78be666de7caf8b6d54639c2aa12f3de7a38d74f6b678e7cfb409c8ddba346a0",
+      "neighbors": [
+        "/outils-pneumatiques/pistolet-peinture-prowin-k-100g-18/",
+        "/outils-pneumatiques/pistolet-peinture-prowin-k-100p-08/"
+      ],
+      "contextHash": "8ccbc7586abbabd974095e3aff8dbe77264063ea4915207074f05b7772fbbd0d",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue ProWin p. 22, SG008-100-08 : buse 0,8 mm, jet publié 230 mm. Le K-100G-18 monte à 1,8 mm et 280 mm; le K-100P-08 conserve la buse mais passe à 270 mm dans l'autre configuration. La buse seule n'identifie donc pas l'ensemble de pulvérisation. Les 200 L/min sans pression de mesure restent documentaires.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.prowin-tools.com/wp-content/uploads/2023/05/Air-Painting-ToolsNew.pdf#page=22",
+          "sha256": "2cd45573cff8decba50b2fbbfe2127d8e4bc1c3f1fdb6550e2f2467703941213"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/polisseuse-prowin-as-1062/",
+      "contentHash": "bf610ece1a7d53a8d39d23bd554cdc222d9c4f360ad86d4fa50e21f3becd851f",
+      "neighbors": [
+        "/outils-pneumatiques/polisseuse-prowin-as-210p/",
+        "/outils-pneumatiques/polisseuse-prowin-as-211p/"
+      ],
+      "contextHash": "18f49c02734c51f5fb1f73e18d4f62bb8e22434874f5222a892763bab0a312bd",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue ProWin p. 65 : polisseuse AS-1062, plateau AS-3505 de 75 mm, 6 000 tr/min à vide, 130 mm et 0,6 kg. Les AS-210P et AS-211P utilisent 178 mm à 2 300 tr/min. Le diamètre et la vitesse caractérisent le montage et l'accès aux petites zones. La ligne ne donne pas de consommation appariée.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.prowin-tools.com/wp-content/uploads/2023/05/Air-Painting-ToolsNew.pdf#page=65",
+          "sha256": "2cd45573cff8decba50b2fbbfe2127d8e4bc1c3f1fdb6550e2f2467703941213"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/ponceuse-orbitale-prowin-as-1061/",
+      "contentHash": "f4bb453d4d03a18fadb80df6d8d86e76188a2efb243ac64585cebbd3ec3cfd6c",
+      "neighbors": [
+        "/outils-pneumatiques/ponceuse-orbitale-prowin-as-301/",
+        "/outils-pneumatiques/ponceuse-orbitale-prowin-as-361/"
+      ],
+      "contextHash": "c1e42ed82d4f79d41288ddf28fc7e778f59367f747be46738c4e6a0b9380855f",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue ProWin p. 65, AS-1061 orbitale de poche : plateau AS-3505 de 75 mm, 15 000 tr/min et longueur 118 mm. Les AS-301 et AS-361 grandissent à 123 et 148 mm et annoncent 6 000 tr/min. Distinguer diamètre et vitesse; le diamètre d'orbitage et la consommation ne sont pas mesurés dans la ligne.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.prowin-tools.com/wp-content/uploads/2023/05/Air-Painting-ToolsNew.pdf#page=65",
+          "sha256": "2cd45573cff8decba50b2fbbfe2127d8e4bc1c3f1fdb6550e2f2467703941213"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/ponceuse-pneumatique-prowin-as-1060/",
+      "contentHash": "869a608c17f268c6c849b16df7110615d731e1eb287032d2eab64fd17bec8bd8",
+      "neighbors": [
+        "/outils-pneumatiques/ponceuse-pneumatique-prowin-as-120/",
+        "/outils-pneumatiques/ponceuse-pneumatique-prowin-as-800/"
+      ],
+      "contextHash": "f14c9413b2a6d9b8cfa1e5fdb50a6318cea59b399b2f373335a31b0b45b268ec",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue ProWin p. 65, AS-1060 de surface : plateau PR-304 de 75 mm, 15 000 tr/min à vide, longueur 109 mm et 0,45 kg. L'AS-120 est une ponceuse d'angle de 30 mm et l'AS-800 à patins un autre montage. Le support et l'encombrement sont propres à la référence. Aucun point débit-pression.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.prowin-tools.com/wp-content/uploads/2023/05/Air-Painting-ToolsNew.pdf#page=65",
+          "sha256": "2cd45573cff8decba50b2fbbfe2127d8e4bc1c3f1fdb6550e2f2467703941213"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/burineur-zipp-zas132/",
+      "contentHash": "ce1fd55cd7d93bd5ab98b25315c2f62f4026315b231f246abe11c215cb92b479",
+      "neighbors": [
+        "/outils-pneumatiques/burineur-zipp-zah-392k/",
+        "/outils-pneumatiques/burineur-zipp-zp232/"
+      ],
+      "contextHash": "c9649f2f15eca96d2562c8212167e1f81159ed17dd97dae43fe60abc53faa82c",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue ZIPP p. 167, ZAS132 : burineur de décrassage, 2 800 coups/min, course 24 mm et masse 0,9 kg. Le ZP232 voisin atteint 4 800 coups/min et 0,72 kg; le ZAH-392K relève de la famille des coffrets de burinage. La cadence et le montage diffèrent. Les 60 L/min sont moyens; 6,2 bar est la recommandation maximale de la page.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.airtools.com.tw/wp-content/uploads/ZIPP-TOOL-General-Catalog.pdf#page=167",
+          "sha256": "a775ada40d09420c6d5c77f5da66defb2adf2c36c5e32f2a047afa188fd38df3"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/cle-a-chocs-zipp-zaw-412lb2/",
+      "contentHash": "c838aaeb4cad72931fd6f0fcba3a04a4d062d946b31cb09b64a65a8aefef8127",
+      "neighbors": [
+        "/outils-pneumatiques/cle-a-chocs-zipp-zaw-412b2/",
+        "/outils-pneumatiques/cle-a-chocs-zipp-zaw-412lb3/"
+      ],
+      "contextHash": "29c6efa7aba786cab3023c9e23ddd15e976237eda61c9dc8ec74d2c699c95737",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue ZIPP p. 10, ZAW-412LB2 : carré 1/4 pouce, deux marteaux, 13 000 tr/min, corps de 145 mm. La LB3 change la sortie en 3/8 pouce et la B2 à sortie comparable est annoncée à 11 000 tr/min. Le montage de douille distingue les variantes. Les 198 L/min moyens et la consigne de service ne constituent pas un profil en charge.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.airtools.com.tw/wp-content/uploads/ZIPP-TOOL-General-Catalog.pdf#page=10",
+          "sha256": "a775ada40d09420c6d5c77f5da66defb2adf2c36c5e32f2a047afa188fd38df3"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/cle-a-cliquet-zipp-zrw-917ls/",
+      "contentHash": "dbee6ddafd5eb0b0d2b7d5caca47ff52ac3af320f39f322624f61c1f1d2377f1",
+      "neighbors": [
+        "/outils-pneumatiques/cle-a-cliquet-zipp-zrw-919ls/",
+        "/outils-pneumatiques/cle-a-cliquet-zipp-zrw-920ls/"
+      ],
+      "contextHash": "fcc66db100b83bf2dddc0a2e1d643958d85fd83d177b2887b9b86c310f7abad8",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue ZIPP p. 23 : la famille ZRW-917LS a des options 6 mm et 1/4 pouce, 250 tr/min et corps de 282 mm. Les ZRW-919LS et ZRW-920LS descendent à 180 et 150 tr/min. Vérifier la sortie exacte du kit, la page identifie distinctement les embouts dédiés. Les 127 L/min sont moyens et les 6,2 bar sont de service.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.airtools.com.tw/wp-content/uploads/ZIPP-TOOL-General-Catalog.pdf#page=23",
+          "sha256": "a775ada40d09420c6d5c77f5da66defb2adf2c36c5e32f2a047afa188fd38df3"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/marteau-a-river-zipp-zrh-197p/",
+      "contentHash": "eee45c36ce6ba92f03265df774feb9fd866f40be1fcab8a4dae7ec6d23ab344a",
+      "neighbors": [
+        "/outils-pneumatiques/marteau-a-river-zipp-zrh-195p/",
+        "/outils-pneumatiques/marteau-a-river-zipp-zrh-199p/"
+      ],
+      "contextHash": "dcbdb426d264a05f7398d1dc202590696db01aa84fc49542a395926587a5c75c",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue ZIPP p. 90, ZRH-197P pistolet 7X : queue de 0,498 pouce, course de 147,6 mm et 900 coups/min. Les ZRH-195P et ZRH-199P conservent la queue mais ont des courses de 68,3 et 98,4 mm. La course et la capacité de rivet par matière changent, indépendamment de la consommation moyenne de 260 L/min.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.airtools.com.tw/wp-content/uploads/ZIPP-TOOL-General-Catalog.pdf#page=90",
+          "sha256": "a775ada40d09420c6d5c77f5da66defb2adf2c36c5e32f2a047afa188fd38df3"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/meuleuse-zipp-zag-965r/",
+      "contentHash": "c9bf95f560afaecc815316a0fa49835459c0a33c24a7dc3093be4e36f90ab6ea",
+      "neighbors": [
+        "/outils-pneumatiques/meuleuse-zipp-zag-9656r/",
+        "/outils-pneumatiques/meuleuse-zipp-zag-966r/"
+      ],
+      "contextHash": "83bd1f3050be7e2d22e1b3d6703751c0f7bade50e9797bce05b45d6473168b42",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue ZIPP p. 123, ZAG-965R : meuleuse d'angle 4 pouces, variantes de filetage 3/8-24 ou M10 × 1,5, 11 000 tr/min à vide. Les ZAG-9656R et ZAG-966R portent respectivement des disques 4,5 et 5 pouces à vitesse comparable. Vérifier disque, filetage et protection pour la configuration exacte. Les 3,8 CFM sont moyens sans pression de mesure appariée.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.airtools.com.tw/wp-content/uploads/ZIPP-TOOL-General-Catalog.pdf#page=123",
+          "sha256": "a775ada40d09420c6d5c77f5da66defb2adf2c36c5e32f2a047afa188fd38df3"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/perceuse-zipp-zd2320l/",
+      "contentHash": "faef0d41691f3f8bfd0f324a367dfbf5140bfb31157c07a49b67117bcad09cbc",
+      "neighbors": [
+        "/outils-pneumatiques/perceuse-zipp-zd2320/",
+        "/outils-pneumatiques/perceuse-zipp-zd2328l/"
+      ],
+      "contextHash": "70975c56e375aea1a7f5c830be156120685eebe1be3ea72cb8f5aa3245391a21",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue ZIPP p. 110, ZD2320L : tête d'angle, mandrin de 3 mm, 4 000 tr/min, 333 mm et 0,75 kg. La ZD2320 de même famille mesure 256 mm; la ZD2328L est dans une autre série de percage angulaire du catalogue. La longueur et le mandrin déterminent l'accès et l'outil rapporté. Les 84 L/min de la table ne donnent pas un point débit-pression apparié.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.airtools.com.tw/wp-content/uploads/ZIPP-TOOL-General-Catalog.pdf#page=110",
+          "sha256": "a775ada40d09420c6d5c77f5da66defb2adf2c36c5e32f2a047afa188fd38df3"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/ponceuse-bande-zipp-zbs-382n5/",
+      "contentHash": "af95fb9e85ba4fa48555b2ae857f0dcdc7a81905cb604148360381608b7f5e36",
+      "neighbors": [
+        "/outils-pneumatiques/ponceuse-bande-zipp-zbs-382n/",
+        "/outils-pneumatiques/ponceuse-bande-zipp-zbs-382n1/"
+      ],
+      "contextHash": "bcb7651d10be268361f724ff475dad551119fc198ca91d49c9058e71026cccf8",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue ZIPP p. 133 : ZBS-382N5 à galet acier, bande 13 × 330 mm, 17 000 tr/min et 326 mm. La ZBS-382N reçoit une bande de 10 × 330 mm à même longueur de corps. La N1 appartient à la même famille mais pèse 1,3 kg contre 0,9 kg. La largeur de bande et le galet orientent la sélection. Les 4 CFM n'ont pas de pression de mesure appariée.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.airtools.com.tw/wp-content/uploads/ZIPP-TOOL-General-Catalog.pdf#page=133",
+          "sha256": "a775ada40d09420c6d5c77f5da66defb2adf2c36c5e32f2a047afa188fd38df3"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/ponceuse-orbitale-zipp-zos-214-n6/",
+      "contentHash": "5950cceea1b1e0ebcc25688b3a6395a8570ac992c101b19d7803531cc75bb1ba",
+      "neighbors": [
+        "/outils-pneumatiques/ponceuse-orbitale-zipp-zos-214-c6/",
+        "/outils-pneumatiques/ponceuse-orbitale-zipp-zos-214-n5/"
+      ],
+      "contextHash": "7bdde18484ec90b46f3d6d6deb02e0a7dfe7982cdbee26fc42c27f5670589f97",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue ZIPP p. 140 : ZOS-214-N6 sans aspiration, plateau 150 mm, orbite 5 mm et 11 000 tr/min. La C6 utilise une aspiration centrale à même taille; la N5 reste sans aspiration avec plateau 125 mm. Les besoins de collecte et de plateau diffèrent. Les 1,6 CFM moyens ne qualifient pas le débit à un point de mesure.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.airtools.com.tw/wp-content/uploads/ZIPP-TOOL-General-Catalog.pdf#page=140",
+          "sha256": "a775ada40d09420c6d5c77f5da66defb2adf2c36c5e32f2a047afa188fd38df3"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/riveteuse-zipp-zpr1116t-3j/",
+      "contentHash": "515a7bd59180038b4afc8cd0f9d27ac9ce7271fb3c1c586d2310d14172e0f708",
+      "neighbors": [
+        "/outils-pneumatiques/riveteuse-zipp-zpr1016t/",
+        "/outils-pneumatiques/riveteuse-zipp-zrn106/"
+      ],
+      "contextHash": "f1a16eb62648d64255fbd50447db1225bdbc11410d7d3488fe4415a7b8cc1666",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue ZIPP p. 50 : ZPR1116T-3J hydropneumatique à trois mors, traction 1 045 kgf et course 16 mm. Elle fournit aussi un nez de 6,4 mm, stipulé pour rivets aveugles aluminium ou acier, alors que la ZPR1016T est la version 3/16 pouce. La ZRN106 relève du montage d'écrous à riveter. La table distingue 6,2 bar de service et un volume moyen par action, non utilisé comme débit moteur.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.airtools.com.tw/wp-content/uploads/ZIPP-TOOL-General-Catalog.pdf#page=50",
+          "sha256": "a775ada40d09420c6d5c77f5da66defb2adf2c36c5e32f2a047afa188fd38df3"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/scie-zipp-zs317m/",
+      "contentHash": "0b4d4f8d69ce4c1f2d1c5581b1e623378e918abca5f1b43bd28844f5a7e4c236",
+      "neighbors": [
+        "/outils-pneumatiques/scie-zipp-zs311m/",
+        "/outils-pneumatiques/scie-zipp-zs312m/"
+      ],
+      "contextHash": "242c69a35cdd421c4d00665d44ed3e10675fd8099355b3937ba44d9b9d3efc45",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue ZIPP p. 98 : ZS317M à corps métallique, course 20 mm, 5 800 coups/min et 0,53 kg. Les ZS311M et ZS312M sont à 10 mm et 10 000 coups/min. Le choix de course, de lame et de dégagement est distinct. Les 195 L/min sont moyens; les 6,2 bar de service ne qualifient pas un débit maximal.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.airtools.com.tw/wp-content/uploads/ZIPP-TOOL-General-Catalog.pdf#page=98",
+          "sha256": "a775ada40d09420c6d5c77f5da66defb2adf2c36c5e32f2a047afa188fd38df3"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/visseuse-zipp-zb46ccq/",
+      "contentHash": "677d521b8f3080ccbdea4944b4ec6a2e980221b5aa263d8d88b64692200239a8",
+      "neighbors": [
+        "/outils-pneumatiques/visseuse-zipp-zb49ccq/",
+        "/outils-pneumatiques/visseuse-zipp-zb66ccq/"
+      ],
+      "contextHash": "f4a7c00960fc07f6f107b2c4875e6be8b475887d80b212dbcfa95741387419b9",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue ZIPP p. 29, ZB46CCQ : 2 200 tr/min et capacité M2,2 à M4,5 dans la colonne de l'assemblage dur. Les ZB49CCQ et ZB66CCQ sont à 1 800 et 1 000 tr/min. Les colonnes d'assemblages durs et souples doivent rester distinctes pour choisir. La table d'air ne démontre pas un besoin continu à un point de mesure apparié.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.airtools.com.tw/wp-content/uploads/ZIPP-TOOL-General-Catalog.pdf#page=29",
+          "sha256": "a775ada40d09420c6d5c77f5da66defb2adf2c36c5e32f2a047afa188fd38df3"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/cle-a-chocs-vessel-gt-1600vph/",
+      "contentHash": "5bb9e44c16aa68dc00bce5f5e41772842b3ec173d3ac0a9685b6c6ba8b9d03f4",
+      "neighbors": [
+        "/outils-pneumatiques/cle-a-chocs-vessel-gt-1600vp/",
+        "/outils-pneumatiques/cle-a-chocs-vessel-gt-1600vphl/"
+      ],
+      "contextHash": "add240ca7e0d76de0d2d264aff6362c15697dc034e354d3a8010413fdf3aa4eb",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue VESSEL p. 17, EDP 336012 : carré 12,7 mm, plage 49–284,3 Nm, maximum 352 Nm, 8 200 tr/min et longueur de 174,5 mm hors accessoires. La GT-1600VP tourne à 8 500 tr/min et la VPHL garde les couples dans 202,5 mm. Choisir le dégagement avant d'extrapoler un serrage. Les 0,4 m³/min sont de régime non précisé malgré 0,6 MPa de service.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.vessel.co.jp/userfiles/airtools/air-tools_E.pdf#page=17",
+          "sha256": "16761fb825c735f6ebff0614f708d44f28eb21392b11568d7224019e2dc296d0"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/meuleuse-vessel-gt-mg35-12cr/",
+      "contentHash": "0d5ef7a65e07e41c6c23b81f34a23aba4d4b088db083da14275697d404c6ec8e",
+      "neighbors": [
+        "/outils-pneumatiques/meuleuse-vessel-gt-mg35-12cc/",
+        "/outils-pneumatiques/meuleuse-vessel-gt-mg35sar/"
+      ],
+      "contextHash": "d5d2ba89eb43049f4a847b7ab6a0d9e2ea425ccd45ade347b531a425ff11edd0",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue VESSEL p. 34, EDP 310748 : pince standard 3 mm, corps 151 mm et 160 g, 35 000 tr/min. La GT-MG35-12CC garde la pince à 183 mm et 305 g, la GT-MG35SAR utilise la pince 6 mm. Le montage et le gabarit différencient les travaux. Les 0,16 m³/min ne précisent pas le régime; 0,6 MPa est une pression de service.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.vessel.co.jp/userfiles/airtools/air-tools_E.pdf#page=34",
+          "sha256": "16761fb825c735f6ebff0614f708d44f28eb21392b11568d7224019e2dc296d0"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/perceuse-vessel-gt-d60-30/",
+      "contentHash": "ba9d2c65906f71d406df0c33bca9e6c83cd0e1711e1111116d37bef0dca880be",
+      "neighbors": [
+        "/outils-pneumatiques/perceuse-vessel-gt-cd60-34/",
+        "/outils-pneumatiques/perceuse-vessel-gt-d60-45/"
+      ],
+      "contextHash": "d82aa7dee7aedf650c5975bc50a74c20df3be0ed3d8e1cc1db2cb5a40373786e",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue VESSEL p. 39, EDP 310603 : capacité acier 6 mm, 3 000 tr/min, 188 mm et 880 g. La GT-D60-45 est à 4 500 tr/min dans la même longueur; la GT-CD60-34 démarre par poussée dans un corps de 250 mm. Distinguer commande et vitesse. Les 0,52 m³/min sont de régime non précisé dans la table.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.vessel.co.jp/userfiles/airtools/air-tools_E.pdf#page=39",
+          "sha256": "16761fb825c735f6ebff0614f708d44f28eb21392b11568d7224019e2dc296d0"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/visseuse-vessel-gt-h5r/",
+      "contentHash": "d5d9e3c1f280e434b3acfcf95bd616264eb9633cbe6138d217214fd4a9bd96fa",
+      "neighbors": [
+        "/outils-pneumatiques/visseuse-vessel-gt-h4r/",
+        "/outils-pneumatiques/visseuse-vessel-gt-h5p/"
+      ],
+      "contextHash": "ff57d6c16369acf03c653cda5ff2d204032745d945f6d91fd150516af5d5ffc9",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue VESSEL p. 9, EDP 311066 : sortie hexagonale 6,35 mm, démarrage par poussée, vis ordinaires 4–5 mm, 1 500 tr/min et 225 mm. La H4R vise 3–4 mm; la H5P de capacité similaire utilise le levier et mesure 235 mm. Les capacités dépendent du type de vis. Les 0,25 m³/min à régime non indiqué ne sont pas un point de calcul.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.vessel.co.jp/userfiles/airtools/air-tools_E.pdf#page=9",
+          "sha256": "16761fb825c735f6ebff0614f708d44f28eb21392b11568d7224019e2dc296d0"
+        }
+      ]
+    },
+    {
+      "path": "/compresseurs/chicago-pneumatic-cpm75-50-hz-10-bar-std-groupe-fixe-au-sol-sans-secheur-vitesse-fixe/",
+      "contentHash": "2fc28d68d9080fc2d28d97ff70e0bb685bc17ba6316b7230b587721c0969322d",
+      "neighbors": [
+        "/compresseurs/chicago-pneumatic-cpm75-50-hz-7-5-bar-std-groupe-fixe-au-sol-sans-secheur-vitesse-fixe/"
+      ],
+      "contextHash": "fa8532d2a88c3cc3107f238ee6662eeca1410cb0413b8a78ebb3ad3de27c8a6e",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Table Chicago Pneumatic CPM75 standard 50 Hz p. 7 : 55 kW, 10 bar maximum, FAD 520 m³/h à 9,5 bar de référence, soit 8 666,667 L/min. La variante 7,5 bar est à 617 m³/h à 7 bar. Comparer la capacité au point documenté sans interpolation entre déclinaisons. Montage standard au sol, taux de marche non quantifié dans la table.",
+      "sourceDocuments": [
+        {
+          "url": "https://compressors.cp.com/content/dam/brands/Chicago%20Pneumatic/compressors/cpvsm-75-120-%282024%29/leaflets/CP%28WW%29%20CPI75-120%20CPM75-120%20%20CPVSM75-120%206999%206106%2082_EN.pdf#page=7",
+          "sha256": "f4f20b2a4b11c06341f00b6f37e343e791088aaf4631ecd0b188170df2ba91ca"
+        }
+      ]
+    },
+    {
+      "path": "/compresseurs/chicago-pneumatic-cpm75-50-hz-7-5-bar-std-groupe-fixe-au-sol-sans-secheur-vitesse-fixe/",
+      "contentHash": "dab191795c960f0754e1aed77ffafd6b1e5a01e4bb8b90667914a389416f5ad2",
+      "neighbors": [
+        "/compresseurs/chicago-pneumatic-cpm75-50-hz-10-bar-std-groupe-fixe-au-sol-sans-secheur-vitesse-fixe/"
+      ],
+      "contextHash": "6be1b8c009f8694176b0b4c12fb641cdbe7debcdab853f0ffe6c5527711d349a",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Table Chicago Pneumatic CPM75 standard 50 Hz p. 7 : 55 kW, maximum 7,5 bar, FAD 617 m³/h à la référence 7 bar, soit 10 283,333 L/min. Le CPM75 10 bar rapporte 520 m³/h à 9,5 bar. Les deux lignes sont des configurations, pas des mesures interchangeables. Montage au sol et pas de taux de marche numérique étayé.",
+      "sourceDocuments": [
+        {
+          "url": "https://compressors.cp.com/content/dam/brands/Chicago%20Pneumatic/compressors/cpvsm-75-120-%282024%29/leaflets/CP%28WW%29%20CPI75-120%20CPM75-120%20%20CPVSM75-120%206999%206106%2082_EN.pdf#page=7",
+          "sha256": "f4f20b2a4b11c06341f00b6f37e343e791088aaf4631ecd0b188170df2ba91ca"
+        }
+      ]
+    },
+    {
+      "path": "/compresseurs/elgi-eg-160-p-50-hz-5-5-bar-groupe-fixe-au-sol-sans-secheur-vitesse-fixe/",
+      "contentHash": "c3472fe59772977d7fe67f4fa1e479e3b845e3dfd2cc00d84c64d808778d6efb",
+      "neighbors": [
+        "/compresseurs/elgi-eg-160-p-50-hz-8-bar-groupe-fixe-au-sol-sans-secheur-vitesse-fixe/"
+      ],
+      "contextHash": "6b10045d1f31f1e8ac51e5bb3c815454c5996819f4d45f9c0b306833af0664e5",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Table ELGi p. 8, EG 160-P fixe 160 kW : 31,14 m³/min FAD à 4,5 bar, décharge 5,5 bar. La variante 8 bar est déclarée à 30,8 m³/min à 7 bar. La note ISO 1217 annexe C vise le groupe complet en sortie après séparateur. Les deux pressions de mesure doivent rester séparées, cycle non renseigné.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.elgi.com/in/wp-content/uploads/2019/06/EG-Premium-90-160-catalogue_India.pdf#page=8",
+          "sha256": "2b9f43ec8dff222a8f93b9217c688172836c6c783a2c5af2c5e44ebf448f8b9d"
+        }
+      ]
+    },
+    {
+      "path": "/compresseurs/elgi-eg-160-p-50-hz-8-bar-groupe-fixe-au-sol-sans-secheur-vitesse-fixe/",
+      "contentHash": "ed936368d88abd07e304955d9e56634920d2ab1c73a125d806efbe8c5bd5197f",
+      "neighbors": [
+        "/compresseurs/elgi-eg-160-p-50-hz-5-5-bar-groupe-fixe-au-sol-sans-secheur-vitesse-fixe/"
+      ],
+      "contextHash": "a9c50bf47ffe388aa6c778ec49f401fac0c071cd79da04c05a6c29cf2d81a138",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Table ELGi p. 8, EG 160-P fixe 160 kW : FAD 30,8 m³/min sous 7 bar, décharge 8 bar. Le modèle 5,5 bar déclare 31,14 m³/min au point 4,5 bar. La note ISO 1217 annexe C décrit le groupe complet après séparateur. La pression de décharge ne permet pas d'attribuer le débit au palier 8 bar, cycle non renseigné.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.elgi.com/in/wp-content/uploads/2019/06/EG-Premium-90-160-catalogue_India.pdf#page=8",
+          "sha256": "2b9f43ec8dff222a8f93b9217c688172836c6c783a2c5af2c5e44ebf448f8b9d"
+        }
+      ]
+    },
+    {
+      "path": "/compresseurs/quincy-qgs-50c/",
+      "contentHash": "64eccf59bc03f9cc479b4e2b66200ddcdee64f7ad2e8625c79b120d2ed109e11",
+      "neighbors": [
+        "/compresseurs/quincy-qgs-40c/",
+        "/compresseurs/quincy-qgs-60/"
+      ],
+      "contextHash": "f934a4717c7281a37c1de56ec6c993ceb3fdf58c60a5f731b213a68e8d51ef46",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Brochure Quincy p. 2 : QGS-50C fixe, 50 hp et 203,1 cfm au point 125 psig, soit 5 751,151 L/min sous environ 8,618 bar à partir des facteurs NIST. Le QGS-40C est à 176,1 cfm et le QGS-60 à 262,5 cfm au même point. La référence de pression n'est pas une limite mécanique générale. La table ne qualifie ni réservoir ni cycle.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+          "sha256": "54261aea6ce018543862aec8b3e7bf113ac315d17d7b9d65ab780e181f5abc4c"
+        },
+        {
+          "url": "https://www.quincycompressor.com/wp-content/uploads/2023/12/QC-QGS-QGSV-4p-AP-1-min.pdf#page=2",
+          "sha256": "3846893a6d89c68cf8053db3ba68ff0fdc4a1b20e9f71940c73a2813bb8245f8"
+        }
+      ]
+    },
+    {
+      "path": "/compresseurs/quincy-qgs-60/",
+      "contentHash": "da0b18ff9ee0c249132447cde92be66f157e438e4fc588d93faae20d56765f56",
+      "neighbors": [
+        "/compresseurs/quincy-qgs-30/",
+        "/compresseurs/quincy-qgs-50c/"
+      ],
+      "contextHash": "aa87beab25e7f3a392144ab2efcfe9e526dc50fe9146caa9bce800b0afcc4376",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Brochure Quincy p. 2 : QGS-60 fixe, 60 hp et 262,5 cfm à 125 psig, soit 7 433,172 L/min sous environ 8,618 bar à partir des facteurs NIST. Le QGS-50C publie 203,1 cfm et le QGS-30 113,8 cfm au point de pression correspondant. Le débit de version et la puissance restent propres au groupe. La table ne qualifie ni réservoir ni cycle.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+          "sha256": "54261aea6ce018543862aec8b3e7bf113ac315d17d7b9d65ab780e181f5abc4c"
+        },
+        {
+          "url": "https://www.quincycompressor.com/wp-content/uploads/2023/12/QC-QGS-QGSV-4p-AP-1-min.pdf#page=2",
+          "sha256": "3846893a6d89c68cf8053db3ba68ff0fdc4a1b20e9f71940c73a2813bb8245f8"
+        }
+      ]
+    },
+    {
+      "path": "/compresseurs/sullair-ls110v/",
+      "contentHash": "95dd537bb417dc17cd19bd8414adb6fdde2781a81db2c4600e92ae40ca906b15",
+      "neighbors": [
+        "/compresseurs/sullair-ls110/",
+        "/compresseurs/sullair-ls90v/"
+      ],
+      "contextHash": "eb44a0db5587e0d72c5047991dedeef7cd908e1ea6222ec74766d70412724a8d",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue Sullair p. 20, ligne LS110V, moteur 110 kW : FAD de 559 cfm à 175 psi, soit environ 15 829,116 L/min au point 12,066 bar avec les facteurs NIST. Le LS110 de même puissance annonce 568 cfm et le LS90V, 459 cfm. ISO 1217 annexe C s'applique à la table. Comparer mode de régulation et capacité à ce point; aucun cycle ou stockage chiffré retenu.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+          "sha256": "54261aea6ce018543862aec8b3e7bf113ac315d17d7b9d65ab780e181f5abc4c"
+        },
+        {
+          "url": "https://www.sullair.com/sites/default/files/2025-06/LIT_LS%20Brochure_en.pdf#page=20",
+          "sha256": "b5334d2e14ba868abae9d11191aa45a30e2ea9755e0ccbf4f32c4c8e16b7edc8"
+        }
+      ]
+    },
+    {
+      "path": "/compresseurs/sullair-ls90/",
+      "contentHash": "80517cde8bf5d520cd5406b2e678ab5f19ded016682793ec53692d772c55ec8e",
+      "neighbors": [
+        "/compresseurs/sullair-ls110/",
+        "/compresseurs/sullair-ls90v/"
+      ],
+      "contextHash": "eb44a0db5587e0d72c5047991dedeef7cd908e1ea6222ec74766d70412724a8d",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue Sullair p. 20, ligne LS90, 90 kW : FAD 469 cfm à 175 psi, environ 13 280,6 L/min à 12,066 bar. Le LS90V à variateur est à 459 cfm et le LS110 à 568 au même point. Le tableau distingue puissance et régulation; le point ISO 1217 annexe C ne fournit pas le cycle de service.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+          "sha256": "54261aea6ce018543862aec8b3e7bf113ac315d17d7b9d65ab780e181f5abc4c"
+        },
+        {
+          "url": "https://www.sullair.com/sites/default/files/2025-06/LIT_LS%20Brochure_en.pdf#page=20",
+          "sha256": "b5334d2e14ba868abae9d11191aa45a30e2ea9755e0ccbf4f32c4c8e16b7edc8"
+        }
+      ]
+    },
+    {
+      "path": "/compresseurs/swan-sdu-310cd/",
+      "contentHash": "02798aab5ebbdf7e2977bd5928336bd77809523c3c9c17274b06d2d934a160a4",
+      "neighbors": [
+        "/compresseurs/swan-sdu-310c-1/",
+        "/compresseurs/swan-sdu-415cd/"
+      ],
+      "contextHash": "589ffd5957e4d8822d922d3447c3c3bb9f145eab1aac5d4a94de6b60d038882d",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue SWAN p. 6, ligne SDU-310CD avec traitement : 7,5 kW et 793 L/min FAD à 8 kgf/cm², convertis en environ 7,845 bar via NIST. Le SDU-310C-1 du même moteur annonce 885 L/min et le SDU-415CD atteint 1 225 L/min avec 11 kW. Ne pas reprendre le débit de la version sans traitement ni inventer de capacité de cuve ou de taux de marche.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+          "sha256": "54261aea6ce018543862aec8b3e7bf113ac315d17d7b9d65ab780e181f5abc4c"
+        },
+        {
+          "url": "https://www.swan-aircompressor.com/en/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBZzBQIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--f21f3a426d479c9a27849c7f499ea9b940b557b7/Oil-less%20Compressor%20Series.pdf?disposition=preview#page=6",
+          "sha256": "ba27dceb7bc711898ad3b2f485fdb7734a1487fb2494d253ac319020abe9821b"
+        }
+      ]
+    },
+    {
+      "path": "/compresseurs/sullivan-palatek-sp13-40/",
+      "contentHash": "8b0a6bbfbbd4199901273761884223be16845d8c6caddb8357a8c69747f4a7f1",
+      "neighbors": [
+        "/compresseurs/sullivan-palatek-sp11-40/",
+        "/compresseurs/sullivan-palatek-sp13-50/"
+      ],
+      "contextHash": "da6a1e2cb31a3d1afcae1cdb2687aad37dbb6931aeae6510061a5c4ec7c6a02b",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Table fabricant SP13, SP13-40 fixe de 40 hp : 170,1 acfm à 125 psig, soit environ 4 816,695 L/min à 8,618 bar via NIST. Le SP11-40 fixe annonce 158,1 acfm à la même pression et le SP13-50 a une puissance différente. La capacité est attachée à sa colonne de pression, les autres variantes et réservoirs restent séparés. Cycle non renseigné.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+          "sha256": "54261aea6ce018543862aec8b3e7bf113ac315d17d7b9d65ab780e181f5abc4c"
+        },
+        {
+          "url": "https://www.sullivan-palatek.com/product-detail/sp13-series-40-60hp/",
+          "sha256": "7e2e913a699c6635e10f843c7be6579bee77a3596c6828359e48051701a4b9a7"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/cle-a-chocs-sealey-gsa6006/",
+      "contentHash": "f719acd83034eaf65c40e6b322860c4899b147f3a0e2123dd93d00d8bd8c166e",
+      "neighbors": [
+        "/outils-pneumatiques/cle-a-chocs-sealey-gsa6000/",
+        "/outils-pneumatiques/cle-a-chocs-sealey-gsa6002/"
+      ],
+      "contextHash": "e21fdf942c7774308f075b4b8938619438f41ce84c3c9cfb50710a6297da3b06",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Fiche Sealey GSA6006 : sortie 1/2 pouce, mécanisme à deux marteaux, 8 500 tr/min et desserrage maximal déclaré de 1 600 Nm. Les GSA6000/GSA6002 donnent 9 800/8 000 tr/min et une pression de service publiée de 114 psi, contre 90 psi pour la GSA6006. La configuration de service et le desserrage sont propres à la fiche. Les 6,5 CFM ne sont pas un débit de charge apparié.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.sealey.co.uk/generation-composite-twin-hammer-air-impact-wrench-1-2-sq-drive-gsa6006/",
+          "sha256": "7b0d2924a96f8a769c2a5d423df92b0d51ef085f90276a079d56e4d87ef4d453"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/cle-a-cliquet-sealey-sa230/",
+      "contentHash": "3d9008f27d2321fe72025655dcf963bf0fed8d23485cef3c7bf2f5fadb8fe6c8",
+      "neighbors": [
+        "/outils-pneumatiques/cle-a-cliquet-sealey-gsa20/",
+        "/outils-pneumatiques/cle-a-cliquet-sealey-sa630/"
+      ],
+      "contextHash": "1d346166e7503292a9956f9793877f6e65b76470f61da76c658b8b9ec6512ce9",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Fiche Sealey SA230 : cliquet compact de 127 mm, carré 1/4, 300 tr/min et maximum 27 Nm. Les SA630 et GSA20 mesurent 197 et 280 mm, à 250 et 150 tr/min. La longueur et la sortie privilégient d'autres accès. Les 3 CFM restent documentaires, sans pression de mesure démontrée par les 90 psi de service.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.sealey.co.uk/super-stubby-air-ratchet-wrench-1-4-sq-drive-sa230/",
+          "sha256": "e0ab355f78e09b54742cb4e77b0d0711ebd7e7767315bd9e99544e961d13efb2"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/derouilleur-a-aiguilles-sealey-sa660/",
+      "contentHash": "8a215457f58d2874c62e815cff200fb4ab0314c9d3cb3897980da3ec3b0def17",
+      "neighbors": [
+        "/outils-pneumatiques/derouilleur-a-aiguilles-sealey-sa50/",
+        "/outils-pneumatiques/derouilleur-a-aiguilles-sealey-sa501/"
+      ],
+      "contextHash": "83d2c9ab5d887534c5c5a54e65cdf320c9671dee00da520743806a8e7433f019",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Fiche Sealey SA660 à corps composite, course 38 mm, 4 500 coups/min et jeu de 19 aiguilles donné comme pièce de remplacement. Les SA50 et SA501 ont une course de 43 mm. La course et le corps affectent le choix et la référence du consommable doit rester explicite. Les 10 CFM et les 90 psi de service ne sont pas un point de mesure apparié.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.sealey.co.uk/premier-composite-pistol-type-air-needle-scaler-sa660/",
+          "sha256": "c822f202e60000f9dcbef3dc166b371a149e8f6a57600adf3d3562b7673cd69f"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/meuleuse-sealey-sa152/",
+      "contentHash": "88206ba7cf2804a535802f2ffc466ec7098d4c6f572bc23734d9924fb6f9809d",
+      "neighbors": [
+        "/outils-pneumatiques/meuleuse-sealey-sa153/",
+        "/outils-pneumatiques/meuleuse-sealey-sa652/"
+      ],
+      "contextHash": "28c3dbc812d9c429ae4e95fb8a256f66c46f5a018d8a4bebcfd587f47e4fd64a",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Fiche Sealey SA152 : meuleuse d'angle à disque 100 mm, 12 000 tr/min à vide. La SA153 utilise un disque de 58 mm à 15 000 tr/min et la SA652 est d'une autre configuration à 25 000 tr/min. Le diamètre et la vitesse admissible du disque déterminent l'accessoire. Les 4 CFM restent sans régime et pression de mesure appariés.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.sealey.co.uk/premier-composite-air-angle-grinder-100mm-sa152/",
+          "sha256": "89b37aed14a5232ee71e22eb9cc0effd6b1b68c987a92109e2514115d2080080"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/perceuse-sealey-sa241/",
+      "contentHash": "bb50c200eed7f6367a4ea7a109f5026dc74ad0799f8f74fece40a55b6eb51825",
+      "neighbors": [
+        "/outils-pneumatiques/perceuse-sealey-gsa231/",
+        "/outils-pneumatiques/perceuse-sealey-sa24/"
+      ],
+      "contextHash": "07131ab27395d0bf2839e6941a911c715959ec2bb604a7bc4b03a1cff41997e9",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Fiche Sealey SA241 : perceuse réversible à mandrin sans clé de 10 mm, 1 800 tr/min. La SA24 garde 10 mm et 1 800 tr/min avec un mandrin à clé; la GSA231 de même diamètre a une vitesse publiée différente. La commande du mandrin change l'usage, sans supposer de débit en charge à partir des 4 CFM.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.sealey.co.uk/reversible-air-drill-10mm-with-keyless-chuck-sa241/",
+          "sha256": "8853e09f89294eb00aac0d1a397b3438700248c1807a35190a53c2edc7c950c2"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/ponceuse-bande-sealey-sa355/",
+      "contentHash": "6a3043a3bfe2688aa9ca5571526c54798193f0f7f3823f30b1c5c1836b39d37f",
+      "neighbors": [
+        "/outils-pneumatiques/ponceuse-bande-sealey-sa35/",
+        "/outils-pneumatiques/ponceuse-bande-sealey-sa354/"
+      ],
+      "contextHash": "7b300ec130d28274221e91933a0034676a091ab61cc5a58f79abfaaa0c62fc08",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Fiche Sealey SA355 : bande 20 × 520 mm, 18 150 tr/min à vide. La SA35 reçoit 10 × 330 mm; la SA354 garde 20 × 520 mm mais annonce 16 000 tr/min. La bande et la vitesse sont distinctes pour choisir. Les 15 CFM ne donnent pas un point de mesure associé aux 90 psi de service.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.sealey.co.uk/premier-air-belt-sander-20-x-520mm-sa355/",
+          "sha256": "688ec2e1be93f3d35bd1d0f54bd851e4f26e9f5d8ed1c7fa73a41e586510f66d"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/ponceuse-orbitale-sealey-gsa05/",
+      "contentHash": "cfa32d253f4e2db24a4c3fc3b8071a51cc239969c3dd7d782fa6971ded335e1b",
+      "neighbors": [
+        "/outils-pneumatiques/ponceuse-orbitale-sealey-gsa04/"
+      ],
+      "contextHash": "dde33a51c723865ff86dc69ac1b00c51b4763138caf98f0cd3f357e5d971c156",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Fiche Sealey GSA05 : plateau autoagrippant 150 mm, orbite 2,5 mm, 10 500 tr/min et sortie pour aspiration centralisée. La GSA04 de mêmes diamètre, orbite et vitesse ne prévoit pas cette sortie. L'interface d'aspiration est une différence utile, distincte de l'échappement de l'outil. Les 3 CFM restent sans point de mesure apparié.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.sealey.co.uk/generation-dust-free-air-palm-random-orbital-sander-150mm-gsa05/",
+          "sha256": "50192ffa0900b26943e9b5c0a52fc8226f1739b7ad0b41c840b055700e8562c8"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/scie-sealey-sa347/",
+      "contentHash": "8aed89464a4f3bda010bbc6d65ec9c8be441ee9c7ca42f8dcf09e02d943fb65c",
+      "neighbors": [
+        "/outils-pneumatiques/scie-sealey-sa34/",
+        "/outils-pneumatiques/scie-sealey-sa342/"
+      ],
+      "contextHash": "6374e153b7aa683fc6e0eacaefaae7800d9ed12f2182b2bcd3193ad9af300e9d",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Fiche Sealey SA347 : corps scie/lime, 7 500 courses/min, course 5,5 mm, capacité publiée 1,2 mm pour acier et aluminium. La SA34 est à 10 mm de course et à capacités 2/2,5 mm distinctes, la SA342 à 9 000 courses/min. Sélectionner lame ou lime et matière selon leur propre limite. Les 4 CFM sont sans point de mesure apparié.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.sealey.co.uk/premier-mini-reciprocating-air-saw-needle-file-sa347/",
+          "sha256": "a986c019af12835dc5793e63ccd81b6cf634658081dddf3439446b046e873ae0"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/soufflette-sealey-sa913l/",
+      "contentHash": "365277e9928cf6e5a99ea04f78ae9dda159d1602d9ed74b3a5894af1ac2427d1",
+      "neighbors": [
+        "/outils-pneumatiques/soufflette-sealey-sa913m/",
+        "/outils-pneumatiques/soufflette-sealey-sa919/"
+      ],
+      "contextHash": "cd828488ecf1b1cdc90c39baecc8919990fe9b8264f1f5f7dff3989ee968ef8c",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Fiche Sealey SA913L : soufflette de paume, lance 290 mm, entrée 1/4 BSP et pression maximale de service 110 psi. Les SA913M et SA919 donnent des lances de 180 et 200 mm. La portée et le raccord distinguent l'usage. La limite de service ne qualifie aucune consommation.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.sealey.co.uk/palm-type-air-blow-gun-290mm-with-1-4-bsp-air-inlet-sa913l/",
+          "sha256": "bcbf868e35c4265e556cd7cf5690b1bb456f50a41415f929f1e5ee687aaf78c1"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/cle-a-chocs-uryu-uw-13srk-06372/",
+      "contentHash": "4607a71ed9a3c0435d8b3c1bcce81fd4597f214e64c98fc4b665816ef050dfda",
+      "neighbors": [
+        "/outils-pneumatiques/cle-a-chocs-uryu-uw-10shrk-05072/",
+        "/outils-pneumatiques/cle-a-chocs-uryu-uw-13ssk-06532/"
+      ],
+      "contextHash": "e8fe7a6dc58e300892477982b7bb6d61a9700b4f17e986205db4a7deb63aa9e3",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Table URYU, code 06372 : UW-13SRK à carré 12,7 mm, 6 000 tr/min et longueur 215 mm hors douille. La UW-10SHRK garde le carré et la vitesse mais mesure 183 mm; la UW-13SSK est une autre référence de la famille. Le dégagement et la sortie sont séparés du choix de couple. Les 0,45 m³/min sont moyens et 0,6 MPa est recommandé.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.uryu.co.jp/wordpress/wp-content/themes/uryu-new/assets/pdf/product/en/2020/P38_43.pdf",
+          "sha256": "90b725f7cea6b3034cca423bf66e2277b337b80dc68d216aa85b8105caf2b941"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/cle-a-cliquet-uryu-urw-6-20052/",
+      "contentHash": "8f6abc8f429e6cb51ddb1807fe0df45253aa808d0464fcac48419d8074019352",
+      "neighbors": [
+        "/outils-pneumatiques/cle-a-cliquet-uryu-urw-60r-20092/",
+        "/outils-pneumatiques/cle-a-cliquet-uryu-urw-8-20152/"
+      ],
+      "contextHash": "41141d0296cecdc9c585bce503835eb623211f0aa39a5218bb852d33d0860856",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Table URYU p. 1, code 20052 : URW-6 à 210 tr/min, 292 mm, couple publié 11 Nm et plusieurs têtes hexagonales. La URW-60R a une tête orientable à 160° et la URW-8 relève du groupe de têtes plus larges. Vérifier la tête choisie pour l'écrou et l'accès. Les 0,28 m³/min sont moyens; la recommandation de 0,4 MPa ne les convertit pas en débit maximal.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.uryu.co.jp/wordpress/wp-content/themes/uryu-new/assets/pdf/product/en/2020/P35.pdf",
+          "sha256": "4ef07a7843585c8812e74e00d36b3d928ce3793e180ffa30a9ea530ffaa7ab17"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/perceuse-uryu-ud-50s-22-61902/",
+      "contentHash": "9b0861b38f2b3578f0d6cb6fe040f4a081e5a2cc3fc7ca7c969c39293185b1ce",
+      "neighbors": [
+        "/outils-pneumatiques/perceuse-uryu-ud-50-22-61102/",
+        "/outils-pneumatiques/perceuse-uryu-ud-50s-200-61972/"
+      ],
+      "contextHash": "2d3a8490b03243973913621c5e62e35ac7411d4dd7a289d662ad3d5964eab602",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Table URYU p. 1, code 61902 : UD-50S-22, capacité 8 mm, 2 200 tr/min et corps de 205 mm, sortie 3/8-24 UNF. La UD-50-22 à même vitesse a un corps de 140 mm et la UD-50S-200 annonce 23 000 tr/min. Le gabarit et la vitesse sont distincts. Les 0,40 m³/min sont moyens, 0,6 MPa étant recommandé.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.uryu.co.jp/wordpress/wp-content/themes/uryu-new/assets/pdf/product/en/2020/P66_68.pdf",
+          "sha256": "36cfc8fdae9f6c8df69d64bdd9f1a6047a1ad848e1c1ea528c04c0c20b07963d"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/polisseuse-uryu-up-26db-55182/",
+      "contentHash": "cf8a0bbb7baca8304a217073fed0cd05d55834a93fa648dc9e2afe58e6c5c57c",
+      "neighbors": [
+        "/outils-pneumatiques/polisseuse-uryu-up-25db-55132/",
+        "/outils-pneumatiques/polisseuse-uryu-up-26nb-54792/"
+      ],
+      "contextHash": "4d45ebc68d8c09ddf7c1e15c819771e8d989b9610938435f0fd2496712820893",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Table URYU p. 1, code 55182 : UP-26DB à plateau 150 mm et 11 000 tr/min. La UP-25DB à même vitesse utilise 125 mm; la UP-26NB conserve 150 mm mais a une vitesse publiée de 9 000 tr/min. Le plateau et la vitesse doivent être sélectionnés ensemble. Les 0,2 m³/min sont moyens et 0,6 MPa est la recommandation.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.uryu.co.jp/wordpress/wp-content/themes/uryu-new/assets/pdf/product/en/2020/P62.pdf",
+          "sha256": "daaddcba105d4bd9dc97a38929d5b89c6543ad8e8d447e6b9c00c1bb64865b3b"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/taraudeuse-uryu-ut-66b-07-68132/",
+      "contentHash": "039a07ac98eb1a96f99c46a6bf394668399d6b3ea5ea12950991ba99ce4c6dbc",
+      "neighbors": [
+        "/outils-pneumatiques/taraudeuse-uryu-ut-60-07-67852/",
+        "/outils-pneumatiques/taraudeuse-uryu-ut-66b-15-68102/"
+      ],
+      "contextHash": "9323159572bc12da59f670b18247ae6176002ae5c7d13f490f8f2f8086558a67",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Table URYU p. 3, code 68132 : UT-66B-07 à mandrin nominal de 8 mm, 800 tr/min à vide et 196 mm. La UT-60-07 monte à 244 mm et 680 tr/min; la UT-66B-15 est à 1 500 tr/min et 6 mm. Le montage et la vitesse changent selon la référence. Les 0,4 m³/min sont moyens; 0,6 MPa est recommandé.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.uryu.co.jp/wordpress/wp-content/themes/uryu-new/assets/pdf/product/en/2020/P66_68.pdf",
+          "sha256": "36cfc8fdae9f6c8df69d64bdd9f1a6047a1ad848e1c1ea528c04c0c20b07963d"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/visseuse-uryu-us-4-41812/",
+      "contentHash": "2d14b5544f014dcf74fd97d1858c71200e063f85a55a2b83c32497a8a07d1501",
+      "neighbors": [
+        "/outils-pneumatiques/visseuse-uryu-us-40-48702/",
+        "/outils-pneumatiques/visseuse-uryu-us-5-43012/"
+      ],
+      "contextHash": "679be52285ad61c9a58550930b4eb91b6c98f16a6dcedf8ecacc677842ac1b6c",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Table URYU p. 1, code 41812 : US-4, capacité de vis 4 mm, 1 400 tr/min et 236 mm. La US-5 donne une capacité de 5 mm à même longueur et vitesse; la US-40 est une autre variante pour vis de 4 mm. Valider la vis et la sortie prévues. Les 0,20 m³/min restent moyens, avec 0,4 MPa recommandé.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.uryu.co.jp/wordpress/wp-content/themes/uryu-new/assets/pdf/product/en/2020/P52_54.pdf",
+          "sha256": "15cc571b3d9bc9b5a4542ac02a3a00b86fd1d9f6b42e32a6d6aae70d357b8ae5"
+        }
+      ]
+    },
+    {
+      "path": "/compresseurs/denair-da-315-w/",
+      "contentHash": "0843c4c9c0cd51b85479614fbf9f3c50a9fad5dd38bf6cb189c1bb2bf74b03e0",
+      "neighbors": [
+        "/compresseurs/denair-da-355w/",
+        "/compresseurs/denair-dav-315-w/"
+      ],
+      "contextHash": "ed321ed8ecef5ed064f4cba40e8f0140d25e0939c1d0513eb44f4c0fda421f1e",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue DENAIR p. 6, groupe DA-315(W) fixe 315 kW : FAD de 56,43 m³/min à 7 bar, ISO 1217 annexe C. Le DAV-315(W) à vitesse variable donne 58,12 m³/min au point correspondant et le DA-355W fixe 62,48. Distinguer refroidissement, régulation et capacité du groupe; le choix du point 7 bar ne fixe ni la limite mécanique ni le cycle.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.denair.net/uploads/DENAIR_Screw_Air_Compressor.pdf#page=6",
+          "sha256": "855ce551cd3fa5294b576c1865d99fbb9c2ae58ee346ac5459d24fd79899b9ad"
+        }
+      ]
+    },
+    {
+      "path": "/compresseurs/denair-da-355w/",
+      "contentHash": "450c0eb062b920745950989a502be9feedda144e1627de98cbad336e6e229519",
+      "neighbors": [
+        "/compresseurs/denair-da-315-w/",
+        "/compresseurs/denair-dav-355w/"
+      ],
+      "contextHash": "b24c11e963fabe5e3296a6af9978ade6ce11de31e73c892502a3a0944f80d47b",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue DENAIR p. 6, DA-355W fixe 355 kW : FAD de 62,48 m³/min à 7 bar. Le DAV-355W à vitesse variable annonce 64,35 m³/min, le DA-315(W) fixe 56,43 à la même pression. Les données ISO 1217 annexe C sont comparables à ce point, sans capacité de stockage ou taux de marche déduit.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.denair.net/uploads/DENAIR_Screw_Air_Compressor.pdf#page=6",
+          "sha256": "855ce551cd3fa5294b576c1865d99fbb9c2ae58ee346ac5459d24fd79899b9ad"
+        }
+      ]
+    },
+    {
+      "path": "/compresseurs/compair-dx132rs/",
+      "contentHash": "0fe767c2af5b99dff76755d6ff2b6d2ca081e75c24aee54bff6188f593ecadf7",
+      "neighbors": [
+        "/compresseurs/compair-dx110rs/",
+        "/compresseurs/compair-dx132/"
+      ],
+      "contextHash": "bc54c6b98182009ec501ab657b5d9a466a5ae00844ded56f6c96a8eca4bec8c1",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue CompAir p. 11 : DX132RS 132 kW à refroidissement air, FAD régulé 6,7 à 24,2 m³/min à 7 bar relatifs. La version à eau est donnée à 6,9–24,4; la DX110RS est à capacité maximale plus basse et la DX132 fixe a une autre ligne. Le calcul conserve le maximum de la version air, jamais le minimum de modulation comme débit disponible garanti. Cycle non qualifié.",
+      "sourceDocuments": [
+        {
+          "url": "https://azure-na-assets.contentstack.com/v3/assets/blta76611689adb5848/blt1a5f7f6e226706dc/67ef95d1e79e24eb628a8f5b/61728_6_11_24_24161_D_SERIES_DX_12PP_EN_WORK.pdf#page=11",
+          "sha256": "9aefc2ec8892e1e96271ae206c2566ed5bc02fc655f2164d62823dca6c664b56"
+        }
+      ]
+    },
+    {
+      "path": "/compresseurs/compair-dx160/",
+      "contentHash": "83ac6e1acc4313778735aa1d701a8ff68c65819fd8c7d74eaa3139ff6b700aca",
+      "neighbors": [
+        "/compresseurs/compair-dx132/",
+        "/compresseurs/compair-dx160rs/"
+      ],
+      "contextHash": "b000013f17528ba3c5fca90cc490d574bffda9dfcc1149a3060f7f520e920f19",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue CompAir p. 11, DX160 fixe 160 kW, version air : 25,9 m³/min à 10 bar dans la table. La version à eau donne 26,1 m³/min; la DX132 fixe annonce 21,8 au point correspondant et la DX160RS utilise la régulation variable. Seule la configuration air est retenue. Le point déclaré ne quantifie ni la cuve ni le cycle.",
+      "sourceDocuments": [
+        {
+          "url": "https://azure-na-assets.contentstack.com/v3/assets/blta76611689adb5848/blt1a5f7f6e226706dc/67ef95d1e79e24eb628a8f5b/61728_6_11_24_24161_D_SERIES_DX_12PP_EN_WORK.pdf#page=11",
+          "sha256": "9aefc2ec8892e1e96271ae206c2566ed5bc02fc655f2164d62823dca6c664b56"
+        }
+      ]
+    },
+    {
+      "path": "/compresseurs/comprag-ar1508-270/",
+      "contentHash": "034183692f33b4089bdc45ecbd6d0a35ea13b3713dc327ecdd7c551da3aa2d27",
+      "neighbors": [
+        "/compresseurs/comprag-ar1108-270/",
+        "/compresseurs/comprag-ard1508-270/"
+      ],
+      "contextHash": "72c83d50cef303e657244e033afa43aaea1e4bb0909e2993cb16aa77446527d9",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue Comprag p. 6, code 11100035 : AR1508-270, 15 kW, 2,3 m³/min à 8 bar, cuve 270 L, 380–420 V triphasé 50 Hz. L'ARD1508-270 ajoute le sécheur à capacité et stockage égaux; l'AR1108-270 relève d'une autre puissance. Le traitement d'air et la cuve distinguent le montage. Le tableau ISO 1217 ne donne pas de taux de marche.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.comprag.com/en/comprag/docs/pdf_manual/Catalog_Stationary_Screw_Compressors_A_EN_v_1_2_web.pdf#page=6",
+          "sha256": "4482a7221b44be52f910b29f0e968da8e91012da4cf2e95476d10523d91aede9"
+        }
+      ]
+    },
+    {
+      "path": "/compresseurs/comprag-ar1808-500/",
+      "contentHash": "1ee6e11c98a6ea73335e46527886ded1e52236d2319ad04bcbf47e3edca1d47c",
+      "neighbors": [
+        "/compresseurs/comprag-ar2208-500/",
+        "/compresseurs/comprag-ard1808-500/"
+      ],
+      "contextHash": "1d824133dbd190d1a9bf4853daf4cbe6c0cee9b8b717960bcb820532b359f5cc",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue Comprag pp. 6 et 10, code 11100045 : AR1808-500, 18,5 kW, 3,1 m³/min à 8 bar et réservoir 500 L. L'ARD1808-500 ajoute le sécheur; l'AR2208-500 donne 3,6 m³/min. Choisir le montage et le débit à pression fixe, sans attribuer un taux de marche que la source ISO 1217 ne précise pas.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.comprag.com/en/comprag/docs/pdf_manual/Catalog_Stationary_Screw_Compressors_A_EN_v_1_2_web.pdf#page=10",
+          "sha256": "4482a7221b44be52f910b29f0e968da8e91012da4cf2e95476d10523d91aede9"
+        },
+        {
+          "url": "https://www.comprag.com/en/comprag/docs/pdf_manual/Catalog_Stationary_Screw_Compressors_A_EN_v_1_2_web.pdf#page=6",
+          "sha256": "4482a7221b44be52f910b29f0e968da8e91012da4cf2e95476d10523d91aede9"
+        }
+      ]
+    },
+    {
+      "path": "/compresseurs/anest-iwata-slpa-37ed-90/",
+      "contentHash": "2ff8ff259fdddb690081f99752960d7f84b7af8eff4772910a4dbbd18c38f1ee",
+      "neighbors": [
+        "/compresseurs/anest-iwata-slpa-15ed-90/",
+        "/compresseurs/anest-iwata-slpa-37e-90/"
+      ],
+      "contextHash": "d4889aab7deebe67d7cc5bafa2251a403e4742886bf52e1a39f63f3a5011c64c",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue Anest Iwata p. 5 : SLPA-37ED-90 scroll sans huile avec cuve 90 L, sécheur et moteur 3,7 kW. La note place le FAD de 404 L/min à la pression maximale de travail de 8 bar. La SLPA-37E-90 offre le même point sans le sécheur et la 15ED-90 est à 155 L/min. Distinguer configuration et point de mesure; cycle non quantifié.",
+      "sourceDocuments": [
+        {
+          "url": "https://anest-iwata.com.au/product-guides/100-oil-free-scroll/air-energy-catalogue.pdf#page=5",
+          "sha256": "aff4c508ab6c389b0b3a5d370302d098cab772d9a532b44ba767031ae36371b8"
+        }
+      ]
+    },
+    {
+      "path": "/compresseurs/anest-iwata-slpa-55f/",
+      "contentHash": "b307771dd4bd2cfb353e6fafe000a3f25b1496840ebe4da7f822471338fb5afe",
+      "neighbors": [
+        "/compresseurs/anest-iwata-slpa-15e/",
+        "/compresseurs/anest-iwata-slpa-75f/"
+      ],
+      "contextHash": "8647ee755d1f50079b21140fe2cd33481581b14be6daa23fc309c955cabbeef5",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-28T10:12:19.216Z",
+      "note": "Catalogue Anest Iwata p. 5 : SLPA-55F scroll sans huile de 5,5 kW à capteur de pression, 596 L/min FAD à 8 bar selon la note du tableau. La SLPA-75F annonce 808 L/min au même point et la SLPA-15E à pressostat est à 155. La commande et la puissance diffèrent. La recommandation d'un réservoir externe ne donne ni volume propre à l'unité ni cycle.",
+      "sourceDocuments": [
+        {
+          "url": "https://anest-iwata.com.au/product-guides/100-oil-free-scroll/air-energy-catalogue.pdf#page=5",
+          "sha256": "aff4c508ab6c389b0b3a5d370302d098cab772d9a532b44ba767031ae36371b8"
+        }
+      ]
     }
   ]
 }
