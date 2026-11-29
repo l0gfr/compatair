@@ -144508,6 +144508,1048 @@
           "sha256": "d621dd927ab049875dff453c23e94578658402155feee4892380f9b89688b4c8"
         }
       ]
+    },
+    {
+      "path": "/compresseurs/airpress-aps-20-basic-364810-8/",
+      "contentHash": "7608129b9f41bf983863e317233106eda149407c94e8c0cb1a43d2f03806849d",
+      "neighbors": [
+        "/compresseurs/airpress-aps-20-basic-364810/",
+        "/compresseurs/airpress-aps-20-basic-combi-364860-8/"
+      ],
+      "contextHash": "8507e53153aee7f9c893adc87a85a5506505e947090b538f58102dd033bec2a5",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Fiche Airpress 364810-8 : compresseur à vis fixe sans réservoir ni sécheur, 15 kW, 400 V/50 Hz triphasé, pression maximale 8 bar et cycle 100/0. La 364810 correspond à 10 bar et la Combi citée ajoute le réservoir. Les 1 860 L/min sont estimés à la sortie et la fiche ne documente pas une pression d’essai appariée. Relecture du 29 novembre 2026. Fiche Airpress 364810-8 relue. 8 bar maximum, groupe fixe sans cuve ni sécheur, 15 kW et cycle 100/0. Les 1 860 L/min restent une estimation non appariée à un point de mesure.",
+      "sourceDocuments": [
+        {
+          "url": "https://airpress.fr/compresseur-a-vis-aps-20-basic-8-bar-20-ch-15-kw-1860-l-min-364810-8",
+          "sha256": "1956c4356bbf2766c2dca4c9ae2c39ace5deda56ee2b646eaa7f81f68a3966aa"
+        }
+      ]
+    },
+    {
+      "path": "/compresseurs/airpress-aps-20-basic-364810/",
+      "contentHash": "3838fc10c208af40cb12a549d64b9ff9a460ff0d2a3dbb5bd18019ffe4f52a86",
+      "neighbors": [
+        "/compresseurs/airpress-aps-20-basic-364810-8/",
+        "/compresseurs/airpress-aps-20-basic-combi-364860/"
+      ],
+      "contextHash": "69b36e9dbb27146279d1d129312bfad0d78a2bbb6cef32b1cbc6327f27364a8b",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Fiche Airpress 364810 : groupe sans cuve ni sécheur, 15 kW, 400 V/50 Hz triphasé, 10 bar maximum et cycle 100/0. Le voisin suffixé -8 appartient au rang 8 bar et la Combi du catalogue ajoute du stockage. Les 1 680 L/min demeurent documentaires : l’estimation en sortie ne définit pas un point FAD. Relecture du 29 novembre 2026. Fiche Airpress 364810 relue. 10 bar maximum, groupe fixe sans cuve ni sécheur, 15 kW et cycle 100/0. Le pied de table maintient le caractère estimé des 1 680 L/min.",
+      "sourceDocuments": [
+        {
+          "url": "https://airpress.fr/compresseur-a-vis-aps-20-basic-10-bar-20-ch-15-kw-1680-l-min-364810",
+          "sha256": "1d12a32422a05a3769c22d81acfa8a0477def66d9bf91898ff2520bbbb619b89"
+        }
+      ]
+    },
+    {
+      "path": "/compresseurs/gentilin-esk480-100-811610007/",
+      "contentHash": "52afe54ad1f581c594bef8a0006628cccdf85f6440f4ec0f1aa7b5337e84dbc4",
+      "neighbors": [
+        "/compresseurs/gentilin-esk480-100-811610006/",
+        "/compresseurs/gentilin-esk480-270/"
+      ],
+      "contextHash": "7dac2859b4418b37d88b1980cc7209fabc81f8d998fa73dc083ee231318f87ad",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Fiche Gentilin 811610007 : ESK480/100 400 V/50 Hz, 3 kW et cuve de 90 L malgré le nom. Débits livrés 345 L/min à 5 bar et 285 à 8, séparés des 480 aspirés et du maximum 10 bar ; cycle de l’unité S1 100 %. Le 811610006 fournit d’autres valeurs et 811611002 passe à 270 L. Vérifier tension et volume plutôt que le seul nom ESK480. Relecture du 29 novembre 2026. Bloc ESK480 sur 90 L relu. Les lignes mesurées restent 345 L/min à 5 bar et 285 à 8 bar, avec cycle S1 100 %. Les 480 L/min sont dans le champ de débit aspiré.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.gentilinair.com/en/products/esk480-100-400-50",
+          "sha256": "254f4fcbc3d7dfa37f15e259e7b226e93b1166625fdc9bdc5658cba3aa5b03c5"
+        }
+      ]
+    },
+    {
+      "path": "/compresseurs/gentilin-esk480-270/",
+      "contentHash": "2762db479b0b8bb36966e3f8f63517980c8048220b50c9d50060cafefc5728a7",
+      "neighbors": [
+        "/compresseurs/gentilin-esk480-10/",
+        "/compresseurs/gentilin-esk480-100-811610007/"
+      ],
+      "contextHash": "ef01f18af171c3ada33766928aa7fd67f8535cf5a5ac1d8e2e4d9e3e6d7af12d",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Fiche Gentilin 811611002 : ESK480/270 400 V/50 Hz, 3 kW, cuve 270 L, livraison 345 et 285 L/min à 5 et 8 bar, plafond 10 bar et cycle de l’unité S1 100 %. Réserve plus grande que le 811610007 à même FAD ; le petit ESK480/10 appartient à un autre montage. Le traitement des condensats est indiqué optionnel sur cette fiche. Relecture du 29 novembre 2026. Bloc ESK480 sur 270 L relu. Les mêmes points 345 et 285 L/min à 5 et 8 bar sont publiés avec la cuve de 270 L et le cycle S1 100 %.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.gentilinair.com/en/products/esk480-270",
+          "sha256": "9c6f922751e9a18e446b74c8660afa13f1bf2df7012ea0f95b4b31e770c66503"
+        }
+      ]
+    },
+    {
+      "path": "/guides/biax-srd355-t365-micro-meuleuse/",
+      "contentHash": "7654f9ae0fcb33c4e65ffde033cedd09ef0a6d881c7529ab8199a95577320a0b",
+      "neighbors": [
+        "/guides/groupe-frl-filtre-regulateur-lubrificateur/",
+        "/guides/micro-meuleuse-50000-60000-tr-min/"
+      ],
+      "contextHash": "0ffbc98b54288ca769c1d716654593dee912ac89ced29c4d327f2295a314b424",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Fiches BIAX 150000925 et 150149810, catalogue PDF p. 8 et 14. Palettes SRD 55 000 tr/min et 170 L/min, turbine sans huile T 65 000 tr/min et 250 L/min ; le catalogue indique 6 bar de service pour les deux. Les fiches ne donnent pas le régime de ces consommations. Le guide vérifie l’architecture et la lubrification à puissance publiée sous 100 W, distinct du choix général de pince et de vitesse et du dossier de traitement d’air. Relecture du 29 novembre 2026. Bloc BIAX 150000925 relu à 55 000 tr/min et 170 L/min, moteur à palettes. L’ordre des modèles suggérés a changé. Bloc BIAX 150149810 relu à 65 000 tr/min et 250 L/min, turbine sans huile. Le changement concerne les modèles suggérés, le régime de débit reste absent.",
+      "sourceDocuments": [
+        {
+          "url": "https://biax.de/en/product/srd-3-55-2-55-000-1-min-drehventil/",
+          "sha256": "adadd6426093405558dc35ab4f071d84793bedc28f1e1093a863b6aaa31ec4b5"
+        },
+        {
+          "url": "https://biax.de/en/product/t-3-65-s-olfrei-65-000-1-min-drehventil/",
+          "sha256": "dc75842e1e99215b9ee057da7501d17548c642fc0fac6fc5b5af3d2b219f8b9c"
+        },
+        {
+          "url": "https://biax.de/wp-content/uploads/2025/08/BIAX_Grinders-Files-and-Deburring-tools_EN-2.pdf",
+          "sha256": "318971fb9ba951f395b81cbca3d1e57938ce23b74db3aef25ff98bb8f0edc6c8"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/rodcraft-rc5195/",
+      "contentHash": "9f9ee9fb9ffa759cb965df7ad67386625c9b39846aad20f35db87deae0e8a315",
+      "neighbors": [
+        "/outils-pneumatiques/burineur-rodcraft-rc5176-8951171043/",
+        "/outils-pneumatiques/rodcraft-rc5185/"
+      ],
+      "contextHash": "4fb8329e636a6574a0ec4318eb7290ce60a7309ea69971f4443e21ed2857894c",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Fiche Rodcraft 8951000154, bloc métrique du produit : hexagone 11 mm à changement rapide, course 95 mm, 2 100 coups/min, longueur 223 mm. La RC5185 est plus courte (169 mm) et la RC5176 relève d’un autre montage. La fiche distingue 6,2 L/s en charge et 3,7 L/s à vide. Le plafond dynamique de service de 6,3 bar n’est pas identifié comme le point de mesure de ces débits. Relecture du 29 novembre 2026. Bloc métrique RC5195 relu. Code 8951000154, 223 mm et 2 100 coups/min, 6,2 L/s en charge et 3,7 L/s à vide. Le titre déplacé ne modifie pas les données.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.rodcraft.com/en/products/8951000154",
+          "sha256": "eea178c7dfdd27c62379f09834234e1790900f421d2d2367c08d7f207e9af711"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/rodcraft-rc6758/",
+      "contentHash": "09a846a92030ecd76f7b906b08b79fb8c2fd81e86aa4a401e9ffd7d924ba5915",
+      "neighbors": [
+        "/outils-pneumatiques/rodcraft-rc6738/",
+        "/outils-pneumatiques/rodcraft-rc6748/"
+      ],
+      "contextHash": "a0461582ee5ecad6576f48b1aa55efe681d4d05ea41a572c1dbd29392577fdae",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Fiche Rodcraft 8951000410, bloc RC6758 : écrous à sertir jusqu’à M12, sept embouts, course maximale 7 mm, 2,2 kg et 280 mm. Les RC6738 et RC6748 sont destinées aux rivets aveugles. La distinction change les accessoires et le geste ; 2,8 L/s en charge et un maximum dynamique de service de 6,3 bar restent documentaires sans point d’essai apparié. Relecture du 29 novembre 2026. Bloc RC6758 relu. Le kit M12 est identifié et la fiche garde 280 mm et 2,8 L/s en charge. Le titre déplacé ne modifie pas le régime ou la portée de la pression.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.rodcraft.com/en/products/8951000410",
+          "sha256": "44fc4571c72bc9385f76c733854e694d42ff6c284a9655e8239eddbe2b22496a"
+        }
+      ]
+    },
+    {
+      "path": "/guides/pompe-graco-t3-rapport-3-1-pression-debit/",
+      "contentHash": "106dbd596374ba716b6a8224a0a974fdd8fc58400509f49e815b7c2012495987",
+      "neighbors": [
+        "/guides/pompe-membrane-aro-66605-debit-air/",
+        "/guides/surpresseur-pneumatique-festo-dpa-pression-debit/"
+      ],
+      "contextHash": "522c5bcd85881027eef89d7059085ed97a78156db0e1b33daa11f23377ba9fc4",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Fiche Graco inox 26A304 : pompe à piston 3:1, entrée femelle 1/4 NPT, maximum air 100 psi (6,9 bar) et maximum produit 315 psi (21,7 bar). Le guide conserve l’écart avec 6,9 × 3 = 20,7 et demande la courbe avant tout choix d’air. L’ARO lit une courbe de pompe à membrane et le DPA traite un surpresseur d’air ; ils ne documentent pas cette pompe ni ses limites sur le circuit produit. Relecture du 29 novembre 2026. Bloc Graco 26A304 relu. Rapport de pompe 3:1, entrée 1/4 NPT, maxima 100 psi côté air et 315 psi côté produit. Aucune courbe de demande d’air n’est fournie par ces maxi.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.graco.com/us/en/in-plant-manufacturing/product/26a304-t3-stainless-steel.html",
+          "sha256": "b4c247c83d14580f6ee74e57653c490146a3b8bab9139587664ae3eabb038bd6"
+        }
+      ]
+    },
+    {
+      "path": "/guides/fuji-fbs-1-4-e-bande-20-460-compresseur/",
+      "contentHash": "0c37de8ed83b8bee3718ce0d3e614541069d0b0e7788f59c6225e4d0de520baa",
+      "neighbors": [
+        "/guides/cleco-mp5187-diametre-flexible-unites/",
+        "/guides/fuji-fa-4c-3-1260-l-min-raccord-pt/"
+      ],
+      "contextHash": "16ea0221d53cc5df154de2d00686adb12fc53dbd3e1e5ea8bb7bfc2017dbd44d",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Bloc constructeur de la Fuji 5412052470, bande 20 × 460 mm, charge 9,5 L/s soit 570 L/min, flexible intérieur 9,5 mm pour 5 m, entrée 1/4 PT. Notice PDF p. 2 lue visuellement : 0,63 MPa est la limite en service. Le guide sépare montage, air et scénario de réserve, distinct de la meuleuse Fuji et du cas Cleco où le diamètre de tuyau est contradictoire. Relecture du 29 novembre 2026. Bloc technique Fuji 5412052470 relu dans le corps reçu. Bande 20 × 460 mm et 9,5 L/s en charge. Le texte déplacé identifie la même référence. La notice de service conserve sa propre empreinte.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.fujitools.com/en/products/5412052470",
+          "sha256": "4e37e987bf1213652d5c7b6c8a7a24a2367994eea61ccbcd840ebad9a1b30ab6"
+        },
+        {
+          "url": "https://www.photos-videos.fujitools.com/content/dam/pim/itba/fuji/technical-documents/update2025/fa-20-4-423/9502000609_05.pdf",
+          "sha256": "67dab0073dd09577c528de27c6a1e5553b471cd451a99301b8962a23f17983a4"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/burineur-puma-at-2024q/",
+      "contentHash": "f443546da7f72bf42852ff628978b2009d527ee9eba139424c8b68aa9b27b088",
+      "neighbors": [
+        "/outils-pneumatiques/burineur-puma-at-2020/",
+        "/outils-pneumatiques/burineur-puma-at-2023q/"
+      ],
+      "contextHash": "91d516fcbcaaab4b3a68d4c1cecb8e84732c64e9accfd1bfccaa4d3539ecb32c",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Table PUMA AT-2024Q : queues rondes .401 et hexagonales .410 pouce, course 92 mm, 2 200 coups/min. La AT-2023Q a 71 mm et 3 000 coups/min, la AT-2020 66 mm. La colonne moyenne donne 241 L/min et le rang associe 90 psi à la pression de service. Le choix de la course et du burin est documenté ; aucun débit maximal ne découle de la moyenne. Relecture du 29 novembre 2026. Rang PUMA AT-2024Q relu. Emmanchements .401 et .410 pouce, course 92 mm, 2 200 coups/min et moyenne 241 L/min. Le menu régional est le seul écart textuel.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.pumaair.com/product-Air-Hammer-AirHammer-.html",
+          "sha256": "8946dc887b4fb021b0861d4917646ac9c6a69e90ffe61142c011e0d3b9517939"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/cle-a-chocs-atp-atp1034ei-5s/",
+      "contentHash": "baf3601d64c7842eb04f75e602219e40cc5e01707f707ceed8af80b17d2a61a5",
+      "neighbors": [
+        "/outils-pneumatiques/cle-a-chocs-atp-atp1011ei-5s/",
+        "/outils-pneumatiques/cle-a-chocs-atp-atp1034ei-th/"
+      ],
+      "contextHash": "009227759ff3a1cad0f53e7c5fff75e26b3c9c6aee3bf322dc5081d0f7a8c630",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Continental Tool Group, ATP1034EI-5S. Gâchette intérieure, cannelure #5 avec retenue bouton et bille, longueur 285,7 mm et 8,6 kg. EI-TH partage l’enveloppe mais sort en carré 1 pouce, ATP1011EI-5S a une autre longueur. La fiche ne fournit pas de point débit/pression utilisable. Relecture du 29 novembre 2026. Table ATP1034EI-5S relue. Gâchette intérieure, sortie cannelée n° 5, 285,7 mm et flexible intérieur 19 mm. Les suggestions ont changé et aucun débit mesuré n’est publié.",
+      "sourceDocuments": [
+        {
+          "url": "https://continentaltoolgroup.com/product/5-spline-inside-trigger-impact-wrench/",
+          "sha256": "c7e5e21ade9fe17b7db3b783be1dbb1f527acbe1a8580bbaa8432957820a9af7"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/cle-a-chocs-puma-at-5043/",
+      "contentHash": "a820f1c4085c1888d16fb941dd9cb500f123d4802abedf439df5b8ffc1a43045",
+      "neighbors": [
+        "/outils-pneumatiques/cle-a-chocs-puma-at-5040/",
+        "/outils-pneumatiques/cle-a-chocs-puma-at-5041/"
+      ],
+      "contextHash": "0c45461812bbcad84f4f38bc5a6c8736cb5753d185afb9c1f10c23af5f383c21",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Table PUMA : AT-5043 carré 1/2, boulon annoncé 16 mm, 515 Nm maximal, 7 000 tr/min, corps 190 mm. Les AT-5040 et AT-5041 donnent 312 et 434 Nm. Les 368 L/min sont une valeur de la table et 90 psi une recommandation de service, sans mesure maximale appariée. La comparaison porte sur le couple et l’encombrement, pas sur une alimentation chiffrée. Relecture du 29 novembre 2026. Rang PUMA AT-5043 relu. Carré 1/2, 515 Nm maximum, 7 000 tr/min et 190 mm. La région du menu a changé, les 368 L/min restent documentaires.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.pumaair.com/product-1-2--Impact-Wrench---Kit-1-2ImpactWrenchKit.html",
+          "sha256": "3736188a18331a809360a70538af4080cbee280f1a1446104ac7f2bb79b0e502"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/cle-a-chocs-universal-tool-ut7520c-1/",
+      "contentHash": "b9072209df296ceafbb95b6c4b4cbd6006626e7c64dd3c9fe7cbdd35cb937cfa",
+      "neighbors": [
+        "/outils-pneumatiques/cle-a-chocs-universal-tool-ut7520c-75/",
+        "/outils-pneumatiques/cle-a-chocs-universal-tool-ut7560c-1/"
+      ],
+      "contextHash": "7f4d09d4d9639d538ad36bbfcd57239b7d90c35ef78bb5f10b2120daf36a6e33",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Continental Tool Group, ligne UT7520C-1 : sortie carrée 1 pouce, retenue traversante, échappement poignée, 5 000 tr/min à vide, 318 mm, couple de travail 315–1 086 Nm et maximum 1 489 Nm. Les voisines UT7560C-1 et UT7520C-75 mesurent 193 mm ; la seconde évacue à l’avant. Les colonnes 36 et 9 CFM (moyenne) ne sont pas des points débit/pression. Relecture du 29 novembre 2026. Table UT7520C-1 relue. Carré 1 pouce, 318 mm, 315 à 1 086 Nm en travail et deux colonnes distinctes de consommation à 36 et 9 cfm. Les suggestions de produits ont changé.",
+      "sourceDocuments": [
+        {
+          "url": "https://continentaltoolgroup.com/product/1-impact-wrench-3/",
+          "sha256": "6607b93f84ccede93e1c7f5ec64edd73c2b6c726de4734255a580bf53c47f9df"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/marteau-a-river-puma-at-2211/",
+      "contentHash": "1a45dd25327eff239efd45979f85e80733a0a8687f6dafb8eaafe0f9f38a6978",
+      "neighbors": [
+        "/outils-pneumatiques/marteau-a-river-puma-at-2210/",
+        "/outils-pneumatiques/marteau-a-river-puma-at-2212/"
+      ],
+      "contextHash": "de0583475658777d2d5d9c5f750c0f540d54b7ed64afa15d5aa2db37b6d43f65",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Table PUMA AT-2211 : queue .401 pouce, course 102 mm et 2 160 coups/min. La AT-2212 garde la queue avec 137 mm et 1 440 coups/min, la AT-2210 reçoit une queue .315. Le tableau donne 255 L/min moyens et 90 psi de service, sans besoin par cycle ou maximum qualifié. La course et l’emmanchement départagent les marteaux. Relecture du 29 novembre 2026. Rang PUMA AT-2211 relu. Queue .401 pouce, course 102 mm, 2 160 coups/min, moyenne 255 L/min et service 90 psi. La région du menu a changé.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.pumaair.com/product-Riveting-Hammer-RivetingHammer.html",
+          "sha256": "764781389b53dfcd05dd6e2113b4056aaa9d6f281f5a51033ee54d702e24f016"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/meuleuse-aircat-6250/",
+      "contentHash": "6c5799111f7ca9b1f94c9cddc1582dadb43fced8054a8483c73477f83cb0c572",
+      "neighbors": [
+        "/outils-pneumatiques/meuleuse-aircat-6200/",
+        "/outils-pneumatiques/meuleuse-aircat-6220/"
+      ],
+      "contextHash": "2f2fd051f78cef60ac76973b6e7bf9c3d42fd40687cb123cf7fd540ac2b51384",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Continental Tool Group, Aircat 6250. Modèle coudé compact, pince 1/4 pouce, 18 000 tr/min, 0,3 hp, 5 pouces hors tout et échappement arrière. La 6200 est à 20 000 tr/min et 0,4 hp ; la 6220 à 15 000 et 0,5 hp. Les 4,2 cfm sont sans régime et sans pression. Relecture du 29 novembre 2026. Table Aircat 6250 relue. 18 000 tr/min, pince 1/4 pouce, 5 pouces hors tout et 4,2 cfm sans point de pression. La liste des modèles suggérés a changé.",
+      "sourceDocuments": [
+        {
+          "url": "https://continentaltoolgroup.com/product/6250/",
+          "sha256": "2b5c7a3371519b982dafc8e56fadc8a8321cbb3079553f412d134ab34bdcdd6e"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/ponceuse-orbitale-aircat-6700-6-332sv/",
+      "contentHash": "9dbfa687ba48bcfd4c853ce68f024b592498305af88430bab2c071b5d746d645",
+      "neighbors": [
+        "/outils-pneumatiques/ponceuse-orbitale-aircat-6700-6-332cv/",
+        "/outils-pneumatiques/ponceuse-orbitale-aircat-6700-6-336sv/"
+      ],
+      "contextHash": "3fb4a01734cdccbb2f467e5096c4a530f3fa7a2bcbc14f5a45b3c8ac94764ed4",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Continental Tool Group, 6700-6-332SV à auto-aspiration, plateau 6 pouces à six trous, orbite 3/32 et 11 000 tr/min. La 332CV utilise une aspiration centrale, la 336SV une orbite différente. La moyenne de 1,6 cfm indiquée dans le texte ne fixe pas le débit en charge à une pression. Relecture du 29 novembre 2026. Table du 6700-6-332SV relue. Plateau six trous de 6 pouces, orbite 3/32, 11 000 tr/min et 1,6 cfm moyen. Les variations de libellé de bruit et l’ordre du raccord ne changent pas ces données.",
+      "sourceDocuments": [
+        {
+          "url": "https://continentaltoolgroup.com/product/self-vac-orbital-palm-sander-2/",
+          "sha256": "1285d7c215333b994c31946005ea1cc100d47a46d94c67c6cf03433b044a5827"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/visseuse-universal-tool-ut8090q/",
+      "contentHash": "def1fa2daff17990f78ec8183eb2846fd68de0f48e6b65cf3caa7ca83e896f11",
+      "neighbors": [
+        "/outils-pneumatiques/visseuse-universal-tool-ut8080q/",
+        "/outils-pneumatiques/visseuse-universal-tool-ut8095q/"
+      ],
+      "contextHash": "67f5f645a72f12f44d22afd4febeb156af6312aa8e47ea1a1fec2a8e5d483c7b",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Continental Tool Group, UT8090Q. Hexagone à changement rapide 1/4 pouce, 8 500 tr/min à vide, échappement poignée, 160 mm et 1,14 kg. UT8080Q a 10 000 tr/min et 152 mm, UT8095Q 15 000 tr/min et 137 mm. Le tableau distingue 20 CFM de 5 CFM moyens ; 90 psi (6,2 bar) est une recommandation d’alimentation. Relecture du 29 novembre 2026. Table UT8090Q relue. Relève des 8 500 tr/min, de l’hexagone rapide 1/4 pouce, des 160 mm et des 20 cfm distincts des 5 cfm moyens.",
+      "sourceDocuments": [
+        {
+          "url": "https://continentaltoolgroup.com/product/impact-driver-4/",
+          "sha256": "5633765e33677ab955dcef318b06954bba19d23f817494a41ee3a528b10766c2"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/cisaille-vessel-gt-hwr10-360714/",
+      "contentHash": "3bad2dd37bdafa333a1ad185783d7e355cf92f2eaa9596f11ce39de31dbefcc3",
+      "neighbors": [
+        "/outils-pneumatiques/cisaille-vessel-gt-hwr1-360701/",
+        "/outils-pneumatiques/cisaille-vessel-gt-nwr10-360710/"
+      ],
+      "contextHash": "267bb7a4deab7ccea4b644a1cd5bc4680455e3b58632cf941d1f9d1059c9ea77",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "VESSEL 360714, GT-HWR10 : cuivre 1,8 mm, acier 1,2 mm, 146 mm et 295 g. La HWR1 couvre des diamètres plus faibles et la NWR10 annonce aussi un champ ABS distinct. 116 cm³ par course ne devient pas un débit soutenu ; la plage 0,4–0,5 MPa ne fixe pas la pression de la mesure. Relecture du 29 novembre 2026. Table VESSEL 360714 relue. 116 cm³ par course, cuivre 1,8 mm et acier 1,2 mm. La plage 0,4 à 0,5 MPa ne fixe pas le point de mesure.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.vessel.co.jp/english/product/airnippers/360714",
+          "sha256": "30a1bdc731aae9f9635b37b760776231b79d41ca72a069296240b8ee4d9aabdf"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/cle-a-chocs-hazet-9013lgtt/",
+      "contentHash": "a518a7146cf3af8892b6de217d5b44607dba67e9f78d7172c82af1c62ba98603",
+      "neighbors": [
+        "/outils-pneumatiques/cle-a-chocs-hazet-9013mtt/",
+        "/outils-pneumatiques/cle-a-chocs-hazet-9013tt/"
+      ],
+      "contextHash": "96bf17d4f9b379c54cdbbd1d0548bc7b96ade00411f19f92be933c6e02908430",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "HAZET 9013LGTT, fiche fabricant. Sortie 3/4 pouce à double marteau, 5,5 kg, desserrage maxi 3 800 Nm et serrage maxi 2 020 Nm. Les deux couples restent distincts, comme sur 9013TT et 9013MTT. Les 243 L/min affichés ne précisent ni régime ni pression de mesure. Relecture du 29 novembre 2026. Bloc HAZET 9013LGTT relu. Carré 3/4 pouce, 2 020 Nm en serrage, 3 800 Nm en desserrage et 243 L/min sans régime attribué.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.hazet.de/en/products/pneumatic-tools-power-tools/pneumatic-tool/impact-driver/product/ean-4000896232277",
+          "sha256": "db29975f58f37e65dbd5e64f6e49670f029082096be5777384c8987d54e4ca3b"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/cle-a-chocs-sealey-gsa6006/",
+      "contentHash": "f719acd83034eaf65c40e6b322860c4899b147f3a0e2123dd93d00d8bd8c166e",
+      "neighbors": [
+        "/outils-pneumatiques/cle-a-chocs-sealey-gsa6000/",
+        "/outils-pneumatiques/cle-a-chocs-sealey-gsa6002/"
+      ],
+      "contextHash": "e21fdf942c7774308f075b4b8938619438f41ce84c3c9cfb50710a6297da3b06",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Fiche Sealey GSA6006 : sortie 1/2 pouce, mécanisme à deux marteaux, 8 500 tr/min et desserrage maximal déclaré de 1 600 Nm. Les GSA6000/GSA6002 donnent 9 800/8 000 tr/min et une pression de service publiée de 114 psi, contre 90 psi pour la GSA6006. La configuration de service et le desserrage sont propres à la fiche. Les 6,5 CFM ne sont pas un débit de charge apparié. Relecture du 29 novembre 2026. Table Sealey GSA6006 relue. 1/2 pouce, 8 500 tr/min, 1 600 Nm au déblocage, 6,5 cfm séparés du service 90 psi.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.sealey.co.uk/generation-composite-twin-hammer-air-impact-wrench-1-2-sq-drive-gsa6006/",
+          "sha256": "97f473b49420060af4c8a292ea70562042d901a56e76cf8f6b718c0c1c95f21f"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/cle-a-cliquet-hazet-9022eco-1/",
+      "contentHash": "9e94ec907a64306ddd2679d81ab5c06f35e1eae81b42176fa8693c716d5b2aee",
+      "neighbors": [
+        "/outils-pneumatiques/cle-a-cliquet-hazet-9020eco-1/",
+        "/outils-pneumatiques/cle-a-cliquet-hazet-9021eco-1/",
+        "/outils-pneumatiques/cle-a-cliquet-hazet-9022p-1/"
+      ],
+      "contextHash": "12dfb84ad1198f1e5d03603e36766977a2a91a33d4487d4fc476a3bab8694d95",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "HAZET 9022ECO-1, carré 1/2 pouce, 80 Nm maxi et 267 mm. Les 9020ECO-1 et 9021ECO-1 utilisent des carrés de 1/4 et 3/8 pouce ; la 9022P-1 conserve 1/2 pouce avec 95 Nm. Les 102 L/min n’ont pas de régime ni de pression de mesure explicites. Relecture du 29 novembre 2026. Bloc HAZET 9022ECO-1 relu. Carré 1/2 pouce, 80 Nm, 267 mm et 102 L/min. La table ne qualifie pas le régime de cette consommation.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.hazet.de/en/products/pneumatic-tools-power-tools/pneumatic-tool/air-ratchet/product/ean-4000896279227",
+          "sha256": "de674cb52dfea39cb3fefd17cb1b94af65769f8b79c9cdecd426304b8263adae"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/cle-a-cliquet-sealey-sa230/",
+      "contentHash": "3d9008f27d2321fe72025655dcf963bf0fed8d23485cef3c7bf2f5fadb8fe6c8",
+      "neighbors": [
+        "/outils-pneumatiques/cle-a-cliquet-sealey-gsa20/",
+        "/outils-pneumatiques/cle-a-cliquet-sealey-sa630/"
+      ],
+      "contextHash": "1d346166e7503292a9956f9793877f6e65b76470f61da76c658b8b9ec6512ce9",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Fiche Sealey SA230 : cliquet compact de 127 mm, carré 1/4, 300 tr/min et maximum 27 Nm. Les SA630 et GSA20 mesurent 197 et 280 mm, à 250 et 150 tr/min. La longueur et la sortie privilégient d'autres accès. Les 3 CFM restent documentaires, sans pression de mesure démontrée par les 90 psi de service. Relecture du 29 novembre 2026. Table Sealey SA230 relue. 127 mm, carré 1/4 pouce, 300 tr/min et 27 Nm. Le chiffre de 3 cfm ne permet pas de rattachement aux 90 psi de service.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.sealey.co.uk/super-stubby-air-ratchet-wrench-1-4-sq-drive-sa230/",
+          "sha256": "bb640984f773cf73b859f82fb0031d3360680523b31e41f316ff60261db7fd25"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/derouilleur-a-aiguilles-sealey-sa660/",
+      "contentHash": "8a215457f58d2874c62e815cff200fb4ab0314c9d3cb3897980da3ec3b0def17",
+      "neighbors": [
+        "/outils-pneumatiques/derouilleur-a-aiguilles-sealey-sa50/",
+        "/outils-pneumatiques/derouilleur-a-aiguilles-sealey-sa501/"
+      ],
+      "contextHash": "83d2c9ab5d887534c5c5a54e65cdf320c9671dee00da520743806a8e7433f019",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Fiche Sealey SA660 à corps composite, course 38 mm, 4 500 coups/min et jeu de 19 aiguilles donné comme pièce de remplacement. Les SA50 et SA501 ont une course de 43 mm. La course et le corps affectent le choix et la référence du consommable doit rester explicite. Les 10 CFM et les 90 psi de service ne sont pas un point de mesure apparié. Relecture du 29 novembre 2026. Table Sealey SA660 relue. Jeu de 19 aiguilles, course 38 mm et 4 500 coups/min. 10 cfm ne sont pas une mesure appariée au service 90 psi.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.sealey.co.uk/premier-composite-pistol-type-air-needle-scaler-sa660/",
+          "sha256": "39ea8f61178f2f598e613d6d242a6ce0e147b3306f739f07232bf742c486d863"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/meuleuse-hazet-9032mk/",
+      "contentHash": "0ac7305a9a331c0b40f2ac7c83d75977c56064cc581048d7119f717a1b813ff9",
+      "neighbors": [
+        "/outils-pneumatiques/meuleuse-hazet-9032m-1/",
+        "/outils-pneumatiques/meuleuse-hazet-9032m-36/"
+      ],
+      "contextHash": "af4e775e95b9529081dd185309ede8a0f73a94b2e0efe66877cd9cbdf66579c5",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "HAZET 9032MK, micro-meuleuse à pince 3 mm, 60 000 tr/min, 131,5 mm et 0,23 kg. Elle est distincte de la 9032M-1 à 25 000 et de la 9032M-36 à 30 000 tr/min ; pince et limite de vitesse guident le choix d’accessoire. Les 75 L/min sont sans conditions de mesure. Relecture du 29 novembre 2026. Bloc HAZET 9032MK relu. Pince 3 mm, 60 000 tr/min, 131,5 mm et 75 L/min sans point de mesure.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.hazet.de/en/products/pneumatic-tools-power-tools/pneumatic-tool/drilling-machine-sander-chisel-sabre-saw-shears/product/ean-4000896248346",
+          "sha256": "4bfe626a531e904b97798bd166f5ebf0120f90a2425da5643941ade6e8ef6cc3"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/meuleuse-sealey-sa152/",
+      "contentHash": "88206ba7cf2804a535802f2ffc466ec7098d4c6f572bc23734d9924fb6f9809d",
+      "neighbors": [
+        "/outils-pneumatiques/meuleuse-sealey-sa153/",
+        "/outils-pneumatiques/meuleuse-sealey-sa652/"
+      ],
+      "contextHash": "28c3dbc812d9c429ae4e95fb8a256f66c46f5a018d8a4bebcfd587f47e4fd64a",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Fiche Sealey SA152 : meuleuse d'angle à disque 100 mm, 12 000 tr/min à vide. La SA153 utilise un disque de 58 mm à 15 000 tr/min et la SA652 est d'une autre configuration à 25 000 tr/min. Le diamètre et la vitesse admissible du disque déterminent l'accessoire. Les 4 CFM restent sans régime et pression de mesure appariés. Relecture du 29 novembre 2026. Table Sealey SA152 relue. Disque 100 mm et 12 000 tr/min. Les 4 cfm sont documentaires et la pression de service reste séparée.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.sealey.co.uk/premier-composite-air-angle-grinder-100mm-sa152/",
+          "sha256": "83f49fa879f2c495e31ac99415a3c15faec3f376dff3f7533d9e6521dd83bdf3"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/perceuse-draper-84121/",
+      "contentHash": "7a1447a0104b1046cad7fe3227ec153cdab83b139924a5409b261c9562abb250",
+      "neighbors": [
+        "/outils-pneumatiques/perceuse-draper-83811/",
+        "/outils-pneumatiques/perceuse-draper-83961/"
+      ],
+      "contextHash": "b479a574ad90e7f488fb57d224990973ac2b0075a2b89500d1d6ce50f66c4419",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Draper 84121, perceuse réversible à mandrin sans clé de 13 mm et 700 tr/min. Les 83811 et 83961 s’arrêtent à 10 mm ; les configurations de mandrin ne sont pas interchangeables. Les 226 L/min sont explicitement moyens, l’alimentation 90 psi est une consigne distincte. Relecture du 29 novembre 2026. Bloc Draper 84121 relu. Mandrin réversible sans clé de 13 mm, 700 tr/min, moyenne de 226 L/min et pression de service distincte de 6,2 bar.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.drapertools.com/product/84121/reversible-keyless-air-drill-13mm/",
+          "sha256": "1a2afe9b136680e4dbe29fbb118aee7b33a77f99ac3e803ec1e495721fdc16fa"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/perceuse-sealey-sa241/",
+      "contentHash": "bb50c200eed7f6367a4ea7a109f5026dc74ad0799f8f74fece40a55b6eb51825",
+      "neighbors": [
+        "/outils-pneumatiques/perceuse-sealey-gsa231/",
+        "/outils-pneumatiques/perceuse-sealey-sa24/"
+      ],
+      "contextHash": "07131ab27395d0bf2839e6941a911c715959ec2bb604a7bc4b03a1cff41997e9",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Fiche Sealey SA241 : perceuse réversible à mandrin sans clé de 10 mm, 1 800 tr/min. La SA24 garde 10 mm et 1 800 tr/min avec un mandrin à clé; la GSA231 de même diamètre a une vitesse publiée différente. La commande du mandrin change l'usage, sans supposer de débit en charge à partir des 4 CFM. Relecture du 29 novembre 2026. Bloc Sealey SA241 relu. Mandrin sans clé de 10 mm, 1 800 tr/min et 4 cfm déclarés. Aucun point de consommation en charge n’est établi.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.sealey.co.uk/reversible-air-drill-10mm-with-keyless-chuck-sa241/",
+          "sha256": "e971bab64dd813576cd5c82c26e909691266914b7ad546acaa088e38f8df5cce"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/ponceuse-bande-sealey-sa355/",
+      "contentHash": "6a3043a3bfe2688aa9ca5571526c54798193f0f7f3823f30b1c5c1836b39d37f",
+      "neighbors": [
+        "/outils-pneumatiques/ponceuse-bande-sealey-sa35/",
+        "/outils-pneumatiques/ponceuse-bande-sealey-sa354/"
+      ],
+      "contextHash": "7b300ec130d28274221e91933a0034676a091ab61cc5a58f79abfaaa0c62fc08",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Fiche Sealey SA355 : bande 20 × 520 mm, 18 150 tr/min à vide. La SA35 reçoit 10 × 330 mm; la SA354 garde 20 × 520 mm mais annonce 16 000 tr/min. La bande et la vitesse sont distinctes pour choisir. Les 15 CFM ne donnent pas un point de mesure associé aux 90 psi de service. Relecture du 29 novembre 2026. Table Sealey SA355 relue. Bande 20 × 520 mm et 18 150 tr/min. 15 cfm et service 90 psi ne sont pas appariés dans la table.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.sealey.co.uk/premier-air-belt-sander-20-x-520mm-sa355/",
+          "sha256": "01d3fb19386926296019ac3d275e76cb18f9d07c1f67d694adceb9a80bed03c9"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/ponceuse-orbitale-sealey-gsa05/",
+      "contentHash": "cfa32d253f4e2db24a4c3fc3b8071a51cc239969c3dd7d782fa6971ded335e1b",
+      "neighbors": [
+        "/outils-pneumatiques/ponceuse-orbitale-sealey-gsa04/"
+      ],
+      "contextHash": "dde33a51c723865ff86dc69ac1b00c51b4763138caf98f0cd3f357e5d971c156",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Fiche Sealey GSA05 : plateau autoagrippant 150 mm, orbite 2,5 mm, 10 500 tr/min et sortie pour aspiration centralisée. La GSA04 de mêmes diamètre, orbite et vitesse ne prévoit pas cette sortie. L'interface d'aspiration est une différence utile, distincte de l'échappement de l'outil. Les 3 CFM restent sans point de mesure apparié. Relecture du 29 novembre 2026. Table Sealey GSA05 relue. Plateau 150 mm, orbite 2,5 mm, 10 500 tr/min et sortie d’aspiration de 26 mm. Le débit déclaré de 3 cfm reste documentaire.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.sealey.co.uk/generation-dust-free-air-palm-random-orbital-sander-150mm-gsa05/",
+          "sha256": "317662804b71d062fef963de9bffd2b39ce5b4170cec1ef96f48704cc3a56d6f"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/scie-sealey-sa347/",
+      "contentHash": "8aed89464a4f3bda010bbc6d65ec9c8be441ee9c7ca42f8dcf09e02d943fb65c",
+      "neighbors": [
+        "/outils-pneumatiques/scie-sealey-sa34/",
+        "/outils-pneumatiques/scie-sealey-sa342/"
+      ],
+      "contextHash": "6374e153b7aa683fc6e0eacaefaae7800d9ed12f2182b2bcd3193ad9af300e9d",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Fiche Sealey SA347 : corps scie/lime, 7 500 courses/min, course 5,5 mm, capacité publiée 1,2 mm pour acier et aluminium. La SA34 est à 10 mm de course et à capacités 2/2,5 mm distinctes, la SA342 à 9 000 courses/min. Sélectionner lame ou lime et matière selon leur propre limite. Les 4 CFM sont sans point de mesure apparié. Relecture du 29 novembre 2026. Table Sealey SA347 relue. Course 5,5 mm et 7 500 courses/min, 1,2 mm dans l’acier et l’aluminium. Le débit de 4 cfm reste documentaire.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.sealey.co.uk/premier-mini-reciprocating-air-saw-needle-file-sa347/",
+          "sha256": "1e21b2033b6628f772ca6a2a8b2c72c169f645bf5fcb9b5dc08bf8b6b36d6fbd"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/soufflette-hazet-9040p-2/",
+      "contentHash": "10a5873941c636e779b524769ee7a9bdaba20e50b385f668eba3daf5db823c4f",
+      "neighbors": [
+        "/outils-pneumatiques/soufflette-hazet-9040p-1/",
+        "/outils-pneumatiques/soufflette-hazet-9040p-3/"
+      ],
+      "contextHash": "490ab552e65b5712e16c598c39c93a063ad7519e8dec36419ec20593f37f1d35",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "HAZET 9040P-2, longueur 420 mm. La 9040P-1 mesure 247 mm malgré la même indication 290 L/min ; 9040P-3 mesure 255 mm. La portée de la buse décide du choix. Besoin d’air sans régime ni point de pression publié, raccord 1/4 pouce et tuyau recommandé 10 mm. Relecture du 29 novembre 2026. Bloc HAZET 9040P-2 relu. 420 mm hors tout, canon d’environ 280 mm, débit déclaré 290 L/min et flexible recommandé 10 mm sans pression de mesure.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.hazet.de/en/products/pneumatic-tools-power-tools/pneumatic-tool/air-blow-gun/product/ean-4000896209552",
+          "sha256": "e1016c0e04ef41ec0012627c6b6049bde96f9941e65b45c9eae023e94548802c"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/soufflette-sealey-sa913l/",
+      "contentHash": "365277e9928cf6e5a99ea04f78ae9dda159d1602d9ed74b3a5894af1ac2427d1",
+      "neighbors": [
+        "/outils-pneumatiques/soufflette-sealey-sa913m/",
+        "/outils-pneumatiques/soufflette-sealey-sa919/"
+      ],
+      "contextHash": "cd828488ecf1b1cdc90c39baecc8919990fe9b8264f1f5f7dff3989ee968ef8c",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Fiche Sealey SA913L : soufflette de paume, lance 290 mm, entrée 1/4 BSP et pression maximale de service 110 psi. Les SA913M et SA919 donnent des lances de 180 et 200 mm. La portée et le raccord distinguent l'usage. La limite de service ne qualifie aucune consommation. Relecture du 29 novembre 2026. Bloc Sealey SA913L relu. Lance de 290 mm, arrivée 1/4 BSP et plafond de 110 psi. Aucune consommation n’est attribuée à ce point.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.sealey.co.uk/palm-type-air-blow-gun-290mm-with-1-4-bsp-air-inlet-sa913l/",
+          "sha256": "efe6ec11b4934389e03e479808e0e7472dfe3ce5e83f163730de3c707e95a8b8"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/cle-a-chocs-ks-tools-512-1020/",
+      "contentHash": "1c9a1153da485e5774391bd803a6fcf426ae7c56b6e33fe2a247a8db0d198391",
+      "neighbors": [
+        "/outils-pneumatiques/cle-a-chocs-ks-tools-512-1015/",
+        "/outils-pneumatiques/cle-a-chocs-ks-tools-512-3400/"
+      ],
+      "contextHash": "1cc04cb8be63e6ba62213b84f6b639ec929585002fb4d139afa500c2f1265848",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Fiche KS 512.1020, EAN 4042146912362 : carré 1 pouce, arbre long et double marteau, longueur 450 mm, desserrage maximal 4 050 Nm. Le serrage a trois positions 1 600, 2 730 et 3 110 Nm. La 512.1015 garde le carré et la 512.3400 passe à 3/4. La ligne 170 L/min n’est pas appariée à une mesure maximale, 8 bar étant la pression de service maximale. Relecture du 29 novembre 2026. Table KS 512.1020 relue. Carré 1 pouce, 450 mm, desserrage 4 050 Nm et positions de serrage 1 600, 2 730 et 3 110 Nm. 170 L/min reste séparé du maximum de service de 8 bar.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.kstools.com/en/products/hand-tools-catalogue/pneumatic-tools/impact-wrenches/24413/1-the-devil-high-performance-impact-wrench-4050nm?c=1011737465",
+          "sha256": "446c3973ed9a73f292448fac1954028d42dcef10fdc211dacec24a8f79f6043e"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/cle-a-cliquet-ks-tools-515-5505/",
+      "contentHash": "27058d54bf230199326085e1866b6ba43966b0117004461676d3c93abda73004",
+      "neighbors": [
+        "/outils-pneumatiques/cle-a-cliquet-ks-tools-515-5510/",
+        "/outils-pneumatiques/cle-a-cliquet-ks-tools-515-5515/"
+      ],
+      "contextHash": "bbb0c8265649c3bb9af6e93be4bd238185cf69bbb35780600ccc0606a1fa6444",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Fiche KS 515.5505, EAN 4042146756331 : carré 1/4 pouce, inverseur en tête, 135 mm et 300 tr/min. Le maximum 30 Nm et la ligne 240 L/min sont communs aux deux voisines 3/8 et 1/2, qui changent la douille. La fiche ne donne pas les conditions du débit ; le plafond de service est 6,3 bar. Relecture du 29 novembre 2026. Table KS 515.5505 relue. Carré 1/4 pouce, 135 mm, 300 tr/min, 30 Nm et déclaration de 240 L/min sans pression de mesure.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.kstools.com/en/products/hand-tools-catalogue/pneumatic-tools/reversible-ratchet/12683/1/4-slimpower-mini-pneumatic-reversing-ratchet-30nm?c=1011737473",
+          "sha256": "383ae2d620b8ecb5b15da62ea153fb48fa39fad56609e5b99325693df3d0ba6b"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/gonflage-ks-tools-515-1960/",
+      "contentHash": "0f6e7b23dd6d8e76f54b23b937f4a3d93df8a0dadcb009799f9cd92f5572164d",
+      "neighbors": [
+        "/outils-pneumatiques/gonflage-ks-tools-515-1950/",
+        "/outils-pneumatiques/gonflage-ks-tools-515-1970/"
+      ],
+      "contextHash": "29f675c46a605948bab5def2024332c6c42b254b1e25bc13fe0776646fb6b209",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Fiche KS 515.1960, EAN 4042146215050 : manomètre analogique étalonné, échelle 0–10 bar, flexible 400 mm. Les 515.1950 analogique et 515.1970 numérique affichent des plages 0–12 et 0–14 bar. L’échelle ne relève pas le plafond d’alimentation de 6,3 bar indiqué par la fiche. Le volume à gonfler et la durée demandée restent nécessaires au calcul. Relecture du 29 novembre 2026. Table KS 515.1960 relue. Le manomètre analogique 0–10 bar et le flexible de 400 mm restent distincts de l’alimentation de 6,3 bar au maximum.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.kstools.com/en/products/special-tools-for-passenger-cars-and-light-commercial-vans/wheel-tyre-fitting/wheel-filling-gauge/5973/calibrated-tyre-filling-gauge-0-10-bar?c=1011737461",
+          "sha256": "ec8f2ee1b9dc8087ac074e77b0cb7af411d86c1b2199f7d145a5317a043ec57b"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/meuleuse-ks-tools-515-5410/",
+      "contentHash": "cf81881c0616b26fdf7bce676ff420ea1dc0b3b76ef7fd90add0ac0146aab103",
+      "neighbors": [
+        "/outils-pneumatiques/meuleuse-ks-tools-515-5415/",
+        "/outils-pneumatiques/meuleuse-ks-tools-515-5420/"
+      ],
+      "contextHash": "eb9866a0e883dc393e8194f259f80fb4a061d3fec7070b029b9b3648beb9ae2a",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Fiche KS 515.5410, EAN 4042146756225 : corps droit et tige d’accessoire 6 mm, vitesse 23 000 tr/min, 370 W. La 5415 est à arbre long et la 5420 se présente en angle à 18 000 tr/min. Le 1/4 pouce du raccord n’est pas le diamètre de tige. La valeur de 350 L/min n’a pas de régime associé, et 6,3 bar est un plafond de service. Relecture du 29 novembre 2026. Table KS 515.5410 relue. Corps droit, pince 6 mm, 23 000 tr/min et 370 W. Les 350 L/min restent séparés du plafond de service.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.kstools.com/en/products/special-tools-for-passenger-cars-and-light-commercial-vans/bodywork-and-interior/surface-treatment/12680/die-grinder-23000-rpm-1/4?c=1011737471",
+          "sha256": "12dd2003463a73eee75968ae4dc631a6d2cea02ae5f4ef4dace464a920fa5306"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/polisseuse-ks-tools-515-5455/",
+      "contentHash": "2082510b11ba12a4a7b0c54cca0219b9b551d7cfa6097e93b0caa84035087337",
+      "neighbors": [
+        "/outils-pneumatiques/polisseuse-ks-tools-515-3063/",
+        "/outils-pneumatiques/polisseuse-ks-tools-515-5121/"
+      ],
+      "contextHash": "f6dd87ec93eebb073bbb92617b9abbbe63529eaf7d0286e7171910ce92cd8132",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Fiche KS 515.5455, EAN 4042146756386 : corps coudé de 210 mm, 3 000 tr/min, porte-tampon autoagrippant fourni de 75 mm. La 515.5121 descend à 2 500 tr/min et la 515.3063 annonce 450 W. Choisir l’accessoire et sa vitesse, sans attribuer un régime aux 350 L/min ni utiliser 6,3 bar de service comme pression de mesure. Relecture du 29 novembre 2026. Table KS 515.5455 relue. Porte-tampon autoagrippant de 75 mm fourni, 3 000 tr/min et 210 mm. Les 350 L/min ne portent pas de régime d’essai apparié.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.kstools.com/en/products/special-tools-for-passenger-cars-and-light-commercial-vans/bodywork-and-interior/surface-treatment/14700/1/4-pneumatic-polisher?c=1011737459",
+          "sha256": "12647a590f0765b3466be1e176cb44b37abce3148ab3312a1b386cea34999170"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/ponceuse-orbitale-ks-tools-515-5111/",
+      "contentHash": "0d2527dbdc00560ade49141cb75995e24f1860aa3049f81623e43224cd2b17a7",
+      "neighbors": [
+        "/outils-pneumatiques/ponceuse-orbitale-ks-tools-515-3061/",
+        "/outils-pneumatiques/ponceuse-orbitale-ks-tools-515-3066/"
+      ],
+      "contextHash": "60c80d38b3dedffb45c4b9cca2732b251c93005b6ac546172e33ae3f60a2e2ef",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Fiche KS 515.5111, EAN 4042146547922 : mini coudée 117 mm, orbite 2,5 mm, 15 000 tr/min, patin autoagrippant. La 515.3061 prévoit l’extraction et la 515.3066 une orbite 5 mm à 10 000 tr/min. L’accès et la finition distinguent les fiches. La valeur 113 L/min sans régime n’est pas mesurée à un 5,2 bar démontré : 5,2 est la limite de service. Relecture du 29 novembre 2026. Table KS 515.5111 relue. 117 mm, 15 000 tr/min, orbite 2,5 mm et patin autoagrippant. 113 L/min reste séparé du maximum de service de 5,2 bar.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.kstools.com/en/products/hand-tools-catalogue/pneumatic-tools/random-orbit-sanders/6159/mini-random-orbital-sander?c=1011737451",
+          "sha256": "d1c61eef3b5b639399612d4caa59c60bff4c9d625f9946b58357b5a7eb0b4ed5"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/tronconneuse-ks-tools-515-5555/",
+      "contentHash": "b3a9607ffc34f1890817b903101a6fc790da54caa6263e369db32a0b69e1f4c4",
+      "neighbors": [
+        "/outils-pneumatiques/tronconneuse-ks-tools-515-5440/",
+        "/outils-pneumatiques/tronconneuse-ks-tools-515-5475/"
+      ],
+      "contextHash": "acfaecfa9f89835d52023894405ad6c5be86bdc51b6d96d9f3281c6dfad0913e",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Fiche KS 515.5555, EAN 4042146756287 : mini tronçonneuse à nez long et disque jusqu’à 75 × 1,35 × 9,56 mm, 18 000 tr/min. La 5440 est à 23 000 tr/min et la 5475 accepte un disque de 100 mm. Vérifier diamètre, alésage et vitesse de l’abrasif ; les 283 L/min et 6,3 bar de service ne constituent pas un débit maximal mesuré. Relecture du 29 novembre 2026. Bloc KS 515.5555 relu. Le nez long, 18 000 tr/min et la limite de service de 6,3 bar restent documentés. La table donne 283 L/min sans pression de mesure.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.kstools.com/en/products/special-tools-for-passenger-cars-and-light-commercial-vans/exhaust-system-catalysers/exhaust-pipe-separating-and-cutting-tools/14705/1/4-slimpower-mini-pneumatic-long-disc-cutter?c=1011737472",
+          "sha256": "5b97f1c1ccd2f1ded094ee1a698df1eea5214e655e338ce542a0e6ce1399632b"
+        }
+      ]
+    },
+    {
+      "path": "/compresseurs/bambi-vts250d/",
+      "contentHash": "37a2e426747507e8376047ea0185b15285c1a11564c2190b91fa89cc581432e6",
+      "neighbors": [
+        "/compresseurs/bambi-vts200d/",
+        "/compresseurs/bambi-vts250/"
+      ],
+      "contextHash": "e7146a486c2c305691ad218e3cd1290bf45b85143e6ec2474966f5c95b6527e6",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Fiche Bambi VTS250D : cuve 59 L, 1,84 kW, sécheur et post-refroidisseur. Courbe FAD de 266 à 152 L/min entre 1 et 8 bar, notamment 200 à 5 bar ; service maximal déclaré de 50 %. La VTS250 retire le traitement intégré et la VTS200D conserve le sécheur sur 23 L avec un FAD inférieur. La courbe ne dispense ni du cycle ni du traitement d’air requis. Relecture du 29 novembre 2026. Le tableau VTS250D confirme 59 L, 200 L/min à 5 bar et 152 L/min à 8 bar. Le cycle maximal de 50 % et le traitement intégré restent distincts.",
+      "sourceDocuments": [
+        {
+          "url": "https://bambi-air.co.uk/product/vts250d/",
+          "sha256": "b5d07ef5022c3e5b2539d71facaf60fde7a3d76ce06a7f017f66768bce2de5a6"
+        }
+      ]
+    },
+    {
+      "path": "/compresseurs/bambi-vts75/",
+      "contentHash": "0f153ccd7c643db79b939ef0627ef56f2a24dc0655d46c6f8bdaf59cd8603ca5",
+      "neighbors": [
+        "/compresseurs/bambi-vt75/",
+        "/compresseurs/bambi-vts75d/"
+      ],
+      "contextHash": "80ef87cb8da426f1f764ee6aabc46f9f0fca8535f4814aef264291c7b7a3b2ae",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Fiche Bambi VTS75 : cuve 23 L, 0,55 kW, sans sécheur, FAD de 100 à 42 L/min entre 1 et 8 bar, dont 58 à 5 bar. Le cycle maximal est déclaré à 50 %. VT75 a une cuve 24 L et VTS75D ajoute sécheur et post-refroidisseur à capacité égale. La comparaison porte sur la fonction de la version et la cadence, pas sur une équivalence de qualité d’air. Relecture du 29 novembre 2026. Le tableau VTS75 confirme 23 L, 58 L/min à 5 bar et 42 L/min à 8 bar. La note maintient le cycle maximal de 50 %.",
+      "sourceDocuments": [
+        {
+          "url": "https://bambi-air.co.uk/product/vts75/",
+          "sha256": "78d83f126387059fe87fe3cfb40d01a9773440a4c9a843f6617e77987bceaf61"
+        }
+      ]
+    },
+    {
+      "path": "/compresseurs/mark-rmb-18-ivr/",
+      "contentHash": "f9c0bf368b34eecb2aeb359b6134b75323b60e32896e93cf8ea9e312bba52f37",
+      "neighbors": [
+        "/compresseurs/mark-rmb-15-ivr/",
+        "/compresseurs/mark-rmb-21-ivr/"
+      ],
+      "contextHash": "ed2891a7fa57eaf77e86110c05c49aefe9b2615fc4b36247565b0a62ea6bb5ee",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Table MARK à vitesse variable, colonne FAD maximal 12,5 bar : RMB 18 IVR 146 m³/h selon ISO 1217 et moteur 18,5 kW, 13 bar en limite haute. La même ligne donne 2 435 L/min dans une autre colonne. RMB 15 IVR et RMB 21 IVR encadrent la capacité à la même pression. Ni débit minimal de modulation ni taux de marche ne sont tirés du FAD maximal. Relecture du 29 novembre 2026. Rang MARK RMB 18 IVR relu. Maximum de 146 m³/h à la référence 12,5 bar et moteur 18,5 kW. Le débit de modulation reste distinct.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.mark-compressors.com/en-int/products/screw-compressors/variable-speed/direct-driven-rmb-ivr",
+          "sha256": "7b662d09355fb4e7154bd06221d46daad7102cfa0a9a02156feff4d30118e23e"
+        }
+      ]
+    },
+    {
+      "path": "/compresseurs/mark-rmb-18/",
+      "contentHash": "823a209589cd166a9157acdb911a70b0ccff9337b97aa33a8fdd7a22e9de6294",
+      "neighbors": [
+        "/compresseurs/mark-rmb-15/",
+        "/compresseurs/mark-rmb-21/"
+      ],
+      "contextHash": "7bfc94c02de2aea4d8bf1fa09e404e63c896fa55edd6fc299baf2838692b8a78",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "MARK RMB 18 fixe : brochure p. 7 et tableau de la page gamme. Rang 13 bar avec FAD de 137 m³/h à la référence 12,5 bar selon la note ISO 1217 annexe C ; une autre colonne du catalogue indique 2 279 L/min. Les RMB 15 et RMB 21 donnent 117 et 167 m³/h. La puissance reste en unités natives des deux éditions, dont les nombres affichés diffèrent. Relecture du 29 novembre 2026. Rang MARK RMB 18 relu. 137 m³/h au point de référence 12,5 bar, distinct du plafond 13 bar. La colonne 2 279 L/min et la brochure sont conservées dans leurs unités natives.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.mark-compressors.com/content/dam/brands/Mark/products-bp-structure/oil-injected-screw-compressor/fixed-speed/rmb-15-25/leaflets/Mark_RMA-RMB%207.5-25%20FS-IVR_EN.pdf#page=7",
+          "sha256": "7939b1c035eed5ecdfbbded352a6de075e9eeadd429dd7f7fb59d6f66f4d5e83"
+        },
+        {
+          "url": "https://www.mark-compressors.com/en-int/products/screw-compressors/fixed-speed/gear-driven-rmb",
+          "sha256": "d79630a346d65accbcc4888cb1f43ab10897643d68424c1dcf5b601c289f7944"
+        }
+      ]
+    },
+    {
+      "path": "/compresseurs/quincy-qgs-50c/",
+      "contentHash": "64eccf59bc03f9cc479b4e2b66200ddcdee64f7ad2e8625c79b120d2ed109e11",
+      "neighbors": [
+        "/compresseurs/quincy-qgs-40c/",
+        "/compresseurs/quincy-qgs-60/"
+      ],
+      "contextHash": "f934a4717c7281a37c1de56ec6c993ceb3fdf58c60a5f731b213a68e8d51ef46",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Brochure Quincy p. 2 : QGS-50C fixe, 50 hp et 203,1 cfm au point 125 psig, soit 5 751,151 L/min sous environ 8,618 bar à partir des facteurs NIST. Le QGS-40C est à 176,1 cfm et le QGS-60 à 262,5 cfm au même point. La référence de pression n'est pas une limite mécanique générale. La table ne qualifie ni réservoir ni cycle. Relecture du 29 novembre 2026. Table B.8 du NIST relue. Elle conserve 0,4719474 L/s par pied cube par minute et 6 894,757 Pa par psi. Les rangs et les pressions de mesure restent ceux des documents fabricants.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+          "sha256": "fc7caf515e8071d63d6175c0d08259f758864d6e6479a70fa241d6da04f0fa03"
+        },
+        {
+          "url": "https://www.quincycompressor.com/wp-content/uploads/2023/12/QC-QGS-QGSV-4p-AP-1-min.pdf#page=2",
+          "sha256": "3846893a6d89c68cf8053db3ba68ff0fdc4a1b20e9f71940c73a2813bb8245f8"
+        }
+      ]
+    },
+    {
+      "path": "/compresseurs/quincy-qgs-60/",
+      "contentHash": "da0b18ff9ee0c249132447cde92be66f157e438e4fc588d93faae20d56765f56",
+      "neighbors": [
+        "/compresseurs/quincy-qgs-30/",
+        "/compresseurs/quincy-qgs-50c/"
+      ],
+      "contextHash": "aa87beab25e7f3a392144ab2efcfe9e526dc50fe9146caa9bce800b0afcc4376",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Brochure Quincy p. 2 : QGS-60 fixe, 60 hp et 262,5 cfm à 125 psig, soit 7 433,172 L/min sous environ 8,618 bar à partir des facteurs NIST. Le QGS-50C publie 203,1 cfm et le QGS-30 113,8 cfm au point de pression correspondant. Le débit de version et la puissance restent propres au groupe. La table ne qualifie ni réservoir ni cycle. Relecture du 29 novembre 2026. Table B.8 du NIST relue. Elle conserve 0,4719474 L/s par pied cube par minute et 6 894,757 Pa par psi. Les rangs et les pressions de mesure restent ceux des documents fabricants.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+          "sha256": "fc7caf515e8071d63d6175c0d08259f758864d6e6479a70fa241d6da04f0fa03"
+        },
+        {
+          "url": "https://www.quincycompressor.com/wp-content/uploads/2023/12/QC-QGS-QGSV-4p-AP-1-min.pdf#page=2",
+          "sha256": "3846893a6d89c68cf8053db3ba68ff0fdc4a1b20e9f71940c73a2813bb8245f8"
+        }
+      ]
+    },
+    {
+      "path": "/compresseurs/sullair-ls110v/",
+      "contentHash": "95dd537bb417dc17cd19bd8414adb6fdde2781a81db2c4600e92ae40ca906b15",
+      "neighbors": [
+        "/compresseurs/sullair-ls110/",
+        "/compresseurs/sullair-ls90v/"
+      ],
+      "contextHash": "eb44a0db5587e0d72c5047991dedeef7cd908e1ea6222ec74766d70412724a8d",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Catalogue Sullair p. 20, ligne LS110V, moteur 110 kW : FAD de 559 cfm à 175 psi, soit environ 15 829,116 L/min au point 12,066 bar avec les facteurs NIST. Le LS110 de même puissance annonce 568 cfm et le LS90V, 459 cfm. ISO 1217 annexe C s'applique à la table. Comparer mode de régulation et capacité à ce point; aucun cycle ou stockage chiffré retenu. Relecture du 29 novembre 2026. Table B.8 du NIST relue. Elle conserve 0,4719474 L/s par pied cube par minute et 6 894,757 Pa par psi. Les rangs et les pressions de mesure restent ceux des documents fabricants.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+          "sha256": "fc7caf515e8071d63d6175c0d08259f758864d6e6479a70fa241d6da04f0fa03"
+        },
+        {
+          "url": "https://www.sullair.com/sites/default/files/2025-06/LIT_LS%20Brochure_en.pdf#page=20",
+          "sha256": "b5334d2e14ba868abae9d11191aa45a30e2ea9755e0ccbf4f32c4c8e16b7edc8"
+        }
+      ]
+    },
+    {
+      "path": "/compresseurs/sullair-ls90/",
+      "contentHash": "80517cde8bf5d520cd5406b2e678ab5f19ded016682793ec53692d772c55ec8e",
+      "neighbors": [
+        "/compresseurs/sullair-ls110/",
+        "/compresseurs/sullair-ls90v/"
+      ],
+      "contextHash": "eb44a0db5587e0d72c5047991dedeef7cd908e1ea6222ec74766d70412724a8d",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Catalogue Sullair p. 20, ligne LS90, 90 kW : FAD 469 cfm à 175 psi, environ 13 280,6 L/min à 12,066 bar. Le LS90V à variateur est à 459 cfm et le LS110 à 568 au même point. Le tableau distingue puissance et régulation; le point ISO 1217 annexe C ne fournit pas le cycle de service. Relecture du 29 novembre 2026. Table B.8 du NIST relue. Elle conserve 0,4719474 L/s par pied cube par minute et 6 894,757 Pa par psi. Les rangs et les pressions de mesure restent ceux des documents fabricants.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+          "sha256": "fc7caf515e8071d63d6175c0d08259f758864d6e6479a70fa241d6da04f0fa03"
+        },
+        {
+          "url": "https://www.sullair.com/sites/default/files/2025-06/LIT_LS%20Brochure_en.pdf#page=20",
+          "sha256": "b5334d2e14ba868abae9d11191aa45a30e2ea9755e0ccbf4f32c4c8e16b7edc8"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/araseuse-de-rivets-gatx-gp-1749/",
+      "contentHash": "578cdb9aed39aa3aff61764a204a0dde8f9e6b1c57cda401b8a1e927e3cf7991",
+      "neighbors": [
+        "/outils-pneumatiques/araseuse-de-rivets-gatx-gp-1749s/"
+      ],
+      "contextHash": "079533002c6594b50a820aacaf4b5dd22862afc619b2c3a12dbdffa6036179b5",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "GATX GP-1749, araseuse de rivets et inserts de 5/16 à 5/8 pouce, 20 000 tr/min, 671 W et 260 mm. La GP-1749S ajoute le stabilisateur ; le diamètre accepté ne suffit pas pour identifier la version. Les 113 L/min ne sont assortis ni d’un régime ni d’une pression. Relecture du 29 novembre 2026. Rang GP-1749 relu. Capacité d’arasage de 5/16 à 5/8 pouce, 20 000 tr/min et 113 L/min sans point de pression. Le déplacement d’un lien de perceuse ne touche pas ce bloc.",
+      "sourceDocuments": [
+        {
+          "url": "https://gatx.tools/en-us/product/GP-1749",
+          "sha256": "60e971dcd8e020a7863960598d32a0f3661bd6529764357f5054de88d95ab8ff"
+        }
+      ]
+    },
+    {
+      "path": "/compresseurs/swan-sdu-310cd/",
+      "contentHash": "02798aab5ebbdf7e2977bd5928336bd77809523c3c9c17274b06d2d934a160a4",
+      "neighbors": [
+        "/compresseurs/swan-sdu-310c-1/",
+        "/compresseurs/swan-sdu-415cd/"
+      ],
+      "contextHash": "589ffd5957e4d8822d922d3447c3c3bb9f145eab1aac5d4a94de6b60d038882d",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Catalogue SWAN p. 6, ligne SDU-310CD avec traitement : 7,5 kW et 793 L/min FAD à 8 kgf/cm², convertis en environ 7,845 bar via NIST. Le SDU-310C-1 du même moteur annonce 885 L/min et le SDU-415CD atteint 1 225 L/min avec 11 kW. Ne pas reprendre le débit de la version sans traitement ni inventer de capacité de cuve ou de taux de marche. Relecture du 29 novembre 2026. Table B.8 du NIST relue. Elle conserve 0,4719474 L/s par pied cube par minute et 6 894,757 Pa par psi. Les rangs et les pressions de mesure restent ceux des documents fabricants.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+          "sha256": "fc7caf515e8071d63d6175c0d08259f758864d6e6479a70fa241d6da04f0fa03"
+        },
+        {
+          "url": "https://www.swan-aircompressor.com/en/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBZzBQIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--f21f3a426d479c9a27849c7f499ea9b940b557b7/Oil-less%20Compressor%20Series.pdf?disposition=preview#page=6",
+          "sha256": "ba27dceb7bc711898ad3b2f485fdb7734a1487fb2494d253ac319020abe9821b"
+        }
+      ]
+    },
+    {
+      "path": "/compresseurs/rolair-ab5plus/",
+      "contentHash": "43ae0e6f778bbc11fed4b03922496afa612d1a8c4dbfd550f99d368d55e6b43d",
+      "neighbors": [
+        "/compresseurs/rolair-jc10plus/"
+      ],
+      "contextHash": "68e142a973e82271dd780d29ba70902d712520076297737b7ec1ef5b3b6aa83c",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Fiche Rolair AB5PLUS et FAQ du constructeur : 1 cfm livré à 90 psi, soit 28,317 L/min à 6,205 bar selon les conversions déclarées, cuve 1 gallon. La JC10PLUS de la gamme portative est donnée pour 2,4 cfm au même point. Le 114 V/60 Hz reste repris tel qu’affiché à vérifier sur la plaque. Aucun maximum mécanique ni cycle continu n’est déduit du point de mesure. Relecture du 29 novembre 2026. Table B.8 du NIST relue. Elle conserve 0,4719474 L/s par pied cube par minute et 6 894,757 Pa par psi. Les rangs et les pressions de mesure restent ceux des documents fabricants. FAQ Rolair relue, distinction explicite entre volume déplacé et air livré. Les valeurs par modèle restent celles des fiches constructeur vérifiées séparément.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+          "sha256": "fc7caf515e8071d63d6175c0d08259f758864d6e6479a70fa241d6da04f0fa03"
+        },
+        {
+          "url": "https://www.rolair.com/air-compressors/hand-carry-air-compressors/ab5plus",
+          "sha256": "a974b26498adb2207fbc8f7c5cdd5f90d1387680d2285f704e47d618cfa52254"
+        },
+        {
+          "url": "https://www.rolair.com/service-support/frequently-asked-questions",
+          "sha256": "47efc1150f9654ddb8b5e77abec5b2c84075a05528536c0d20e1682d1ca39384"
+        }
+      ]
+    },
+    {
+      "path": "/compresseurs/rolair-d2002hpv5/",
+      "contentHash": "0f683a6390cd6ee43422d29c48d25ad6c149ea5675da3ecb875f7916f805530c",
+      "neighbors": [
+        "/compresseurs/rolair-fc2002/",
+        "/compresseurs/rolair-fc2002hbp6/"
+      ],
+      "contextHash": "b0b8c26a9658dd00ee88a77064f392ab2810e1adb41f2dda8aa0ce11d64800e7",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Fiche Rolair D2002HPV5 : 4,1 cfm livrés à 90 psi, soit 116,099 L/min à 6,205 bar, cuve 4,5 gallons. Le chiffre 8,7 cfm est déplacé. Les FC2002HBP6 et FC2002 gardent le point de débit sur d’autres formats de cuve. Le marquage S1 concerne le moteur 2 hp et ne qualifie pas un service continu du groupe. Relecture du 29 novembre 2026. Table B.8 du NIST relue. Elle conserve 0,4719474 L/s par pied cube par minute et 6 894,757 Pa par psi. Les rangs et les pressions de mesure restent ceux des documents fabricants. FAQ Rolair relue, distinction explicite entre volume déplacé et air livré. Les valeurs par modèle restent celles des fiches constructeur vérifiées séparément.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+          "sha256": "fc7caf515e8071d63d6175c0d08259f758864d6e6479a70fa241d6da04f0fa03"
+        },
+        {
+          "url": "https://www.rolair.com/air-compressors/hand-carry-air-compressors/d2002hpv5",
+          "sha256": "385dd9f7f7423e6b88d3892504d5c1f4e09236a66098577a520b24fdca6aec8d"
+        },
+        {
+          "url": "https://www.rolair.com/service-support/frequently-asked-questions",
+          "sha256": "47efc1150f9654ddb8b5e77abec5b2c84075a05528536c0d20e1682d1ca39384"
+        }
+      ]
+    },
+    {
+      "path": "/compresseurs/sullivan-palatek-sp13-40/",
+      "contentHash": "8b0a6bbfbbd4199901273761884223be16845d8c6caddb8357a8c69747f4a7f1",
+      "neighbors": [
+        "/compresseurs/sullivan-palatek-sp11-40/",
+        "/compresseurs/sullivan-palatek-sp13-50/"
+      ],
+      "contextHash": "da6a1e2cb31a3d1afcae1cdb2687aad37dbb6931aeae6510061a5c4ec7c6a02b",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "98b85a79cff1b2b8ec975bae67c035e0f58fba52",
+      "reviewedAt": "2026-11-29T07:30:27.737Z",
+      "note": "Table fabricant SP13, SP13-40 fixe de 40 hp : 170,1 acfm à 125 psig, soit environ 4 816,695 L/min à 8,618 bar via NIST. Le SP11-40 fixe annonce 158,1 acfm à la même pression et le SP13-50 a une puissance différente. La capacité est attachée à sa colonne de pression, les autres variantes et réservoirs restent séparés. Cycle non renseigné. Relecture du 29 novembre 2026. Table B.8 du NIST relue. Elle conserve 0,4719474 L/s par pied cube par minute et 6 894,757 Pa par psi. Les rangs et les pressions de mesure restent ceux des documents fabricants. Table Sullivan-Palatek SP13 relue. SP13-40 à 170,1 acfm dans la colonne 125 psig. Les lignes 150 et 175 psig restent séparées.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+          "sha256": "fc7caf515e8071d63d6175c0d08259f758864d6e6479a70fa241d6da04f0fa03"
+        },
+        {
+          "url": "https://www.sullivan-palatek.com/product-detail/sp13-series-40-60hp/",
+          "sha256": "c97a0c819c5e4d7b5cb7ebc76f509eb82dbec7aa34472372382abe6c767a33ea"
+        }
+      ]
     }
   ]
 }
