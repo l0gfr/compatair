@@ -145550,6 +145550,477 @@
           "sha256": "c97a0c819c5e4d7b5cb7ebc76f509eb82dbec7aa34472372382abe6c767a33ea"
         }
       ]
+    },
+    {
+      "path": "/outils-pneumatiques/meuleuse-desoutter-c27-lx300-t6-90-6151761280/",
+      "contentHash": "51a831b6e1e4cadf2005b372b519d899686c77f64da6135c152ba4396a1a596d",
+      "neighbors": [
+        "/outils-pneumatiques/meuleuse-desoutter-c27-lx300-qr-6151761290/",
+        "/outils-pneumatiques/meuleuse-desoutter-c27-lx400-t6-90-6151761270/"
+      ],
+      "contextHash": "d18a4eb4f5ac613d1ad210c0e5350018e76d5319344849114253d1c84b6a3c9b",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "b346812551bd62c5109a36c6788ea812cf5d9edd",
+      "reviewedAt": "2026-11-30T07:35:07.731Z",
+      "note": "Catalogue Desoutter 09/2026, p. 307, rang C 6151761280. Ébavureuse coudée 90°, pince nominale 1/4 pouce (6,4 mm), 300 tr/min à vide, 291,5 mm et 0,82 kg. Le 6151761270 est à 400 tr/min. La version QR 6151761290 est à 300 tr/min mais mesure 187 mm. Les 8 L/s (17 cfm) sont documentaires sans régime ni pression de mesure. L’écart avec l’ancienne fiche reste visible et le moteur ne calcule pas de demande continue.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.datocms-assets.com/104564/1789974097-desoutter_general_catalog_fr_2026-09.pdf",
+          "sha256": "7d2121c4aeb36c31bde784ba6ddcebee83686fb4883c6b63005d0e569613304c"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/perceuse-desoutter-dr300-t2000-s6-90-6151761490/",
+      "contentHash": "a47217335f822beb86939ddc2a596df97c940e5ab57a38ad11f29622b3255c8b",
+      "neighbors": [
+        "/outils-pneumatiques/perceuse-desoutter-dr300-t1000-s6-90-6151761480/",
+        "/outils-pneumatiques/perceuse-desoutter-dr300-t3000-s6-90-6151761010/"
+      ],
+      "contextHash": "94acfdb618828338570e959c7045a250920e62116f3d754e9306f695da5389eb",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "b346812551bd62c5109a36c6788ea812cf5d9edd",
+      "reviewedAt": "2026-11-30T07:35:07.731Z",
+      "note": "Catalogue Desoutter 09/2026, p. 297, colonne de droite pour la sortie taraudée 1/4–28 à 90°, rang 6151761490 : 2 000 tr/min à vide, 300 W, 0,70 kg. Le rang 6151761480 est à 1 000 tr/min et 0,79 kg. Le 6151761010 est à 3 000 tr/min et 0,70 kg. Les 9,5 L/s (20 cfm) du pied de tableau ne sont pas associés à un régime ni à une pression de mesure. La consigne d’alimentation ne dimensionne pas cette fiche.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.datocms-assets.com/104564/1789974097-desoutter_general_catalog_fr_2026-09.pdf",
+          "sha256": "7d2121c4aeb36c31bde784ba6ddcebee83686fb4883c6b63005d0e569613304c"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/visseuse-desoutter-h410-n-90-1302614/",
+      "contentHash": "7a863553ad741422525f90ca65515344abdff5109cb9ec2429a5cbf713544e9a",
+      "neighbors": [
+        "/outils-pneumatiques/visseuse-desoutter-h410-n-150-1302534/",
+        "/outils-pneumatiques/visseuse-desoutter-h410-n-60-1302794/"
+      ],
+      "contextHash": "191aa614481d5554dfe99f4c0be3f5163bb8e45fd92ca04cd4ff34d0241d0a90",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "b346812551bd62c5109a36c6788ea812cf5d9edd",
+      "reviewedAt": "2026-11-30T07:35:07.731Z",
+      "note": "Catalogue Desoutter 09/2026, p. 157, rang 1302614 : sortie hexagonale 0,525 pouce, 90 tr/min à vide, 10–105 Nm indicatifs, 358 mm, 2,00 kg. Les renvois distinguent le H410-N-90 (régulateur obligatoire au-dessus de 4 bar) du H410-N-60 (au-dessus de 2 bar). Le H410-N-150 est à 150 tr/min et 8–80 Nm. Les pressions de la table de couple ne qualifient pas les 13,2 L/s (27,9 cfm) de la colonne consommation. Le moteur conserve une demande non conclusive.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.datocms-assets.com/104564/1789974097-desoutter_general_catalog_fr_2026-09.pdf",
+          "sha256": "7d2121c4aeb36c31bde784ba6ddcebee83686fb4883c6b63005d0e569613304c"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/riveteuse-far-kj60/",
+      "contentHash": "5b20da9ac12acdab57217a7958c3f23e3c409d6713728069b9cd4ae3e74f95e5",
+      "neighbors": [
+        "/outils-pneumatiques/riveteuse-far-rac-171-700171/",
+        "/outils-pneumatiques/riveteuse-far-rac-172-700172/"
+      ],
+      "contextHash": "d16aa9d22db667c275b9d82f25489ff5cd11426b0760b5ad45576f1513337013",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "b346812551bd62c5109a36c6788ea812cf5d9edd",
+      "reviewedAt": "2026-11-30T07:35:07.731Z",
+      "note": "Notice FAR 750313 KJ60, révision 25 d’octobre 2026, p. 12–13. Pose d’inserts filetés M3–M8, M8 inox exclu, avec tirant et course adaptés. Les fiches voisines RAC 171 et RAC 172 concernent des rivets plutôt que des inserts filetés. Les courses indiquées sur ces fiches ne qualifient pas le besoin d’air du KJ60. La notice associe 13 656 N à 6 bar et indique 9 Nl par cycle à part, sans relier son point de mesure à la pression de service ni fournir de cadence. Le volume reste documentaire et le moteur ne calcule pas de débit continu.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.far.bo.it/en/download/use-and-maintenance-manual/category/3-riveting-tools-for-blind-rivet-nuts.html?download=35%3Akj60#page=12",
+          "sha256": "abf22c42aa33ede0691ca4a2d0fb4a2f88d31ff9425a7b81a640a3a2a827693e"
+        },
+        {
+          "url": "https://www.far.bo.it/en/download/use-and-maintenance-manual/category/3-riveting-tools-for-blind-rivet-nuts.html?download=35%3Akj60#page=13",
+          "sha256": "abf22c42aa33ede0691ca4a2d0fb4a2f88d31ff9425a7b81a640a3a2a827693e"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/burineur-hsutech-hmm-20615/",
+      "contentHash": "3639e975d9dd9b488a6ebff1be1dc786e5482da09145346df3dd65a0fba583e8",
+      "neighbors": [
+        "/outils-pneumatiques/burineur-hsutech-hmm-20619/",
+        "/outils-pneumatiques/burineur-hsutech-hmm-20625/"
+      ],
+      "contextHash": "29757b313fe5547e036557fa0acc0d0b0c9c7347fcc9b5733f8fb0ca70054745",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "b346812551bd62c5109a36c6788ea812cf5d9edd",
+      "reviewedAt": "2026-11-30T07:35:07.731Z",
+      "note": "Catalogue HsuTech, p. PDF 28, table imprimée p. 52, rang HMM-20615 : barillet court 150 mm, longueur totale 200 mm, 4 000 coups/min et course 30,1 mm. Les HMM-20619 et HMM-20625 sont plus longs et passent respectivement à 3 500 et 2 500 coups/min. Les 3,7 cfm (104,8 L/min) sont explicitement moyens. La ligne ne fournit pas de pression de mesure ni de débit en charge. Pas de dimensionnement continu.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.hsutech.com/archive/download/KFJlYWwgRmluYWwgVmVyc2lvbikgSFNVVEVDSCBDQVRBTE9HVUUgMjAyNC3lt7Llo5PnuK4uNzQ4MjM4MzQ5MjA1.pdf#page=28",
+          "sha256": "13caec587725c0a38a9e9f3bb7dd49d62d1a6b80cc1c0b1144f143875df2827f"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/boulonneuse-kuken-pts-450ex-l/",
+      "contentHash": "94871475a15025e39c606d4caff7b2a0fe86a88fd8c56bb698f90508166f2f32",
+      "neighbors": [
+        "/outils-pneumatiques/boulonneuse-kuken-pts-450ex/",
+        "/outils-pneumatiques/boulonneuse-kuken-pts-600ex-l/"
+      ],
+      "contextHash": "32b6d1cc1b9836bbc10add5306a64862dfe485fc06681e49f5a4e40c50fe4b21",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "b346812551bd62c5109a36c6788ea812cf5d9edd",
+      "reviewedAt": "2026-11-30T07:35:07.731Z",
+      "note": "KUKEN Best Selection, p. PDF 5 (imprimée 4). Le rang PTS-450EX-L donne un carré de 3/4 pouce, 140–450 Nm, 454 mm, 6,1 kg et 100 tr/min à vide. Le 450EX court est à 354 mm et 5,3 kg. Le 600EX-L a le même encombrement mais une plage 140–600 Nm. Les 0,38 m³/min normaux (13,4 cfm) ne qualifient pas le régime en charge. La note de performance à 0,62 MPa ne fournit pas ce régime.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.kuken.co.jp/en/catalogue/pdf/best_selection.pdf#page=5",
+          "sha256": "0da76488e568242877887f713ecd81203eaa9f2322c20eb65648d25bb7e71cc7"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/cle-a-chocs-kuken-kw-385gl/",
+      "contentHash": "57045c49ee34424ee8f6e40ea0f6c1a999f009c9e73cc8920136e08f7435f003",
+      "neighbors": [
+        "/outils-pneumatiques/cle-a-chocs-kuken-kw-385g/"
+      ],
+      "contextHash": "1ca5dbbd806568525fa345e29af4d059e87477296bf582877dc8e7ecb7fc0558",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "b346812551bd62c5109a36c6788ea812cf5d9edd",
+      "reviewedAt": "2026-11-30T07:35:07.731Z",
+      "note": "KUKEN Best Selection, p. PDF 15 (imprimée 14). Le rang KW-385GL indique carré 1 pouce, 4 000 tr/min à vide, couple recommandé 340–1 370 Nm, 525 mm et 10,1 kg sans douille. La KW-385G de même couple mesure 365 mm et pèse 9,4 kg sans douille. Cette différence d’encombrement sert au choix de la variante. La consommation normale 0,73 m³/min n’établit pas un débit en charge.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.kuken.co.jp/en/catalogue/pdf/best_selection.pdf#page=15",
+          "sha256": "0da76488e568242877887f713ecd81203eaa9f2322c20eb65648d25bb7e71cc7"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/meuleuse-kuken-kg-10/",
+      "contentHash": "38bdd41e86a77248dfbdcf0e583fcdb1dc7c6a11e7878c9141cf99d877766b05",
+      "neighbors": [
+        "/outils-pneumatiques/meuleuse-kuken-kg-25/",
+        "/outils-pneumatiques/meuleuse-kuken-kg-25t/"
+      ],
+      "contextHash": "d65f607f269431671cdb44185f9170de9e8a725030c387760d008bb1dff46ce6",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "b346812551bd62c5109a36c6788ea812cf5d9edd",
+      "reviewedAt": "2026-11-30T07:35:07.731Z",
+      "note": "KUKEN Best Selection, p. PDF 26 (imprimée 25). Le rang KG-10 combine pince 3 ou 6 mm et 25 000 tr/min à vide, pour 152 mm et 0,35 kg avec mandrin. KG-25 et KG-25T sont à 3 400 tr/min, avec respectivement pince 6 mm et capacité maximale 8 mm. Les 0,38 m³/min normaux ne démontrent pas un maximum en charge.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.kuken.co.jp/en/catalogue/pdf/best_selection.pdf#page=26",
+          "sha256": "0da76488e568242877887f713ecd81203eaa9f2322c20eb65648d25bb7e71cc7"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/ponceuse-orbitale-kuken-dam-05as/",
+      "contentHash": "4cd412e2c599c2633ee97e14744fa577d024db5f187b91d8b7c1630e08a4150a",
+      "neighbors": [
+        "/outils-pneumatiques/ponceuse-orbitale-kuken-dam-055s/",
+        "/outils-pneumatiques/ponceuse-orbitale-kuken-dam-05a/"
+      ],
+      "contextHash": "ae779a03dbbe3a456a03a589312959e52d83dd821cdf4a25db5437a2ab297dc5",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "b346812551bd62c5109a36c6788ea812cf5d9edd",
+      "reviewedAt": "2026-11-30T07:35:07.731Z",
+      "note": "KUKEN Best Selection, p. PDF 20 (imprimée 19). DAM-05AS avec aspiration, plateau 125 mm, orbite 10 mm, 9 500 tr/min à vide et 180 mm avec plateau. DAM-05A a la même orbite sans aspiration et DAM-055S a l’aspiration avec une orbite de 5 mm. La valeur normale 0,38 m³/min reste documentaire en l’absence de régime de charge explicite.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.kuken.co.jp/en/catalogue/pdf/best_selection.pdf#page=20",
+          "sha256": "0da76488e568242877887f713ecd81203eaa9f2322c20eb65648d25bb7e71cc7"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/ponceuse-vibrante-kuken-sam-41/",
+      "contentHash": "8a52f5e47c3d2078842d496d684e3251a0920b81a65809bde45cdd4a2a369ff9",
+      "neighbors": [
+        "/outils-pneumatiques/ponceuse-vibrante-kuken-kos-42/",
+        "/outils-pneumatiques/ponceuse-vibrante-kuken-sam-41s/"
+      ],
+      "contextHash": "5e437a667966100e2e7eae12ddb0ef12f936a967d0a372febfcab384f7ca6594",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "b346812551bd62c5109a36c6788ea812cf5d9edd",
+      "reviewedAt": "2026-11-30T07:35:07.731Z",
+      "note": "KUKEN Best Selection, p. PDF 22 (imprimée 21). Le tableau de la SAM-41 sans aspiration indique abrasif 110 × 75 mm, orbite 3 mm, 10 000 tr/min à vide, 153 mm et 0,7 kg avec plateau. La SAM-41S ajoute l’aspiration et atteint 176 mm. La KOS-42 sans aspiration mesure 137 mm. Les 0,20 m³/min normaux ne suffisent pas à déterminer le besoin en charge.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.kuken.co.jp/en/catalogue/pdf/best_selection.pdf#page=22",
+          "sha256": "0da76488e568242877887f713ecd81203eaa9f2322c20eb65648d25bb7e71cc7"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/cle-a-chocs-astro-pneumatic-135bt/",
+      "contentHash": "59867fe4672b5fd32ccc6e974cc8f5e7664310263ed45773533ef073da638042",
+      "neighbors": [
+        "/outils-pneumatiques/cle-a-chocs-astro-pneumatic-136e/"
+      ],
+      "contextHash": "c30db736cfb1be875d31f285b3d952724c3e1196e7fc3aa4cad11256efea83ec",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "b346812551bd62c5109a36c6788ea812cf5d9edd",
+      "reviewedAt": "2026-11-30T07:35:07.731Z",
+      "note": "Fiche Astro Pneumatic 135BT, tableau de la clé à nez court : carré 3/8 pouce, 10 000 tr/min à vide, couple maximal 75 ft-lb et longueur 171 mm, contre 177 mm sur la fiche 136E de même couple. La référence 135BT est signalée indisponible par le fabricant et conserve un intérêt d’identification du modèle existant. Les 4 cfm sont moyens et la plage de service 90–120 psi ne qualifie aucun débit continu.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.astrotools.com/product/3-8-snub-nose-impact-wrench-75ft-lb-torque/",
+          "sha256": "5289c81d598b8a68640db26f2b231e11e6479271b8cebaf05ceb589fc0758623"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/cle-a-cliquet-astro-pneumatic-1111a/",
+      "contentHash": "cba4b2a7268449020144bb3389df1319dd8ee9028d72251e9fd83dc256fa67b2",
+      "neighbors": [
+        "/outils-pneumatiques/cle-a-cliquet-astro-pneumatic-1114a/"
+      ],
+      "contextHash": "ec033ff8fccfdf79aa3f726b571e4b136a73030278158ff07977544051a7eabb",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "b346812551bd62c5109a36c6788ea812cf5d9edd",
+      "reviewedAt": "2026-11-30T07:35:07.731Z",
+      "note": "Fiche Astro Pneumatic 1111A, carré 1/4 pouce, 16 ft-lb au maximum, 240 tr/min à vide et format paume de 140 mm. La fiche 1114A indique 270 tr/min. La paire publiée pour la consommation moyenne (3,4 cfm et 400 L/min) est incohérente et la fiche CompatAir ne la reprend pas comme valeur de consommation. Les 90 psi recommandés ne résolvent ni la conversion ni le régime.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.astrotools.com/product/onyx-1-4-palm-ratchet-wrench/",
+          "sha256": "9c2dd28ed63a628118e57093bb4ed80b838a4ac32442f88ebb792980773b6568"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/derouilleur-a-aiguilles-astro-pneumatic-4320/",
+      "contentHash": "e11a34b2fac8f18648dec6314f15607cd5326a87deb2c0658376ab8f0e35233a",
+      "neighbors": [
+        "/outils-pneumatiques/derouilleur-a-aiguilles-deprag-sn23-831125a/"
+      ],
+      "contextHash": "bba850a677c78bba271f211f4735c00765d75cf73b5c3f87373f7727ebf7eda5",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "b346812551bd62c5109a36c6788ea812cf5d9edd",
+      "reviewedAt": "2026-11-30T07:35:07.731Z",
+      "note": "Fiche Astro Pneumatic 4320, 12 aiguilles de 3 mm × 7 pouces, 4 200 coups/min et flexible 8 mm. Le DEPRAG 831125A documente 12 aiguilles de 3 × 180 mm, 4 000 coups/min et un flexible de 10 mm. La comparaison porte sur les aiguilles et le raccordement. L’écart d’unités du poids Astro reste explicitement écarté et les 0,12 m³/min ne sont associés ni à un régime ni à une pression de mesure.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.astrotools.com/product/in-line-needle-scaler/",
+          "sha256": "2ef75cc5fe83c9b395ed4c0c1b2dd72f84137e48f63b534516c1aee5baeca131"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/meuleuse-astro-pneumatic-1205/",
+      "contentHash": "326444ee1aff79788ec79c745d7d223f2d01c0f39dadd85d0f265b728822ceff",
+      "neighbors": [
+        "/outils-pneumatiques/meuleuse-astro-pneumatic-1240/"
+      ],
+      "contextHash": "19e12588807ebbbe0676924fac1ac10c33f9ca11a76015b28d2a01c505d476d9",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "b346812551bd62c5109a36c6788ea812cf5d9edd",
+      "reviewedAt": "2026-11-30T07:35:07.731Z",
+      "note": "Fiche Astro Pneumatic 1205, meuleuse en ligne à levier de sécurité avec pince 1/4 pouce, échappement avant et 25 000 tr/min à vide. La fiche 1240 correspond à la tête coudée 90° tournant à 20 000 tr/min. La disposition de tête est utile au choix d’accès. Les 3 cfm moyens et la plage 90–120 psi sont donnés séparément et ne deviennent pas un volume de dimensionnement.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.astrotools.com/product/composite-body-1-4-mini-die-grinder-with-safety-lever-25-000rpm/",
+          "sha256": "c0bafb37a626bc426bc680d87521e69bc817b32ad12f04e9c96e71cd8e444b35"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/perceuse-astro-pneumatic-510aht/",
+      "contentHash": "17bc296935dbbb19db2f1778e3ed89fc160cd856044ea566dccfa9e3e6b0901c",
+      "neighbors": [
+        "/outils-pneumatiques/perceuse-astro-pneumatic-525c/"
+      ],
+      "contextHash": "62495f977dc59c524f7d418ab7f48e89a66ea2c11ed2956b1e162bafb4026fad",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "b346812551bd62c5109a36c6788ea812cf5d9edd",
+      "reviewedAt": "2026-11-30T07:35:07.731Z",
+      "note": "Fiche Astro Pneumatic 510AHT, mandrin 3/8 pouce et renvoi de 90° pour accès réduit. Le tableau indique 1 800 tr/min à vide sous 120 psi et 1 600 sous 90 psi. La fiche 525C décrit un modèle droit plus court (200 mm contre 210 mm). Ces pressions qualifient les vitesses indiquées, sans démontrer le point de mesure des 6 cfm moyens.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.astrotools.com/product/3-8-reversible-angle-head-air-drill-1-800rpm/",
+          "sha256": "1343a8341cfe1c90bd3e5dcce2628fd1d864083824f0aabcbb5571c6e48a0826"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/pistolet-peinture-astro-pneumatic-4008/",
+      "contentHash": "2787aab9a139e9462dbc39f40c0266f8b7808e211bcbbe5896ff9f88066557e4",
+      "neighbors": [
+        "/outils-pneumatiques/pistolet-peinture-astro-pneumatic-as6s/"
+      ],
+      "contextHash": "9d9954027e94295980265df19ac512e52fd30ce8523209b25d1a4da6016377f7",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "b346812551bd62c5109a36c6788ea812cf5d9edd",
+      "reviewedAt": "2026-11-30T07:35:07.731Z",
+      "note": "Fiche Astro Pneumatic 4008, alimentation par siphon, buse 1,8 mm et godet d’un quart américain. La fiche AS6S porte sur une buse 1,4 mm. Le choix porte sur le kit et sa buse. Les 7–12 cfm moyens, les 50–60 psi de fonctionnement et la recommandation de compresseur de 3 hp sont trois indications séparées. Aucun point de débit mesuré n’en est déduit.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.astrotools.com/product/spray-gun-with-cup-red-handle-1-8mm-nozzle/",
+          "sha256": "3e915208727ed545cf474d479e09b40a8cfb8924c375e73a494717049e2519e0"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/pistolet-peinture-lvlp-astro-pneumatic-evo4014/",
+      "contentHash": "5b4f59471e5198480a0f2732bae41d8a984fc58915ae4921b4bb404f1b62861e",
+      "neighbors": [
+        "/outils-pneumatiques/pistolet-peinture-lvlp-astro-pneumatic-evo4018/"
+      ],
+      "contextHash": "008be1c3d56fef50626ffaf4e2b447ee3f5c558a02fd7693398d6db0a7285760",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "b346812551bd62c5109a36c6788ea812cf5d9edd",
+      "reviewedAt": "2026-11-30T07:35:07.731Z",
+      "note": "Fiche Astro Pneumatic EVO4014, LVLP à gravité, godet 600 mL et buse 1,4 mm, contre 1,8 mm pour l’EVO4018 de la même famille. La fiche constructeur signale le 4014 indisponible. Les 25 psi de fonctionnement, les 10 psi au chapeau et les 9,6–9,8 cfm moyens ne décrivent pas un point mesuré de consommation. La recommandation de puissance reste hors calcul.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.astrotools.com/product/lvlp-gravity-feed-spray-gun-with-1-4mm-nozzle-suitable-for-waterborne-materials/",
+          "sha256": "2726c612db2cccc0135dbee9dd5226fc423ec0221cb065d75055346fc2b565c1"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/polisseuse-astro-pneumatic-247p/",
+      "contentHash": "671e1d26288f2e9fd16c2fbd42bb669c1079dbc8b7e2b4132e69014f3e46422f",
+      "neighbors": [
+        "/outils-pneumatiques/polisseuse-astro-pneumatic-250/"
+      ],
+      "contextHash": "f3ce8f3026e229b2d8295d8d1785f4572f4bbcd58d926606f1d4501cdb31aed7",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "b346812551bd62c5109a36c6788ea812cf5d9edd",
+      "reviewedAt": "2026-11-30T07:35:07.731Z",
+      "note": "Fiche Astro Pneumatic 247P, polisseuse d’angle à plateau de 7 pouces, 2 500 tr/min à vide et broche 5/8–11. La fiche 250 affiche aussi 2 500 tr/min, avec un corps plus court (345 mm contre 375 mm). La différence d’encombrement est documentée. Les 11 cfm moyens et 90–120 psi de service ne sont pas pris comme débit en charge à pression mesurée.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.astrotools.com/product/7-angle-head-polisher-2-500rpm/",
+          "sha256": "577cb7e0d703b4bde10415bd1e5f47cbb05f7f937bacfcf01d9be0932aa90473"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/ponceuse-bande-astro-pneumatic-3035/",
+      "contentHash": "2a7085e8ef1c68786d01011060d6036032a79ee81e7f05505988d39ecb96429f",
+      "neighbors": [
+        "/outils-pneumatiques/ponceuse-bande-astro-pneumatic-3039/"
+      ],
+      "contextHash": "f3d788ec4a90f679099e56b3d53890b996161a9cafd00256db9a4b86dbf762a2",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "b346812551bd62c5109a36c6788ea812cf5d9edd",
+      "reviewedAt": "2026-11-30T07:35:07.731Z",
+      "note": "Fiche Astro Pneumatic 3035, bande nommée 20 × 520 mm dans le tableau et 3/4 × 20,5 pouces dans la présentation, 16 000 tr/min à vide, corps 430 mm et 0,5 hp. La 3039 affiche 370 mm et 0,6 hp. Les deux formulations nominales de bande ne prouvent pas toutes les interchangeabilités. Les 4 cfm sont moyens et la mention 90 psi reste une pression de fonctionnement.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.astrotools.com/product/air-belt-sander-3-4-x-20-5-with-2-belts-80-100/",
+          "sha256": "e2e7396b24368cf38f8e388d34b16f6bc4c77e83769ec4546771788c2b36690d"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/ponceuse-orbitale-astro-pneumatic-314/",
+      "contentHash": "568da1c687471b2de6254843acbfc33b563df47acf6a98e2df6a07802de929e0",
+      "neighbors": [
+        "/outils-pneumatiques/ponceuse-orbitale-astro-pneumatic-321/"
+      ],
+      "contextHash": "5603fcd48117e4f98e072b977228f79a66ac81a45b5ca88792e60fb33ae683a6",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "b346812551bd62c5109a36c6788ea812cf5d9edd",
+      "reviewedAt": "2026-11-30T07:35:07.731Z",
+      "note": "Fiche et feuillet Astro Pneumatic 314 relus avec la fiche 321. La 314 a une semelle rectangulaire 3 × 4 pouces et 12 000 tr/min à vide, contre plateau rond 2 pouces et 16 000 tr/min pour la 321. Le désaccord entre 3/32 pouce et 3 mm demeure visible dans la fiche 314 et le feuillet. Les 4,7 cfm moyens et les 19 cfm libellés « actual » ne prouvent pas un maximum en charge à pression connue.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.astrotools.com/product/onyx-jitterbug-random-orbit-air-palm-sander/",
+          "sha256": "2f5a6a47211f4784c7c67ecb74d6fa774c02debc9405f4376df72cd07373524a"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/ponceuse-rotative-astro-pneumatic-245s/",
+      "contentHash": "140eae130e7c1bf5501d98a26ada0121d1c352393248ae41514e628e44497028",
+      "neighbors": [
+        "/outils-pneumatiques/ponceuse-rotative-astro-pneumatic-249/"
+      ],
+      "contextHash": "669bbd688c79aea686166ee056d4608865d46841a3cc02984708bbed26d236b7",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "b346812551bd62c5109a36c6788ea812cf5d9edd",
+      "reviewedAt": "2026-11-30T07:35:07.731Z",
+      "note": "Fiche Astro Pneumatic 245S, plateau 7 pouces, 4 500 tr/min à vide, 375 mm et filetage 5/8–11. La fiche 249 de la même famille de ponceuses d’angle est à 4 000 tr/min et 345 mm. La vitesse et l’accès sont des différences vérifiables. Le débit moyen 11 cfm est distinct de la plage de service 90–120 psi.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.astrotools.com/product/7-angle-head-sander-4-500rpm/",
+          "sha256": "cc0beca01883674cbc5eb58595eb43f57bf6e3bb995da76af89b4d0db97f23ff"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/ponceuse-vibrante-astro-pneumatic-888s/",
+      "contentHash": "b356c6592689b1f891ed7be6a4434fd44ffc5c3ac452cc616eaba56e8ed9884e",
+      "neighbors": [
+        "/outils-pneumatiques/ponceuse-vibrante-kuken-kst-7s/"
+      ],
+      "contextHash": "3823cd5c6d8436584c2d04de8d58e8858e0dadaf50f3ef30c08635451e46972a",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "b346812551bd62c5109a36c6788ea812cf5d9edd",
+      "reviewedAt": "2026-11-30T07:35:07.731Z",
+      "note": "Fiche Astro Pneumatic 888S, ponçage rectiligne à piston unique, abrasif 70 × 280 mm selon le tableau, 3 000 courses/min à vide et corps 12 pouces. La KUKEN KST-7S du catalogue relu emploie un abrasif de 175 × 75 mm et affiche 7 000 courses/min. La cadence et le format d’abrasif déterminent le choix. Les 4 cfm ne sont rattachés à aucun régime ni point de pression dans la fiche 888S.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.astrotools.com/product/short-straight-line-sander/",
+          "sha256": "eeb0048578a31f3c1d8986ee24a173f798d295ff7ee45b4b920ebd966f08b649"
+        },
+        {
+          "url": "https://www.kuken.co.jp/en/catalogue/pdf/best_selection.pdf#page=22",
+          "sha256": "0da76488e568242877887f713ecd81203eaa9f2322c20eb65648d25bb7e71cc7"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/scie-astro-pneumatic-936/",
+      "contentHash": "f05d5b470f11d68b2282de9e1e2803e1f0d3138e9de38a99fef4bd5958bb438b",
+      "neighbors": [
+        "/outils-pneumatiques/scie-tengtools-ars02/"
+      ],
+      "contextHash": "498e68cc16fc05c14e0722c7e76c5caf77d075b737bb91da76675eedb9167e64",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "b346812551bd62c5109a36c6788ea812cf5d9edd",
+      "reviewedAt": "2026-11-30T07:35:07.731Z",
+      "note": "Fiche Astro Pneumatic 936, scie à engrenages, course 10 mm, 7 000 courses/min et épaisseur maximale déclarée de 6,4 mm dans l’acier doux. La fiche voisine ARS02 décrit 9 000 courses/min et une capacité acier de 3 mm, sans protocole de coupe commun établi. Les 4 cfm moyens et la limite recommandée de 90 psi ne forment pas un débit en charge qualifié.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.astrotools.com/product/onyx-gear-driven-heavy-duty-air-saw/",
+          "sha256": "54387e3cc2789554638961e9e24bb49048c1c9c559441b8a390e166901edac84"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/soufflette-astro-pneumatic-1711/",
+      "contentHash": "1e075ada7b95efc4934ea1c6e869350b3e39ae23fd6c0dbc12dfbf405c350eb1",
+      "neighbors": [
+        "/outils-pneumatiques/soufflette-astro-pneumatic-1715/"
+      ],
+      "contextHash": "5c760483d011a1aafc9480ff29225fb584b1e97f8af5a957c6f96a8a79592d88",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "b346812551bd62c5109a36c6788ea812cf5d9edd",
+      "reviewedAt": "2026-11-30T07:35:07.731Z",
+      "note": "Fiche Astro Pneumatic 1711, format 3 pouces, bouton marche/arrêt, entrée 1/4 pouce et pression d’air publiée de 90 psi. La 1715 affiche une plage de 90–120 psi. La 1711 est déclarée indisponible. Les 13 cfm annoncés concernent le flux multiplié à la buse, sans consommation d’entrée établie. Le moteur ne transforme pas ce flux de sortie en besoin d’air comprimé.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.astrotools.com/product/micro-high-flow-air-blow-gun/",
+          "sha256": "56d92e99c05953a2474826c74ec2668c788a7beb6cb4b7fe480ace4c44098fd2"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/visseuse-astro-pneumatic-810t/",
+      "contentHash": "3d2ec9537f2fef75a896561cb6a602afb43be8fad9735b9f9d967fe2aaf8aecf",
+      "neighbors": [
+        "/outils-pneumatiques/visseuse-sumake-st-4470a/"
+      ],
+      "contextHash": "a01a1ae6f9190b6cd4fd2b32b7a8d2d9e8c91b0196b00806ca65edea750c6345",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "b346812551bd62c5109a36c6788ea812cf5d9edd",
+      "reviewedAt": "2026-11-30T07:35:07.731Z",
+      "note": "Fiche Astro Pneumatic 810T, poignée pistolet, embout hexagonal 1/4 pouce, 1 800 tr/min à vide et embrayage réglable en interne (20–115 in-lb). Le rang ST-4470A du catalogue Sumake p. PDF 12 indique 8 000 tr/min, une configuration distincte. Les 6 cfm sont moyens et la plage de 90–120 psi n’en établit pas la pression de mesure ni le régime en charge.",
+      "sourceDocuments": [
+        {
+          "url": "https://sumakenorthamerica.com/wp-content/uploads/2024/06/2024-Pneumatic-Tools-Catalog.pdf#page=12",
+          "sha256": "9ad8de928d1401a57c1094677b32441ea89915e2248ef4e7950148ac1d955299"
+        },
+        {
+          "url": "https://www.astrotools.com/product/1-4-pistol-grip-internal-adjust-screwdriver-1-800rpm/",
+          "sha256": "a99ae7c95e3ae4408d12f49e7ad85a541e1829edae8f183d50bf45b34e616f95"
+        }
+      ]
     }
   ]
 }
