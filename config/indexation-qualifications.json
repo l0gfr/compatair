@@ -146021,6 +146021,802 @@
           "sha256": "a99ae7c95e3ae4408d12f49e7ad85a541e1829edae8f183d50bf45b34e616f95"
         }
       ]
+    },
+    {
+      "path": "/outils-pneumatiques/cle-a-chocs-soartec-ws-202l/",
+      "contentHash": "142ea10ccfadf20bdd6dc1f0c0b21a74ee6a7d7699cc914d035ff779009d9602",
+      "neighbors": [
+        "/outils-pneumatiques/cle-a-chocs-soartec-ws-202/"
+      ],
+      "contextHash": "e4166d7c85f976bcfc953b3c3880bb550842385ce292a1c8f7453363bdb52c4f",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "Fiche Soartec WS-202L, carré 1/2 pouce, enclume 2 pouces, 235 mm et couple maximal 600 ft-lb mesuré à 5 s. La WS-202 est donnée à 660 ft-lb, avec une autre configuration d’accès. Les 17 cfm du tableau restent séparés de la pression d’alimentation de 90 psi. Le régime et la pression d’essai du débit ne sont pas établis.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.soartectools.com/products/air-impact-wrench-1-2-twin-hammer-ws-202l",
+          "sha256": "e9b672da13adf9e1e2fcd3cc73730ac69cc2893c0be6946fab089c46de2a279f"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/cle-a-cliquet-soartec-wx-2701/",
+      "contentHash": "a4974a95b7c42dde5f15766bd8881e1d31c584e79a77f6bf7851424966703af1",
+      "neighbors": [
+        "/outils-pneumatiques/cle-a-cliquet-soartec-wx-2702/",
+        "/outils-pneumatiques/cle-a-cliquet-soartec-wx-2703/"
+      ],
+      "contextHash": "107f7d7402a70d119fb6796058c9375326f3b60447d1478c5e697bd05eb02cf9",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "Fiche Soartec WX-2701, tailles hexagonales 6 à 12 mm, 180 tr/min et couple de travail 10 Nm. WX-2702 couvre 10 à 14 mm et WX-2703 10 à 19 mm, avec 15 Nm de travail dans leurs fiches. Le couple à 5 s est une autre colonne. La paire 4,5 / 127 est conservée au libellé original et la pression 90 psi reste une donnée de service.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.soartectools.com/products/air-ratchet-wrench-hex-bit",
+          "sha256": "050cbaa9516112998acf36e98188d993689b70c99966c9890a61fa2c92f00453"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/marteau-a-river-soartec-wx-411p/",
+      "contentHash": "db5ca7a941e36ccbd52773550693f9715e4884f4b29a9c54a67d68f258b405c7",
+      "neighbors": [
+        "/outils-pneumatiques/marteau-a-river-soartec-wx-411s/",
+        "/outils-pneumatiques/marteau-a-river-soartec-wx-412s/"
+      ],
+      "contextHash": "d36a240bd7783d79063bf3e47ae9b57a827fe10fd8b17157eaace9c54b7fe44b",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "Fiche Soartec WX-411P, poignée pistolet, queue 0,4 pouce, piston 14,3 mm et course 35 mm. Le 411S a une configuration droite avec la même course et le 412S est donné à 57,2 mm. Le choix de poignée et de course change le montage utilisable. La notice ne rattache pas les 4 cfm (114 L/min) à un point d’essai ni à un cycle en charge.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.soartectools.com/products/air-riveting-hammer-pistol-type-wx-411p",
+          "sha256": "9ee9e8899f1f3197c3e7a00c4e99e86dba9d17c2b55659cf0892f65dca0bfd31"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/meuleuse-soartec-610gh/",
+      "contentHash": "7ce2eadf055e46100b40a3f207f2ab3984f75fde5e6e28ee5db4083ba6c3f00c",
+      "neighbors": [
+        "/outils-pneumatiques/meuleuse-soartec-610g/"
+      ],
+      "contextHash": "8917871ea88d3f1ba464c744fdafacb1ac445e3c021bdbeb1057e115e2c44d35",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "Fiche Soartec 610GH, meuleuse verticale de 230 mm, 6 000 tr/min et disque de 230 × 10 × 22,2 mm. La 610G présentée sur la même page est à 4 500 tr/min. La vitesse admissible du disque doit donc être vérifiée pour la référence. Les 98,8 cfm (2 800 L/min) et 90 psi sont renseignés séparément, sans régime ni point de mesure commun établi.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.soartectools.com/products/9-vertical-air-grinder-610gh",
+          "sha256": "761e34d51e3e8e766e1b5eced85390f7a908b3b1063002a2ea5a2f377754cdbc"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/perceuse-soartec-wx-507/",
+      "contentHash": "6cd08dbd888c4e25c9accdedb793bc9b70244ead86c1931b5be19212e9774d5c",
+      "neighbors": [
+        "/outils-pneumatiques/perceuse-soartec-wx-521/"
+      ],
+      "contextHash": "39293093f7bb566a0e0f52097a5abbb3b466f38fa329f15e2529aa89ef708413",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "Fiche Soartec WX-507, perceuse droite à mandrin 3/8 pouce, 4 000 tr/min à vide, 215 mm et 0,89 kg. La voisine WX-521 correspond à une tête d’angle et 1,12 kg. Le choix porte d’abord sur la géométrie d’accès. La consommation déclarée 10,5 cfm (298 L/min) ne prend pas la pression de service 90 psi comme pression d’essai.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.soartectools.com/products/3-8-air-drill-straight-type-wx-507",
+          "sha256": "ddaa1bca2f04d3c68cc61cb0b93a17edf9d7339e6d51ece8381db0fde740260d"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/ponceuse-orbitale-soartec-ws-1051c-5h/",
+      "contentHash": "ec7960373f59edd0d621b314d596aad8d8c2fd70e249a45bf7276bd11d14ca48",
+      "neighbors": [
+        "/outils-pneumatiques/ponceuse-orbitale-soartec-ws-1051c-3h/",
+        "/outils-pneumatiques/ponceuse-orbitale-soartec-ws-1051c-6h/"
+      ],
+      "contextHash": "788c55bd304a54606bcdef712fd99dcac8dde6ba27f9f9193e3adb695d0d28bd",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "Fiche Soartec WS-1051C-5H, aspiration centralisée, plateau 5 pouces, orbite 5 mm et vitesse publiée 12 000 tr/min. Les variantes 3H et 6H gardent l’orbite et le type d’aspiration avec des plateaux de 3 et 6 pouces. La paire de consommation 15 / 425 reste au libellé d’origine. La pression de service ne définit ni sa mesure ni le régime.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.soartectools.com/products/5-air-random-orbital-sander-5mm-orbit-central-vacuum-ws-1051c-5h",
+          "sha256": "ca92cff315f7b1c978d91fdd8771c5798c99eec5ca0a9e03a20c12c06f978f00"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/ponceuse-rotative-soartec-wx-7931/",
+      "contentHash": "fc4f06c14fa231db0a0637b3eeb5c0ad64b1acc0e0ed9e0720f146b64ea6e9b3",
+      "neighbors": [
+        "/outils-pneumatiques/ponceuse-rotative-soartec-wx-7921/"
+      ],
+      "contextHash": "da82e5f65a30786c758e8a5cde8e9d0bc6193fc64c6e13816ab50857e43e8335",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "Fiche Soartec WX-7931, râpe pneumatique pour pneumatiques de diamètre annoncé 88 mm, 2 500 tr/min, 172 mm et 1,2 kg. La voisine WX-7921 vise le retrait d’adhésif à 3 600 tr/min. Cette différence ne permet pas de substituer les consommables. Les 90 psi décrivent l’alimentation et le tableau ne fournit aucun débit dimensionnant.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.soartectools.com/products/air-tire-buffer-3-5-88mm-wx-7931",
+          "sha256": "51755bb522e0adf2b47bf9f8691266e941d391e8a30c911a402c8c5f35d82c78"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/riveteuse-soartec-wx-5563/",
+      "contentHash": "58d2e260d364799e9f66d1a3e4f7d43a60402364cec6837315be114f0bf1655f",
+      "neighbors": [
+        "/outils-pneumatiques/riveteuse-soartec-wx-5553/",
+        "/outils-pneumatiques/riveteuse-soartec-wx-5573/"
+      ],
+      "contextHash": "37a2a10de12386a3d9bc82b46bc823d99c72e1216e004097c800cbc1107ecbe8",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "Fiche Soartec WX-5563 à trois mors, course 17 mm, capacité acier et aluminium 4,8 mm et inox 4 mm. Les limites correspondantes sont 4 et 3,2 mm pour WX-5553, puis 6,4 et 4,8 mm pour WX-5573. La capacité dépend du matériau. Les 2,1 cfm et la plage de service 71–100 psi sont distincts et ne qualifient pas un débit de dimensionnement.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.soartectools.com/products/3-16-in-industrial-air-hydraulic-riveter-3-jaws-wx-5563",
+          "sha256": "3e31e77f98e01bfea09187839e1d56d61be15ccab9c1367abb21a56ce9f922ed"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/scie-soartec-wx-453/",
+      "contentHash": "ec35fe4374d14c48795fc575d2c05a924074902efe30d313dc9685dc76788504",
+      "neighbors": [
+        "/outils-pneumatiques/scie-soartec-wx-452/",
+        "/outils-pneumatiques/scie-soartec-wx-455/"
+      ],
+      "contextHash": "b61262107ecf2e7473e6868d0a33d86d94637c45000e04954540178c3f5b7a92",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "Fiche Soartec WX-453, course 10 mm, 10 000 coups/min, corps 180 mm et échappement arrière. WX-452 fait 200 mm à même cadence. WX-455 reprend 180 mm mais affiche une autre paire de consommation au libellé ambigu. La sélection pour un accès contraint est documentée sans conclure à l’interchangeabilité. Ni la paire 7,6 (215) ni les 90 psi séparés ne définissent un débit en charge mesuré.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.soartectools.com/products/air-reciprocating-saw-10mm-wx-453",
+          "sha256": "80422792fbdd0062ece63bf2cba5187893a4b86e961d0774466fac1e68500686"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/visseuse-soartec-ws-2057/",
+      "contentHash": "eae312f1b7efb95eb0b5b6bec489743f502afb78c86c55cdd7b1c583108d49c6",
+      "neighbors": [
+        "/outils-pneumatiques/visseuse-soartec-ws-2052/",
+        "/outils-pneumatiques/visseuse-soartec-ws-301/"
+      ],
+      "contextHash": "35ce9e689790757669f02fd6baee6d454da466b8010c21a12187f53c588dd3e6",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "Fiche Soartec WS-2057, poignée pistolet, hexagone 1/4 pouce, 12 000 tr/min et couple publié 110 Nm à 2 s. Les fiches WS-2052 et WS-301 indiquent 200 et 60 Nm à 2 s, avec capacités de boulon différentes. Ce repère de couple ne fixe pas un couple universel. La paire pneumatique 15 (425), affichée avec un seul libellé d’unité, reste hors calcul.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.soartectools.com/products/1-4-heavy-duty-air-screwdriver-pistol-type-ws-2057",
+          "sha256": "70a2634ca7a918b5d2a87711a6cad00c5b0dc7a0261affdfd6f439fb01214297"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/cle-a-chocs-taylor-pneumatic-t-6739-3-8-impact-wrench-t-6739/",
+      "contentHash": "13b47342f4fb606e98cca3ea4b2b01b4de754dedf3a27ac4ea6799b048c0f9bc",
+      "neighbors": [
+        "/outils-pneumatiques/cle-a-chocs-taylor-pneumatic-t-6749-1-2-sd-impact-wrench-t-6749/"
+      ],
+      "contextHash": "6766a3486923348b15617d59ae979b49b6a99713cdcc64d5a1dab1c813ee9744",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "Table Taylor T-6739, carré 3/8 pouce contre 1/2 pour T-6749, avec 6,5 pouces de longueur. La distinction aide à choisir les douilles malgré des colonnes de couple de mêmes valeurs. La moyenne 4 et la charge 15 sont séparées, avec unités absentes dans cette table. La limite 90 psi ne fournit pas la pression de la mesure de débit.",
+      "sourceDocuments": [
+        {
+          "url": "https://taylorpneumatic.com/products/t-6739-3-8-impact-wrench",
+          "sha256": "25f4286c7fc9fe3386ade1a7812aa8ba6ee150af79ee0cb02b96169d7d1d1067"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/meuleuse-taylor-pneumatic-t-6757r-1-4-economy-die-grinder-rear-exhaust-t-6757r/",
+      "contentHash": "fe0008b36fe331fd30f12a3d5c068a50610efaee1bae4dec8e4738785afc3387",
+      "neighbors": [
+        "/outils-pneumatiques/meuleuse-taylor-pneumatic-t-6759r-1-4-angle-economy-die-grinder-rear-exhaust-t-6759r/",
+        "/outils-pneumatiques/meuleuse-taylor-pneumatic-t-7308-1-4-die-grinder-front-exhaust-t-7308/"
+      ],
+      "contextHash": "698a01244ad21bb24f26ac16ddbe995f9ee2a9d09598603da4e333f0837b8d00",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "Table Taylor T-6757R, pince 1/4 pouce, 22 000 tr/min et échappement arrière. T-6759R a une tête coudée à 25 000 tr/min et T-7308 un échappement avant. Les nombres 13 en moyenne et 26 en charge restent distincts et sans unité explicite de consommation dans la table. Le plafond de 90 psi n’établit pas le point d’essai du débit.",
+      "sourceDocuments": [
+        {
+          "url": "https://taylorpneumatic.com/products/t-6757r-1-4-economy-die-grinder-rear-exhaust",
+          "sha256": "bc59fe34be9f0cc3d40feb489bb9c9550457311cd943a0155fb00fbefc24d603"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/perceuse-taylor-pneumatic-t-7454hpr-hd-3-8-reversible-drill-t-7454hpr/",
+      "contentHash": "204f02aec367a527e340f2645ecaa53544a830478e73475705bd307c095b9bf2",
+      "neighbors": [
+        "/outils-pneumatiques/perceuse-taylor-pneumatic-t-7454hprk-hd-3-8-reversible-drill-w-keyless-chuck-t-7454hprk/",
+        "/outils-pneumatiques/perceuse-taylor-pneumatic-t-7701d-3-8-straight-drill-t-7701d/"
+      ],
+      "contextHash": "691acab85de9a59dcb856d7a0ab24769a6abaf6b0f161c04a5733a042c3b61a8",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "Table Taylor T-7454HPR, mandrin 3/8 pouce, 2 600 tr/min, 0,75 hp et corps 7,25 pouces. T-7454HPRK précise un mandrin sans clé et T-7701D est donné à 2 500 tr/min. La table sépare 6 en moyenne et 26 en charge sans unité explicite de consommation. Le plafond 90 psi reste une donnée de service.",
+      "sourceDocuments": [
+        {
+          "url": "https://taylorpneumatic.com/products/t-7454hpr-hd-3-8-reversible-drill",
+          "sha256": "df700c729646f7210f6371fe78b84195eefb220af0d6edff3e0b2392c6da9f47"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/ponceuse-orbitale-taylor-pneumatic-t-6445-5-economy-da-sander-3-16-orbit-t-6445/",
+      "contentHash": "9e490711b33714b513a80e4675db74a9f5f732935c90fa40b8db342929410b68",
+      "neighbors": [
+        "/outils-pneumatiques/ponceuse-orbitale-taylor-pneumatic-t-6446-6-economy-da-sander-3-16-orbit-t-6446/",
+        "/outils-pneumatiques/ponceuse-orbitale-taylor-pneumatic-t-6955-5-economy-da-sander-3-16-orbit-t-6955/"
+      ],
+      "contextHash": "b27ca815487a2c219197810a0a176992416e6bf782d36734359576ed40b35612",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "Table Taylor T-6445, plateau 5 pouces, orbite 3/16 pouce, 11 000 tr/min à vide et filetage 5/16–24. La T-6446 prend un plateau de 6 pouces, tandis que T-6955 garde 5 pouces avec une masse publiée plus faible. Les colonnes de consommation affichent 8 en moyenne et 16 en charge sans donner une unité ni une mesure à la limite 90 psi.",
+      "sourceDocuments": [
+        {
+          "url": "https://taylorpneumatic.com/products/t-6445-5-economy-da-sander-3-16-orbit",
+          "sha256": "4a6c082b5bd6f955be48fc9fb947a5d265077c8e527505b82377924d9fe6b7a1"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/ponceuse-pneumatique-taylor-pneumatic-t-6778-5-high-speed-sander-t-6778/",
+      "contentHash": "e8e19f79cf473fa5ba7e166b8eb0cfd413f16c532a3ad86f8d6fb415a1c5567d",
+      "neighbors": [
+        "/outils-pneumatiques/ponceuse-pneumatique-taylor-pneumatic-t-6955vac-5-economy-da-vacuum-sander-3-16-orbit-t-6955vac/",
+        "/outils-pneumatiques/ponceuse-pneumatique-taylor-pneumatic-t-6956vac-6-economy-da-vacuum-sander-3-16-orbit-t-6956vac/"
+      ],
+      "contextHash": "749fbb26cf8a50bde1f602b7564c8d816065cbeb22995c938c4616df86443077",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "Table Taylor T-6778, 18 000 tr/min à vide, plateaux de 3, 4 1/2 ou 5 pouces et filetage 7/16–20. Les T-6955VAC et T-6956VAC relèvent du ponçage orbital avec aspiration à 11 000 tr/min et plateaux respectifs de 5 et 6 pouces. La géométrie du consommable diffère. La moyenne 12 et la charge 25 n’ont pas d’unité ni de pression de mesure explicites.",
+      "sourceDocuments": [
+        {
+          "url": "https://taylorpneumatic.com/products/t-6778-5-high-speed-sander",
+          "sha256": "be51c202e1638e19e090dbaf73b3b3786fa6b96f59c1ecc75cb7708dcfb3b031"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/visseuse-taylor-pneumatic-t-2420ex-push-to-start-auto-off-screwdriver-t-2420ex/",
+      "contentHash": "fa0226b6ab6514c051ed289dc712e1a99ee212df9fc0b8221cd952a4b8a90426",
+      "neighbors": [
+        "/outils-pneumatiques/visseuse-taylor-pneumatic-t-2430ex-push-to-start-auto-off-screwdriver-t-2430ex/",
+        "/outils-pneumatiques/visseuse-taylor-pneumatic-t-2440ex-push-to-start-auto-off-screwdriver-t-2440ex/"
+      ],
+      "contextHash": "405f5a1240b3a9ba036481a954b2703b0964a317874b9b09eb7323d19dec0009",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "Table Taylor T-2420EX, démarrage par appui, coupure automatique, hexagone 3,5 mm et 800 tr/min. Le réglage d’embrayage est interne. Les T-2430EX et T-2440EX indiquent hexagone 1/4 pouce, 1 000 tr/min et réglage externe. Les deux colonnes d’air, 3 moyen et 7 en charge, ne documentent ni leur unité ni une mesure à 90 psi.",
+      "sourceDocuments": [
+        {
+          "url": "https://taylorpneumatic.com/products/t-2420ex-push-to-start-auto-off-screwdriver",
+          "sha256": "bcdb17a2a2e91ea1a0f482ea53f41f4342f5dfb1ffaced1796c80b33cc5e02fb"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/soufflette-tengtools-arb03/",
+      "contentHash": "91e3055b0d28612bdf78a768e26a8e4712a965fbaa974777ba0d15905fb1409d",
+      "neighbors": [
+        "/outils-pneumatiques/soufflette-tengtools-arb01/",
+        "/outils-pneumatiques/soufflette-tengtools-arb02/"
+      ],
+      "contextHash": "05afec098f5fabe1246b5241048b0eee5e33625fd35781f5d80590d0bbf81205",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "Fiche entière ARB03 relue après changement d’empreinte. La table TengTools donne une buse de 100 mm, un corps de 212 mm, 109 g et une arrivée 1/4 pouce. Le sélecteur ARB01 indique 127 mm et ARB02 300 mm. Le choix de portée est propre à cette référence. La page ne donne aucun débit ni aucune pression de mesure. Le libellé commercial ne suffit pas à démontrer une conformité.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.tengtools.com/en-gb/collections/air-tools/products/air-blow-gun-100mm-ohsa",
+          "sha256": "fe90bc102bcc6dee3422c72cd6e19d457e96815aaa962dd2c1fdf2a0314be918"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/soufflette-guardair-57s30xb/",
+      "contentHash": "f1d52f11d43eaa4404407ced500966e0ed5b7ca655b70e36d46baf42bd1bceee",
+      "neighbors": [
+        "/outils-pneumatiques/soufflette-guardair-75xxt/",
+        "/outils-pneumatiques/soufflette-guardair-76s006/"
+      ],
+      "contextHash": "1425d0dba5206b4dfc3c019c509d5bed4f36ad014c91b5a000d031a07eef9932",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "Table originale Guardair relue après changement d’empreinte. Le rang 57S30XB indique 36 cfm de consommation et le pied de table précise la mesure commune à 100 psi à l’entrée. Les 16 psi en sortie statique et les 8 hp donnés par la table répondent à d’autres conditions. La 75XXT est une Venturi XtraThrust à 54 cfm. La fiche 76S006 concerne l’extension Booster de 6 pouces. Le moteur conserve le point documenté de l’Original.",
+      "sourceDocuments": [
+        {
+          "url": "https://guardair.com/pages/tech-specs",
+          "sha256": "6d784fe40d7169705a5fba0166ef5e7f1359abc93871f8d6c2da7a5149ed048a"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/scie-tengtools-ars02/",
+      "contentHash": "e6b983b2dab420b10ee4c0bdaadc811b8dd7b5ac72fd315a96ed89fcf24d24c7",
+      "neighbors": [
+        "/outils-pneumatiques/scie-tengtools-ars01/"
+      ],
+      "contextHash": "e82a3f3a807a83d661ef72f44d7aeeaccdb769788b93b052b5e675b7a56cc63a",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "La table TengTools ARS02 donne 170 mm, 399 g, une course de 10 mm à 9 000 courses/min et les capacités 3 mm acier, 3,4 mm aluminium et 4 mm bois. La fiche voisine ARS01 donne 245,1 mm et 815 g avec la même course. La décision propre à la fiche est le choix d’un corps court. Les 22,94 L/min intitulés « 100% int. » n’ont ni pression de mesure ni régime en charge établis et restent hors calcul.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.tengtools.com/en-gb/collections/air-tools/products/air-saw-170mm",
+          "sha256": "9bcbb0c19f7e1c344952f977d1219ddb10bd7ad9a88f699d119cdcd6dd9bda5c"
+        }
+      ]
+    },
+    {
+      "path": "/guides/pression-regulateur-varie-cuve-compresseur-spe/",
+      "contentHash": "12d6311d2c8c1afc282bc815826d25dbd4048cfc12d04f39171f0f7ec229fcba",
+      "neighbors": [
+        "/guides/pressostat-compresseur-pression-enclenchement-differentiel/",
+        "/guides/regulateur-air-pression-monte-arret-creep/"
+      ],
+      "contextHash": "91126129e51810ce6ea7c6120e8f3715124b967024a4d9daebd500ef1baf62de",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "L’article Swagelok décrit une hausse aval lorsque la pression amont baisse pour le mécanisme de détente illustré. Le guide relie les relevés synchrones au cycle de cuve à débit comparable. Le dossier creep traite une fuite au siège lorsque le débit est arrêté. Le guide pressostat situe les seuils de la cuve. La pente dépend du régulateur et des conditions de mesure, sans coefficient général.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.swagelok.com/en/blog/managing-supply-pressure-effect-in-regulator",
+          "sha256": "a643a241113463cc47e0b358e6e6e88a742ef7261a4390c0fd84159bc4a605fa"
+        }
+      ]
+    },
+    {
+      "path": "/guides/hutchins-504-505-plateau-trois-plots/",
+      "contentHash": "23074bf24e4525707751480c80f92935154a301b3d61efe4b39423ebe1727568",
+      "neighbors": [
+        "/guides/hutchins-3501-retouche-vernis-poncage-polissage/",
+        "/guides/hutchins-7044-papier-rectangulaire-sans-trous/"
+      ],
+      "contextHash": "713c43c10c0e0245e71d1d7f35a3ff57e3cc4c8ec1445f4413c8604dd424b8d6",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "Notice Hutchins TC033 p. 1 relue. Elle prescrit de séparer l’air, cite la clé Allen de 5/32 pouce et montre les trois plots noirs dans les trois trous extérieurs. Le guide vérifie l’interface des 504 et 505 avant de juger la surface. Les dossiers voisins traitent respectivement du papier rectangulaire 7044 et des opérations sur vernis de la 3501. Couple de serrage et débit non documentés dans la notice.",
+      "sourceDocuments": [
+        {
+          "url": "https://hutchinsmfg.com/wp-content/uploads/2021/11/Hutchins-Pad-Removal-Instructions-Models-504-505-TC033.pdf",
+          "sha256": "4b0fef62a753a94f6009dd7dacbbbe2772de060aba92a78e0a5269f753e7c2ac"
+        }
+      ]
+    },
+    {
+      "path": "/guides/dotco-12r0380-13-turbine-air-sec/",
+      "contentHash": "89ad7675e8360d5fa8813868842d00221371b02f7e7472f1038b554777f7e55e",
+      "neighbors": [
+        "/guides/ceccato-drc-40-pack-ff-encombrement/",
+        "/guides/groupe-frl-filtre-regulateur-lubrificateur/"
+      ],
+      "contextHash": "ad8cf4b0d2cdbf07bce56885729295000c8ce3a851bf8a5905da6f25efab634a",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "Le catalogue Cleco SP-102EN p. 12 distingue la pince de 3 mm du 12R0380-13 et la pince 1/8 pouce du -18. La série 80 000 tr/min demande de l’air sec, 90 psi au maximum, sans lubrification ni raccord rapide monté directement. La fiche identifie les consignes particulières de la turbine, le voisin FRL couvre le traitement d’air générique et le DRC 40 le choix d’une station avec sécheur. Cette page ne donne aucun débit mesuré pour dimensionner le compresseur.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.clecotools.com/sites/clecotools/files/pim_pdfs/DOTCO%20Material%20Removal_SP-102EN_en.pdf",
+          "sha256": "93b7d3cdb96a91eecf95baaf172ed0953f2021cb336460e5f9a202ce7e687c10"
+        }
+      ]
+    },
+    {
+      "path": "/guides/almig-combi-xp-11-debit-minimum-atelier-intermittent/",
+      "contentHash": "682a6f3971d5be60b0921bb48094588c6af62fd091a1a0c240a5d35ccd244cb9",
+      "neighbors": [
+        "/guides/almig-combi-xp-4-6-meme-cuve-debit/",
+        "/guides/compresseur-vitesse-variable-vsd-rentabilite-atelier/"
+      ],
+      "contextHash": "e3b0d89a8dfaf1615a6a61700ceefe12f78d7b46d3770cfc875940449e13719c",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "Le rang COMBI XP 11 du catalogue ALMiG p. 8 donne 0,29–1,67 m³/min à 8 bar, 0,29–1,46 à 10 bar et 0,27–1,17 à 13 bar. Le guide confronte le minimum de la plage de fonctionnement aux périodes de faible demande. Les voisins comparent deux plus petites versions à cuve commune et exposent le VSD en général. La courbe de puissance absorbée et l’économie réelle restent à établir.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.almig.de/fileadmin/user_upload/Prospekte/Schraubenbroschuere/ALMiG_Screwcpressor_catalog_20260706_en.pdf",
+          "sha256": "f5ca167dedaab25352808dc5001ba9badc7acffb2c37168c6d9f89182b752a0e"
+        }
+      ]
+    },
+    {
+      "path": "/guides/renner-rsdk-b-4-0-st-plafond-local/",
+      "contentHash": "36ddd043b7c73930e0153d886f0dda4685dfc674547787e3f806aaae5abf3411",
+      "neighbors": [
+        "/guides/ceccato-drb-20-cuve-500-secheur-local/",
+        "/guides/ventilation-local-compresseur-surchauffe/"
+      ],
+      "contextHash": "a7cfc7f3ac750ac94959c4846313e0a69eb0e6af5a5674e35397f450842cb2a2",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "Le catalogue RENNER 2026 p. 10 associe les articles ST 300124 et 300125 au réservoir de 270 L, à la hauteur de 1 695 mm et à la masse de 266 kg. Les colonnes de débit sont 0,64 m³/min à 7,5 bar et 0,53 à 10 bar selon ISO 1217 annexe C. L’apport est le relevé des obstacles et de l’accès de service pour cette enveloppe verticale. Les voisins portent sur le DRB 20 horizontal et la circulation thermique. Dégagement de maintenance à confirmer sur le plan de la référence livrée.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.renner-kompressoren.de/fileadmin/DATA/Medien/Newsletter/Deutsch/03_2026/RENNER_-_Produktkatalog_-_2026_-_DE_3.pdf",
+          "sha256": "35bd2421c2cc333bc6a0d6cd20c09bbf6b3c2af621021cb6cd2a254d23e74f8a"
+        }
+      ]
+    },
+    {
+      "path": "/guides/bosch-0607261101-0607261102-meuleuses-air/",
+      "contentHash": "94dd4e3951dd8944ff5b2a413d7b9e59c0ccd4c0c6e33517bb612bd38cc1b6c2",
+      "neighbors": [
+        "/guides/ceccato-csa-15-deux-perceuses-bosch/",
+        "/guides/comparatif-compresseurs-debit-restitue/"
+      ],
+      "contextHash": "77863b7b4b677fe777d81c8979a00bea450145d9d126a11fd326210e6877a545",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "Bosch P-LINE p. 28 distingue 0 607 261 101 à 26 000 tr/min à vide et 102 à 15 000. P. 29, les deux lignes 400 W donnent 11 L/s en charge et 0,6 kg. P. 4, les performances se rapportent à 6,3 bar dynamique et 4 m de tuyau. Le scénario simultané additionne 660 + 660 L/min et explicite la marge de 25 %. Les voisins traitent d’une autre paire de perceuses et du comparatif FAD. La vérification d’accessoire reste propre à chaque vitesse et à son montage.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.bosch-professional.com/fr/media/service_relaunch/downloads/kataloge/francais/industriewerkzeuge/catalogue_complet_des_outils_industriels_pneumatiques.pdf",
+          "sha256": "54586613160c46c045dd75ba02ebb5b2962a5dbb09c773f0902d4d8b10d41eab"
+        }
+      ]
+    },
+    {
+      "path": "/guides/sp-air-sp-7231-awc-capot-air/",
+      "contentHash": "67eca9971f3902332f83102a51da41608af220a687ef056db688192703d4a75b",
+      "neighbors": [
+        "/guides/bosch-0607261101-0607261102-meuleuses-air/",
+        "/guides/comparatif-compresseurs-debit-restitue/"
+      ],
+      "contextHash": "73594f2d888abfb42de4cbccecf512bb8e6477208fa1183d09b5210899c51202",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "Le catalogue SP AIR p. 22 distingue les articles 370132 et 370133, tous deux à 18 000 tr/min à vide, 220 mm et 1,2 kg. Le texte AWC indique la profondeur réglable à partir de 3 mm et la notice décrit le disque de 76 × 1 × 10 mm. Les 0,8 m³/min figurent hors régime qualifié et les 0,62 MPa sont une consigne séparée. Le guide aide à choisir le capot sans convertir ce tableau en FAD exigé. Les voisins traitent de la vitesse Bosch et des débits restitués des compresseurs.",
+      "sourceDocuments": [
+        {
+          "url": "https://spair.vessel.co.jp/download/SP_catalog_all_E.pdf",
+          "sha256": "85aa3c367832416b252ecf5c0bc354487a760e41de3e8a2e9cf0090670d16ba5"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/burineur-deprag-hc012-h14b-831332a/",
+      "contentHash": "77b69020b0a45b8b2dcb233225455fdc876604bcc79219a973da4fc5d2005271",
+      "neighbors": [
+        "/outils-pneumatiques/burineur-deprag-hc010-h10b-6060006a/",
+        "/outils-pneumatiques/burineur-deprag-hc040-h19b-6060008a/"
+      ],
+      "contextHash": "bba95f671fd083e3299a04444ec81a40426e80595b4d3bc396102ffb4a4002aa",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "DEPRAG Complete Product Line p. 23, rang HC012-H14B 831332A, donne emmanchement hexagonal 14 × 25 mm, 4 500 coups/min et flexible intérieur 8 mm. Le HC010-H10B passe au 10 × 25 et 9 000 coups/min, le HC040-H19B au 19 × 50 et 2 700. L’interface de l’outil à frapper est donc discriminante. Aucun débit avec régime et pression de mesure appariés dans ce rang.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.depragindustrial.cz/files/eshop/products-dokumenty/deprag_complete_product_line_24__en.pdf#page=23",
+          "sha256": "7de335b0a26e42cbb8bdc58dd6786731f8acb69bc92a8435a472f9e3e2ac3621"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/cle-a-chocs-deprag-smp030-1-2-za-6061166a/",
+      "contentHash": "5bbf2bc7d37d8e17a64a74a37a4a5ab5cc338863225fd9c3eabde1bf46fdde81",
+      "neighbors": [
+        "/outils-pneumatiques/cle-a-chocs-deprag-smp026-1-2-zex-6061104a/",
+        "/outils-pneumatiques/cle-a-chocs-deprag-smp085-1-2-za-6061149a/"
+      ],
+      "contextHash": "cf17b21c35f8d9aaf52d2364da60780f5d3ce64d6ca4f776b2145d9470e2b4a0",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "Table DEPRAG p. 22, 6061166A, carré 1/2 pouce, M10–16, couple de travail 120–260 Nm et maximum 300 Nm. Le SMP085 du même carré monte à 850 Nm et vise M12–22, le SMP026 à 260 Nm maximum. Les colonnes travail et maximum servent au choix de la bonne gamme et ne fixent pas un couple de serrage. Aucun besoin d’air chiffré dans la table.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.depragindustrial.cz/files/eshop/products-dokumenty/deprag_complete_product_line_24__en.pdf#page=22",
+          "sha256": "7de335b0a26e42cbb8bdc58dd6786731f8acb69bc92a8435a472f9e3e2ac3621"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/derouilleur-a-aiguilles-deprag-sn30-831127a/",
+      "contentHash": "05600cf48b62078bc0886bc82af769e8d32a28232ce83096d739edb43b4f10ca",
+      "neighbors": [
+        "/outils-pneumatiques/derouilleur-a-aiguilles-deprag-sn10-831124a/",
+        "/outils-pneumatiques/derouilleur-a-aiguilles-deprag-sn23-831125a/"
+      ],
+      "contextHash": "979fa923245f80a241265e66fb2843e9a5cd9ad2cd49dbb4dc79aaff49bc5628",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "Table DEPRAG p. 25, SN30 831127A, 28 aiguilles de Ø 3 × 180 mm, 4 500 coups/min et flexible de 10 mm. Le SN23 emploie 12 aiguilles des mêmes dimensions à 4 000 coups/min, le SN10 29 de Ø 2 × 150 mm. La configuration d’aiguilles et sa commande diffèrent. Conditions de débit et valeur de consommation absentes de la ligne.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.depragindustrial.cz/files/eshop/products-dokumenty/deprag_complete_product_line_24__en.pdf#page=25",
+          "sha256": "7de335b0a26e42cbb8bdc58dd6786731f8acb69bc92a8435a472f9e3e2ac3621"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/marteau-a-river-deprag-hc023-hr14d-2103461b/",
+      "contentHash": "6eeecaf358af595f37fb60b82dc1ef95b61b639fe0b226050ffdb5c6dc9dec46",
+      "neighbors": [
+        "/outils-pneumatiques/marteau-a-river-deprag-hc010-hr14d-2103441b/",
+        "/outils-pneumatiques/marteau-a-river-deprag-hc023-r14d-2103461a/"
+      ],
+      "contextHash": "5cd67e46d31101a3e15b08e0129d66cbc5a2a41073cc474fe7a1ce5e37e79458",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "P. 23 DEPRAG, le 2103461B utilise l’interface ronde et hexagonale 14,3/12,5 × 50 mm. Le 2103461A est rond 14,3 × 50 mm. Avec 2 000 coups/min et les mêmes capacités publiées de 6 mm aluminium et 5 mm acier, l’interface reste le point à déterminer pour la commande. Le HC010-HR14D relève d’une autre capacité. Aucun débit ni régime de consommation dans la ligne.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.depragindustrial.cz/files/eshop/products-dokumenty/deprag_complete_product_line_24__en.pdf#page=23",
+          "sha256": "7de335b0a26e42cbb8bdc58dd6786731f8acb69bc92a8435a472f9e3e2ac3621"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/perceuse-deprag-da035-140sxc-3149191a/",
+      "contentHash": "78850a1fe245bc013fa881d012117ebb748533834b63388cb13bfc37c1f6663e",
+      "neighbors": [
+        "/outils-pneumatiques/perceuse-deprag-da025-140sxc-3148954a/",
+        "/outils-pneumatiques/perceuse-deprag-da035-036sxc-3149191b/"
+      ],
+      "contextHash": "0ea7c2bd402c55dc4ce093f6518f33e947729ab3f1ec3a031676addcada701bc",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "P. 19 DEPRAG, le 3149191A donne 14 000 tr/min à vide, 0,35 kW et capacités 6 mm acier et 10 mm aluminium. Le DA035-036SXC vaut 3 600 tr/min et le DA025-140SXC 0,25 kW à 14 000 tr/min. Vérification du couple vitesse, puissance et capacité avant la commande. La puissance de l’outil ne fournit aucun débit de dimensionnement.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.depragindustrial.cz/files/eshop/products-dokumenty/deprag_complete_product_line_24__en.pdf#page=19",
+          "sha256": "7de335b0a26e42cbb8bdc58dd6786731f8acb69bc92a8435a472f9e3e2ac3621"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/polisseuse-deprag-pa025-036sx-3149172b/",
+      "contentHash": "21dd036114cc710dce2f8fbda15f39e1148959d68b71bd8c5e34c2fa96d387a9",
+      "neighbors": [
+        "/outils-pneumatiques/polisseuse-deprag-pa025-011sx-3149172d/",
+        "/outils-pneumatiques/polisseuse-deprag-pa025-021sx-3149172c/"
+      ],
+      "contextHash": "892c24b1b98e51fb8d2d03c1879faf0c3163409e1fd34acb4679b4f76142bf93",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "P. 16 DEPRAG, PA025-036SX 3149172B, 0,25 kW, 3 600 tr/min à vide, plateau 120 mm, fixation M14 et flexible 6 mm. Les PA025-011SX et PA025-021SX ont 1 100 et 2 100 tr/min. La vitesse à vide de l’exécution exacte conditionne la sélection du plateau. La table ne permet aucun calcul du débit d’air.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.depragindustrial.cz/files/eshop/products-dokumenty/deprag_complete_product_line_24__en.pdf#page=16",
+          "sha256": "7de335b0a26e42cbb8bdc58dd6786731f8acb69bc92a8435a472f9e3e2ac3621"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/ponceuse-bande-deprag-gba030-013cx-200-830498b/",
+      "contentHash": "846f06304a216dc567f946f9ed28a70b1d6df59010a2ed1fa933d8dd0d2538ee",
+      "neighbors": [
+        "/outils-pneumatiques/ponceuse-bande-deprag-gb050-025bx-6060932a/",
+        "/outils-pneumatiques/ponceuse-bande-deprag-gba030-013bx-200-830498a/"
+      ],
+      "contextHash": "9d143ec096bc89db6b371d185a1cf03af50008cb078635804fced45731470858",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "P. 14 DEPRAG, 830498B, bande 13 × 305 mm, vitesse de bande 19 m/s, moteur 0,3 kW, masse 1,2 kg. La 830498A garde le même format de bande à 0,9 kg. La GB050-025BX relève d’une autre exécution et d’une vitesse de rotation différente. La décision porte sur le format de bande et la masse de l’outil réellement livré. Aucun point de consommation exploitable dans ce tableau.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.depragindustrial.cz/files/eshop/products-dokumenty/deprag_complete_product_line_24__en.pdf#page=14",
+          "sha256": "7de335b0a26e42cbb8bdc58dd6786731f8acb69bc92a8435a472f9e3e2ac3621"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/scie-deprag-ss150-280bx-6060835a/",
+      "contentHash": "17d9824ecf27d53abd728440bed85dadda8fc1e8882989e817514a2f9a4551fe",
+      "neighbors": [
+        "/outils-pneumatiques/scie-deprag-ppp35ax-830503a/"
+      ],
+      "contextHash": "daa3c7db650303d8981306ef721eae1579f9c4dc052170bd035460ba83aa5dec",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "P. 30 DEPRAG, SS150-280BX 6060835A, course 68 mm, 280 courses/min à vide et puissance mécanique 0,9 kW à 4,5 bar ou 1,5 kW à 6,3 bar. Le fabricant recommande une cadence de 200 pour le cas acier spécifié. La PPP35AX donne 380 courses/min à vide. Le format de lame et la course orientent le choix. Ces régimes moteur ne mesurent aucun débit d’air.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.depragindustrial.cz/files/eshop/products-dokumenty/deprag_complete_product_line_24__en.pdf#page=30",
+          "sha256": "7de335b0a26e42cbb8bdc58dd6786731f8acb69bc92a8435a472f9e3e2ac3621"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/taraudeuse-deprag-dp030-007zrb12-3023731a/",
+      "contentHash": "418afd64d94cda6a279d63d0891a4c03307d29d0a8bc061efc1a986fa12350ff",
+      "neighbors": [
+        "/outils-pneumatiques/taraudeuse-deprag-dp015-006zrb10-3235131c/",
+        "/outils-pneumatiques/taraudeuse-deprag-dp040-003zrb16-302964-a/"
+      ],
+      "contextHash": "3c51367ab3381bae8c972c321791d5b12573cdca1d0d516b562f9b8815778b27",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "P. 21 DEPRAG, DP030-007ZRB12 3023731A, 0,3 kW, 650 tr/min à droite et 550 à gauche, M8 acier et M10 aluminium, interface B12. Les DP040-003ZRB16 et DP015-006ZRB10 changent d’interface et de plage. Les deux sens et la capacité du matériau restent distincts avant le choix de la tête. Consommation, régime et pression de mesure à documenter.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.depragindustrial.cz/files/eshop/products-dokumenty/deprag_complete_product_line_24__en.pdf#page=21",
+          "sha256": "7de335b0a26e42cbb8bdc58dd6786731f8acb69bc92a8435a472f9e3e2ac3621"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/boulonneuse-kuken-pts-450ex/",
+      "contentHash": "6dba50ceafc5850dc3d71c339320e32a5b634371b6699ea03fae8cd7a258ae77",
+      "neighbors": [
+        "/outils-pneumatiques/boulonneuse-kuken-pts-450ex-l/",
+        "/outils-pneumatiques/boulonneuse-kuken-pts-600ex/"
+      ],
+      "contextHash": "9e9f7e5cd568fcee1f184b34619bec22f30222bfdbfc037deeaf4ce9a264d573",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "Catalogue KUKEN Best Selection p. 5, PTS-450EX, carré 3/4 pouce, 140–450 Nm, 100 tr/min, 354 mm et 5,3 kg. La -L mesure 454 mm et pèse 6,1 kg. La PTS-600EX annonce 140–600 Nm. Le choix de portée et de capacité est distinct. Les 0,38 m³/min normaux ne définissent pas un point en charge à une pression de mesure.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.kuken.co.jp/en/catalogue/pdf/best_selection.pdf#page=5",
+          "sha256": "0da76488e568242877887f713ecd81203eaa9f2322c20eb65648d25bb7e71cc7"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/meuleuse-kuken-kg-25/",
+      "contentHash": "d352abcf21684467799bd859ea9b0851aa2561eb84af979c9c34edaa29d32d20",
+      "neighbors": [
+        "/outils-pneumatiques/meuleuse-kuken-kg-10/",
+        "/outils-pneumatiques/meuleuse-kuken-kg-25t/"
+      ],
+      "contextHash": "28117681af09790c2dcd77700b3196a0c1f8f94d5c5076e75ff3a5255e2b9bdc",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "P. 26 KUKEN, KG-25, pince de 6 mm et 3 400 tr/min, effaceur de 88 mm, longueur 207 mm et masse 0,75 kg. La KG-10 vaut 25 000 tr/min et la KG-25T présente une pince différente de 8 mm. Cette comparaison sert à vérifier l’accessoire autorisé pour le modèle, sans extrapoler une vitesse en charge ni une consommation dimensionnante.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.kuken.co.jp/en/catalogue/pdf/best_selection.pdf#page=26",
+          "sha256": "0da76488e568242877887f713ecd81203eaa9f2322c20eb65648d25bb7e71cc7"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/ponceuse-vibrante-kuken-sam-41s/",
+      "contentHash": "ae55e8a97f029702ace5d48076ae1e42bae7680986a1e7b4009910b9c66b8f44",
+      "neighbors": [
+        "/outils-pneumatiques/ponceuse-vibrante-kuken-sam-41/",
+        "/outils-pneumatiques/ponceuse-vibrante-kuken-sat-7s/"
+      ],
+      "contextHash": "693ae01c3e7d29dd2830efdf13ce8c0ab470e80449f69d54fdb6a51dafc968ab",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "P. 22 KUKEN, SAM-41S avec aspiration, papier 110 × 75 mm, orbite 3 mm, 10 000 tr/min et longueur 176 mm. La SAM-41 sans aspiration mesure 153 mm, toutes deux ont 0,20 m³/min dans la colonne de consommation normale. La SAT-7S relève d’un autre format. L’aspiration et l’encombrement distinguent la variante, le débit reste documentaire faute de pression de mesure et de régime qualifiés.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.kuken.co.jp/en/catalogue/pdf/best_selection.pdf#page=22",
+          "sha256": "0da76488e568242877887f713ecd81203eaa9f2322c20eb65648d25bb7e71cc7"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/cle-a-chocs-rodcraft-rc2003-8951000195/",
+      "contentHash": "d293e5e577961f38f9d02ee03f86067094903de655d4ec0c3ac4ace1627ef283",
+      "neighbors": [
+        "/outils-pneumatiques/cle-a-chocs-rodcraft-rc2077-8951000117/",
+        "/outils-pneumatiques/cle-a-chocs-rodcraft-rc2101-8951000196/"
+      ],
+      "contextHash": "034560008baf0721d24c480cf63d4c16eebab6df0205ea16916903cd65aa4141",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "Catalogue Rodcraft p. 10, RC2003 8951000195, carré 1/4 pouce, 60 Nm de travail et 110 Nm maximum, 15 000 tr/min à vide et masse 0,53 kg. La RC2101 du même tableau utilise 3/8 pouce. La RC2077 appartient à une autre taille de carré et de couple. Le choix de douilles importe même si la vitesse et les couples de la RC2101 sont identiques. Aucun débit de dimensionnement dans ce rang.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.photos.rodcraft.com/content/dam/brands/Rodcraft/literature/catalogs/RC_EN.pdf#page=10",
+          "sha256": "c10fd37c2e1adf9ac34431eb523b1933644b83f1cec85b376d30cd77aab01ef3"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/ponceuse-orbitale-rodcraft-rc7705v6-8951000020/",
+      "contentHash": "d1a6753270f9c0a365f3856b3741f2b025486ab9d6eff3c4c74ddc3e7c6f387f",
+      "neighbors": [
+        "/outils-pneumatiques/ponceuse-orbitale-rodcraft-rc7702v6-8951000021/",
+        "/outils-pneumatiques/ponceuse-orbitale-rodcraft-rc7705v6-2h-8951000081/",
+        "/outils-pneumatiques/ponceuse-orbitale-rodcraft-rc7710v6-8951000070/"
+      ],
+      "contextHash": "1e4d8344283038b725ed6ad4a68152c89eda046e11b8bb9c130fd974a86e8c66",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "Catalogue Rodcraft p. 72, RC7705V6 8951000020, plateau 150 mm et orbite 5 mm. Les RC7702V6 et RC7710V6 donnent 2,5 et 10 mm, l’exécution 2H porte son propre identifiant. Le dossier désambiguïse le choix de l’orbite sur cette configuration sans déduire une capacité réseau de la consigne de pression.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.photos.rodcraft.com/content/dam/brands/Rodcraft/literature/catalogs/RC_EN.pdf#page=72",
+          "sha256": "c10fd37c2e1adf9ac34431eb523b1933644b83f1cec85b376d30cd77aab01ef3"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/cle-a-cliquet-rodcraft-rc3260-8951078033/",
+      "contentHash": "01e71325ab7b2891017516b45f95ebfb0f03f6788c2bcd2d1a7577b01a22b83c",
+      "neighbors": [
+        "/outils-pneumatiques/cle-a-cliquet-rodcraft-rc3060-8951078062/",
+        "/outils-pneumatiques/cle-a-cliquet-rodcraft-rc3200-8951078023/"
+      ],
+      "contextHash": "e2d93200e84a5c2bfd6bb4f23fc8ce917f5b2e51157464021b4b594d399cf24a",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "Catalogue Rodcraft p. 19, RC3260 8951078033, carré 3/8 pouce, 250 tr/min à vide, 20 Nm de travail, maximum 45 Nm et 0,65 kg. La RC3060 garde une taille de carré de 1/4, et la RC3200 est donnée à 160 tr/min. Le compromis entre encombrement de carrés et cadence est propre à ce modèle. P. 4, la pression générale ne constitue pas un point de mesure de la consommation.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.photos.rodcraft.com/content/dam/brands/Rodcraft/literature/catalogs/RC_EN.pdf#page=19",
+          "sha256": "c10fd37c2e1adf9ac34431eb523b1933644b83f1cec85b376d30cd77aab01ef3"
+        },
+        {
+          "url": "https://www.photos.rodcraft.com/content/dam/brands/Rodcraft/literature/catalogs/RC_EN.pdf#page=4",
+          "sha256": "c10fd37c2e1adf9ac34431eb523b1933644b83f1cec85b376d30cd77aab01ef3"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/riveteuse-rodcraft-rc6710-8951074002/",
+      "contentHash": "9bb32fc848ae1eab798afea1f099f167860fb17e15bfc53ea634d1374a3f601d",
+      "neighbors": [
+        "/outils-pneumatiques/riveteuse-rodcraft-rc6715-8951074003/",
+        "/outils-pneumatiques/riveteuse-rodcraft-rc6720-8951074004/"
+      ],
+      "contextHash": "e2d1675d04c2000777c1328e13bb1d8489a2a47fa442c696d848758b68718331",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "675dfbbd99dd268228d13f738753ece0b750060e",
+      "reviewedAt": "2026-12-01T07:45:26.488Z",
+      "note": "Catalogue Rodcraft p. 54, RC6710 8951074002, rivets aveugles de 2,4 à 6,4 mm, force 19 000 N et masse 2,1 kg. Les RC6715 et RC6720 correspondent à deux autres configurations de la gamme, avec capacités publiées distinctes. La décision porte sur le diamètre de rivet et la course. La force de traction ne renseigne ni la consommation par cycle ni le débit en charge.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.photos.rodcraft.com/content/dam/brands/Rodcraft/literature/catalogs/RC_EN.pdf#page=54",
+          "sha256": "c10fd37c2e1adf9ac34431eb523b1933644b83f1cec85b376d30cd77aab01ef3"
+        }
+      ]
     }
   ]
 }
