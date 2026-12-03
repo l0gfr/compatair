@@ -531,6 +531,32 @@ describe('installed dependency security boundaries', () => {
 		}
 	});
 
+	it.each([
+		{ consumer: 'Lighthouse', chain: ['lighthouse'], version: '7.5.14' },
+		{ consumer: 'Puppeteer', chain: ['lighthouse', 'puppeteer-core'], version: '8.23.0' },
+	])('loads the patched WebSocket dependency through $consumer and exchanges a message', ({ chain, version }) => {
+		checkInstalledDependency('@lhci/cli/package.json', chain, 'ws', `
+			assert.equal(installedVersion('ws'), ${JSON.stringify(version)});
+			const { once } = await import('node:events');
+			const server = new library.Server({ host: '127.0.0.1', port: 0 });
+			let client;
+			try {
+				await once(server, 'listening');
+				server.on('connection', socket => socket.once('message', data => socket.send(data)));
+				client = new library('ws://127.0.0.1:' + server.address().port);
+				await once(client, 'open');
+				const reply = once(client, 'message');
+				client.send('compatibility check');
+				const [message] = await reply;
+				assert.equal(message.toString(), 'compatibility check');
+			} finally {
+				client?.terminate();
+				for (const socket of server.clients) socket.terminate();
+				await new Promise((resolve, reject) => server.close(error => error ? reject(error) : resolve()));
+			}
+		`);
+	});
+
 	it('keeps the Lighthouse launcher API while removing the legacy minimatch chain', () => {
 		const root = createRequire(pathToFileURL(join(process.cwd(), 'package.json')));
 		const lhci = createRequire(root.resolve('@lhci/cli/package.json'));

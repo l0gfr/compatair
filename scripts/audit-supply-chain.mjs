@@ -34,6 +34,8 @@ const EXPECTED_OVERRIDES = new Map([
   ['tmp', '0.2.7'],
   ['uuid', '11.1.1'],
   ['vite', '8.3.5'],
+  ['ws@7', '7.5.14'],
+  ['ws@8', '8.23.0'],
 ]);
 const EXPECTED_TRUST_POLICY_EXCLUSIONS = new Set(['chokidar@4.0.3', 'semver@5.7.2||6.3.1']);
 const EXPECTED_RELEASE_AGE_EXCLUSIONS = new Set();

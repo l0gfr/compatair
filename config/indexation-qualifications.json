@@ -146817,6 +146817,431 @@
           "sha256": "c10fd37c2e1adf9ac34431eb523b1933644b83f1cec85b376d30cd77aab01ef3"
         }
       ]
+    },
+    {
+      "path": "/guides/vessel-gt-bs12-bs20-bande-vitesse-air/",
+      "contentHash": "45ee811a27617a7d7dfdb86097763db0dcb66be85af8b7457b0198fa6e748c2a",
+      "neighbors": [
+        "/guides/bosch-0607253101-0607253100-vitesse-air/",
+        "/guides/vessel-gt-n20-capacite-coupe-matiere-lame/"
+      ],
+      "contextHash": "e745c4f8ab567fa70ade9004f1d1758019a7a4e9bea74aef02971df3d41c50bf",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "4f3ac045b4f3a3059404210aee97e9c4aebef68b",
+      "reviewedAt": "2026-12-02T07:30:47.527Z",
+      "note": "VESSEL p. 31. Le GT-BS12 utilise 12 ou 10 × 330 mm, 1 100 m/min de bande et 17 000 tr/min à vide. Le GT-BS20 utilise 20 × 520 mm, 2 600 m/min et 16 500 tr/min. Les consommations publiées de 0,52 et 0,60 m³/min restent sans régime maximal ou en charge qualifié. La pression de travail de 0,6 MPa n’est pas transformée en pression mesurée du débit. Le dossier permet de contrôler bandes et vitesse périphérique à la commande. Les voisins traitent respectivement de la vitesse des meuleuses Bosch et de la capacité de coupe VESSEL.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.vessel.co.jp/userfiles/airtools/air-tools_E.pdf",
+          "sha256": "16761fb825c735f6ebff0614f708d44f28eb21392b11568d7224019e2dc296d0"
+        }
+      ]
+    },
+    {
+      "path": "/guides/vessel-gt-s4-5xd-gt-p4-5xd-raccords/",
+      "contentHash": "ffa44b8787b52de91b089863588a9e64da662bba3f52c6a04010e4e4a4088685",
+      "neighbors": [
+        "/guides/vessel-gt-bs12-bs20-bande-vitesse-air/",
+        "/guides/vessel-gt-plh-ii-reference-consommation/"
+      ],
+      "contextHash": "24dc0db818b9e31e20685a9dd386ee3c0485035bf8fa0afd888fe1525c703a28",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "4f3ac045b4f3a3059404210aee97e9c4aebef68b",
+      "reviewedAt": "2026-12-02T07:30:47.527Z",
+      "note": "VESSEL Oil Xtra p. 7. Le GT-S4.5XD donne filetage G 1/4, 188 mm, 585 g et 14 500 tr/min à vide. Le GT-P4.5XD donne Rc 1/4, 170 mm, 735 g et 14 000 tr/min. Le guide identifie le filetage exact à commander. Les 0,2 m³/min nominaux par modèle restent sans régime de débit exploitable. Les voisins examinent la génération GT-PLHⅡ et la cinématique des bandes, avec d’autres décisions d’équipement.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.vessel.co.jp/userfiles/airtools/air-tools_E.pdf",
+          "sha256": "16761fb825c735f6ebff0614f708d44f28eb21392b11568d7224019e2dc296d0"
+        }
+      ]
+    },
+    {
+      "path": "/guides/ceccato-csm20-500-secheur-filtres-devis/",
+      "contentHash": "c09d37a12320f54b256c65370f4ce09388c0ceee48d082deedd08c516971ff54",
+      "neighbors": [
+        "/guides/ceccato-csm10-cuve-270-500-reserve/",
+        "/guides/filtre-air-comprime-perte-pression-remplacement/"
+      ],
+      "contextHash": "c0e80e2525962828d8425150e39ecbd82b20197f21c34ca075edca823cbcf883",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "4f3ac045b4f3a3059404210aee97e9c4aebef68b",
+      "reviewedAt": "2026-12-02T07:30:47.527Z",
+      "note": "Brochure Ceccato CSM p. 5. Les colonnes 270 L du CSM 20 donnent 247 kg avec cuve, 280 kg avec sécheur et 285 kg avec sécheur et filtres. La note ajoute 50 kg pour les variantes 500 L. Les masses estimées de ces configurations restent distinctes de pesées. La ligne 8 bar maximum publie 31 L/s à 7,5 bar selon ISO 1217 annexe C. L’apport est la comparaison de périmètre sur le devis, distincte du stockage du CSM 10 et de la perte de charge des filtres. Aucun gain de production n’est attribué à la cuve ou à la filtration.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.ceccato.com/content/dam/brands/Ceccato/restyling-website-ceccato/products/screw-compressors/fixed-speed/csm-from-5-hp-on/csm-7-5-20-hp-leaflet/Ceccato-CSM-7-5-20-HP-FR.pdf",
+          "sha256": "7e44a0043bb978c2dc52381d49f60918e6638a6ba495056e2ffe45de90f21df7"
+        }
+      ]
+    },
+    {
+      "path": "/guides/clemco-acs-air-sans-abrasif-commande/",
+      "contentHash": "d2eaba951002b092b3af703591d208ff7beb7afc3aae317d7a2ee21bd432ff37",
+      "neighbors": [
+        "/guides/clemco-rlx-poignee-pneumatique-electrique-identification/",
+        "/guides/sableuse-perd-puissance-abrasif-humide-diagnostic/"
+      ],
+      "contextHash": "93b028c73eff400f9ef22809c5eb49477bc6445307317535468c2ee5dfb9f71f",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "4f3ac045b4f3a3059404210aee97e9c4aebef68b",
+      "reviewedAt": "2026-12-02T07:30:47.527Z",
+      "note": "Clemco RLX 10574 p. 4, §1.6.1, décrit une commande ACS indépendante du passage d’air. Quantum 25836 p. 10, §7.5, décrit le diagnostic avec air et sans abrasif. Le guide sépare demande de projection, état de coupure et observation du média. Le voisin RLX distingue les modèles de poignées, le guide sablage cherche les causes d’une baisse d’efficacité. Aucun débit ou temps de phase n’est déduit. Les dispositifs de sécurité et les conditions du poste restent ceux de la notice applicable.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.clemcoindustries.com/s/10574m.pdf",
+          "sha256": "b798910f9166e74dad5fbffc47cecfd6525636f4d81b3d4521b3c394f9ff7136"
+        },
+        {
+          "url": "https://www.clemcoindustries.com/s/25836m.pdf",
+          "sha256": "eb47c9af2a3b7c6524d17ee526a1a46baf0777b3a4e81c7ff40ecfc4ff6d838b"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/burineur-deprag-hc040-h19b-6060008a/",
+      "contentHash": "6edd73929b431ca5ec5c057013531ed56c3d46c2280111868b6df228a962fb79",
+      "neighbors": [
+        "/outils-pneumatiques/burineur-deprag-hc040-r20b-6060008c/",
+        "/outils-pneumatiques/burineur-deprag-hc050-h19b-6060009a/"
+      ],
+      "contextHash": "bd40442e874086bdc97c6c96943f3f3d5a16774dae3ac2a2274e3e817af11c54",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "4f3ac045b4f3a3059404210aee97e9c4aebef68b",
+      "reviewedAt": "2026-12-02T07:30:47.527Z",
+      "note": "Catalogue DEPRAG Complete Product Line p. 23, HC040-H19B 6060008A. Emmanchement hexagonal 19 × 50 mm, 2 700 coups/min, flexible intérieur 13 mm et masse 4 kg. Le HC040-R20B a la même cadence et un logement rond 20 × 60 mm. Le HC050-H19B donne le même hexagone, 2 500 coups/min et 5 kg. Le raccord de l’outil de frappe doit rester attaché au suffixe. La ligne ne publie aucun débit avec régime et pression de mesure.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.depragindustrial.cz/files/eshop/products-dokumenty/deprag_complete_product_line_24__en.pdf#page=23",
+          "sha256": "7de335b0a26e42cbb8bdc58dd6786731f8acb69bc92a8435a472f9e3e2ac3621"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/cle-a-chocs-deprag-smp068-3-4-zex-6061097a/",
+      "contentHash": "a56545ec02199b4689f5f524da9d94e28deb24a0d49fe28bcb0578dc604ab613",
+      "neighbors": [
+        "/outils-pneumatiques/cle-a-chocs-deprag-smp085-1-2-za-6061149a/",
+        "/outils-pneumatiques/cle-a-chocs-deprag-smp110-3-4-za-6061210a/"
+      ],
+      "contextHash": "4abe42c23431a9d508ef8699502ff0639faa2ef98aca446a73b9aeac931cdacc",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "4f3ac045b4f3a3059404210aee97e9c4aebef68b",
+      "reviewedAt": "2026-12-02T07:30:47.527Z",
+      "note": "Catalogue DEPRAG p. 31, SMP068-3/4 ZEX 6061097A. Carré 3/4 pouce, plage M14–M24, 680 Nm de maximum et 6 500 tr/min à vide. Le SMP110 conserve le carré avec une autre capacité et le SMP085 utilise un carré 1/2 pouce. Variantes et plage de boulons orientent la commande. Le maximum publié ne fixe pas une consigne de serrage et aucun débit n’est qualifié sur ce rang.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.depragindustrial.cz/files/eshop/products-dokumenty/deprag_complete_product_line_24__en.pdf#page=31",
+          "sha256": "7de335b0a26e42cbb8bdc58dd6786731f8acb69bc92a8435a472f9e3e2ac3621"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/marteau-a-river-deprag-hc023-r14d-2103461a/",
+      "contentHash": "9ebd85a6197281c5e1c74ec84433828d5a15ebde8faf28f10af2d6faf36488cd",
+      "neighbors": [
+        "/outils-pneumatiques/marteau-a-river-deprag-hc010-hr14d-2103441b/",
+        "/outils-pneumatiques/marteau-a-river-deprag-hc023-hr14d-2103461b/"
+      ],
+      "contextHash": "cb2cbff7820830250c1ebaeb91d9acdd0e7c5026b2ca1fb38d18d452d876e3a7",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "4f3ac045b4f3a3059404210aee97e9c4aebef68b",
+      "reviewedAt": "2026-12-02T07:30:47.527Z",
+      "note": "Catalogue DEPRAG p. 23, HC023-R14D 2103461A. Emmanchement rond 14,3 × 50 mm, 2 000 coups/min, capacité 6 mm aluminium ou 5 mm acier. Le 2103461B de même cadence ajoute l’hexagone 12,5 mm et le HC010-HR14D est donné pour 3 000 coups/min et une capacité différente. L’interface de tête distingue les commandes. Aucun débit d’air ni régime de consommation publié pour cette ligne.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.depragindustrial.cz/files/eshop/products-dokumenty/deprag_complete_product_line_24__en.pdf#page=23",
+          "sha256": "7de335b0a26e42cbb8bdc58dd6786731f8acb69bc92a8435a472f9e3e2ac3621"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/perceuse-deprag-da048-010ymk1-3014471a/",
+      "contentHash": "12d1ba9baaa9b15c2b8a5772d2ec272bef77a79806ebecfd9f81e0ed9fa812b3",
+      "neighbors": [
+        "/outils-pneumatiques/perceuse-deprag-da035-140sxc-3149191a/",
+        "/outils-pneumatiques/perceuse-deprag-da220-003ymk4-3010691a/"
+      ],
+      "contextHash": "a5e1af185a0e30d4430a91beb266797e5f154a3aca709ef022d55ad939d2381d",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "4f3ac045b4f3a3059404210aee97e9c4aebef68b",
+      "reviewedAt": "2026-12-02T07:30:47.527Z",
+      "note": "Catalogue DEPRAG p. 19, DA048-010YMK1 3014471A. Cône Morse 1, 0,48 kW, 1 000 tr/min à vide et 2,9 kg. Le DA220-003YMK4 utilise le cône 4 et 300 tr/min, le DA035-140SXC une exécution à 14 000 tr/min. L’interface Morse et la vitesse orientent le choix en espace restreint. La condition commune de 6,3 bar ne fournit aucune consommation appariée à un régime.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.depragindustrial.cz/files/eshop/products-dokumenty/deprag_complete_product_line_24__en.pdf#page=19",
+          "sha256": "7de335b0a26e42cbb8bdc58dd6786731f8acb69bc92a8435a472f9e3e2ac3621"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/polisseuse-deprag-pa030-032bx-300146a/",
+      "contentHash": "2832175af30db7ae32940a2979806d9b3e59d36788213cd3902f20491cfff1de",
+      "neighbors": [
+        "/outils-pneumatiques/polisseuse-deprag-pa025-021sx-3149172c/",
+        "/outils-pneumatiques/polisseuse-deprag-pa025-036sx-3149172b/"
+      ],
+      "contextHash": "f5b42fb03e3779dce5058de341208aec202642981f26a01c9904b0047f1a032a",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "4f3ac045b4f3a3059404210aee97e9c4aebef68b",
+      "reviewedAt": "2026-12-02T07:30:47.527Z",
+      "note": "Catalogue DEPRAG p. 16, PA030-032BX 300146A. Fixation M14, plateau de 120 mm, puissance mécanique 0,30 kW, 3 200 tr/min à vide et masse 0,8 kg. Les PA025-036SX et PA025-021SX ont 0,25 kW et des vitesses de 3 600 et 2 100 tr/min. Même fixation possible et plages distinctes. La vitesse de l’exécution choisie doit être comparée à celle admissible du plateau. Les kW ne donnent pas un débit d’air.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.depragindustrial.cz/files/eshop/products-dokumenty/deprag_complete_product_line_24__en.pdf#page=16",
+          "sha256": "7de335b0a26e42cbb8bdc58dd6786731f8acb69bc92a8435a472f9e3e2ac3621"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/taraudeuse-deprag-dp040-003zrb16-302964-a/",
+      "contentHash": "0c7ac98b938ac6001b210e652fb5b05095610225b40b44ce89293173fc0db4c6",
+      "neighbors": [
+        "/outils-pneumatiques/taraudeuse-deprag-dp015-006zrb10-3235131c/",
+        "/outils-pneumatiques/taraudeuse-deprag-dp030-007zrb12-3023731a/"
+      ],
+      "contextHash": "f0157d8793b7b5ff97e80687710ee676936cb6dcefd0139c05a0b90e2203965a",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "4f3ac045b4f3a3059404210aee97e9c4aebef68b",
+      "reviewedAt": "2026-12-02T07:30:47.527Z",
+      "note": "Catalogue DEPRAG p. 21, DP040-003ZRB16 302964 A. Cône B16, M14 acier et aluminium, 300 tr/min à droite et 250 à gauche, puissance 0,4 kW. Le DP030-007ZRB12 utilise le B12 et les capacités M8/M10, le DP015-006ZRB10 le B10 et M5/M6. Filetage et interface définissent le choix de la tête. La pression de mesure et le régime de consommation ne sont pas fournis pour dimensionner.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.depragindustrial.cz/files/eshop/products-dokumenty/deprag_complete_product_line_24__en.pdf#page=21",
+          "sha256": "7de335b0a26e42cbb8bdc58dd6786731f8acb69bc92a8435a472f9e3e2ac3621"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/cle-a-cliquet-rodcraft-rc3600-8951078034/",
+      "contentHash": "f92eab5ba57f2e02caf070f2a9f757a5fa75afb8c94c4b30ba8b4597650fda10",
+      "neighbors": [
+        "/outils-pneumatiques/cle-a-cliquet-rodcraft-rc3060-8951078062/",
+        "/outils-pneumatiques/cle-a-cliquet-rodcraft-rc3260-8951078033/"
+      ],
+      "contextHash": "b5a218f4356f3e4f09ae6466bed40c5df8f750ddcbec0d64cc70ed2dc17cd915",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "4f3ac045b4f3a3059404210aee97e9c4aebef68b",
+      "reviewedAt": "2026-12-02T07:30:47.527Z",
+      "note": "Rodcraft p. 20, RC3600 8951078034. Carré 1/2 pouce, 170 tr/min à vide, 60 Nm de travail et maximum 90 Nm. Le RC3260 est en 3/8 pouce à 250 tr/min et le RC3060 en 1/4 pouce. Ces écarts distinguent douilles, cadence et encombrement. Les 170 L/min moyens et 460 L/min continus sont séparés. Le plafond de 6,3 bar en p. 4 ne donne pas une pression exacte de mesure.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.photos.rodcraft.com/content/dam/brands/Rodcraft/literature/catalogs/RC_EN.pdf#page=20",
+          "sha256": "c10fd37c2e1adf9ac34431eb523b1933644b83f1cec85b376d30cd77aab01ef3"
+        },
+        {
+          "url": "https://www.photos.rodcraft.com/content/dam/brands/Rodcraft/literature/catalogs/RC_EN.pdf#page=4",
+          "sha256": "c10fd37c2e1adf9ac34431eb523b1933644b83f1cec85b376d30cd77aab01ef3"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/riveteuse-rodcraft-rc6715-8951074003/",
+      "contentHash": "29a010e4a5556489608de2b594ed3ed5298e69c48629475abd6070e546f17fbc",
+      "neighbors": [
+        "/outils-pneumatiques/riveteuse-rodcraft-rc6710-8951074002/",
+        "/outils-pneumatiques/riveteuse-rodcraft-rc6720-8951074004/"
+      ],
+      "contextHash": "9c63931a9bcc965537dbc3578306cfc3f159111dda1416680b3dc7f165c79942",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "4f3ac045b4f3a3059404210aee97e9c4aebef68b",
+      "reviewedAt": "2026-12-02T07:30:47.527Z",
+      "note": "Rodcraft p. 54, RC6715 8951074003. Plage de rivets aveugles 3,2–6,4 mm, force 15 000 N et masse 1,8 kg. RC6710 commence à 2,4 mm et annonce 19 000 N. RC6720 p. 55 distingue acier, inox et autres types. Le guide de commande doit garder diamètre et matière admissible, dont la restriction inox de la RC6715. Les 1,1 L/min moyens ne donnent ni débit maximal ni volume par rivet.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.photos.rodcraft.com/content/dam/brands/Rodcraft/literature/catalogs/RC_EN.pdf#page=54",
+          "sha256": "c10fd37c2e1adf9ac34431eb523b1933644b83f1cec85b376d30cd77aab01ef3"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/detoureuse-dotco-11t4309-62/",
+      "contentHash": "c3a80947c650df0f595736d8d130d465b5b83e7250c654b326e1d95055a93178",
+      "neighbors": [
+        "/outils-pneumatiques/detoureuse-dotco-11t4316-62/",
+        "/outils-pneumatiques/detoureuse-dotco-11t4318-62/"
+      ],
+      "contextHash": "e1877f6c0425dbe2b36b613f9f4068610acfb942cd350d26b961402d14c70c57",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "4f3ac045b4f3a3059404210aee97e9c4aebef68b",
+      "reviewedAt": "2026-12-02T07:30:47.527Z",
+      "note": "Cleco Dotco SP-102EN p. 95. Pour le 11T4309-62, pince 1/2 pouce, 9 000 tr/min à vide, 180 mm, 2,49 kg. Les versions 11T4316-62 et 11T4318-62 gardent la géométrie mais donnent 16 000 et 18 000 tr/min. Le choix de vitesse est propre à l’accessoire. Données de performance à 620 kPa, aucun débit de cette ligne fourni.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.clecotools.com/sites/clecotools/files/pim_pdfs/DOTCO%20Material%20Removal_SP-102EN_en.pdf#page=95",
+          "sha256": "93b7d3cdb96a91eecf95baaf172ed0953f2021cb336460e5f9a202ce7e687c10"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/meuleuse-cleco-216glfc-165a-c4/",
+      "contentHash": "f145b7f1f360203bda56f5c4504806b0a25241bea67595e1c40f454e3ee894f5",
+      "neighbors": [
+        "/outils-pneumatiques/meuleuse-cleco-216glsc-165a-c4/"
+      ],
+      "contextHash": "13cfe2f2bd33a281e70a85c1f6750ea0cf5a321d619d23dce08b721d8da37f45",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "4f3ac045b4f3a3059404210aee97e9c4aebef68b",
+      "reviewedAt": "2026-12-02T07:30:47.527Z",
+      "note": "Cleco SP-102EN p. 27. Le 216GLFC-165A-C4 est à échappement arrière, pince 1/4 pouce, 16 500 tr/min et fraise carbure 3/4 pouce. Le 216GLSC-165A-C4 conserve vitesse et pince mais sort latéralement. L’orientation de l’échappement permet de choisir l’exécution du poste. La pression de référence commune de 620 kPa ne fournit aucun régime de consommation quantifié pour ces lignes.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.clecotools.com/sites/clecotools/files/pim_pdfs/DOTCO%20Material%20Removal_SP-102EN_en.pdf#page=27",
+          "sha256": "93b7d3cdb96a91eecf95baaf172ed0953f2021cb336460e5f9a202ce7e687c10"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/meuleuse-dotco-10l1003-36/",
+      "contentHash": "d4a0882996692daddf2c03cd9c65afbb19d24086b4a4c3a30003fd7dcf7d2cd2",
+      "neighbors": [
+        "/outils-pneumatiques/meuleuse-dotco-10l1082-36/",
+        "/outils-pneumatiques/meuleuse-dotco-10n1080-01/"
+      ],
+      "contextHash": "be5e136b4f7c4889f58e4df31bc7aa036bcabc404d7c660e001eb41134b46504",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "4f3ac045b4f3a3059404210aee97e9c4aebef68b",
+      "reviewedAt": "2026-12-02T07:30:47.527Z",
+      "note": "Cleco Dotco SP-102EN p. 17. Le 10L1003-36 figure dans la colonne échappement avant du couple 10L1003-36/10L1082-36, avec pince 1/4 pouce, levier « Lock Off » et 25 000 tr/min. Le 10N1080-01 à 30 000 tr/min est donné sans le même levier. La sortie d’air et l’organe de commande distinguent les exécutions. Aucune consommation en régime qualifié à 620 kPa dans ces lignes.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.clecotools.com/sites/clecotools/files/pim_pdfs/DOTCO%20Material%20Removal_SP-102EN_en.pdf#page=17",
+          "sha256": "93b7d3cdb96a91eecf95baaf172ed0953f2021cb336460e5f9a202ce7e687c10"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/ponceuse-rotative-dotco-10lf201-32/",
+      "contentHash": "8f437319d4585186a3f4e857a1bdd343205d78df25f4a80633322c6eb661d4f1",
+      "neighbors": [
+        "/outils-pneumatiques/meuleuse-dotco-10lf201-36/",
+        "/outils-pneumatiques/ponceuse-rotative-dotco-10lf200-32/"
+      ],
+      "contextHash": "965c6da5386947e861a5fb7164c1c50787a94bb1226df685b7dcfb2b6cce82af",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "4f3ac045b4f3a3059404210aee97e9c4aebef68b",
+      "reviewedAt": "2026-12-02T07:30:47.527Z",
+      "note": "Cleco Dotco SP-102EN p. 49, 10LF201-32. Fixation 1/4-28 interne, disque de 50 mm et 20 000 tr/min. Le 10LF200-32 conserve le filetage avec disque 75 mm et 12 000 tr/min. Le 10LF201-36 utilise une pince. Cette distinction permet de vérifier support et vitesse. Les performances référencées à 620 kPa ne qualifient aucun débit d’air.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.clecotools.com/sites/clecotools/files/pim_pdfs/DOTCO%20Material%20Removal_SP-102EN_en.pdf#page=49",
+          "sha256": "93b7d3cdb96a91eecf95baaf172ed0953f2021cb336460e5f9a202ce7e687c10"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/scie-dotco-12s1282-02/",
+      "contentHash": "b7bd2bf51c4f3616df55ff6c542867677c82ed1c977df3b791bc7249436782fb",
+      "neighbors": [
+        "/outils-pneumatiques/scie-dotco-12s1206-02/",
+        "/outils-pneumatiques/scie-dotco-12s1273-03/"
+      ],
+      "contextHash": "39d40d4ae44859992ece9c8a44aac43a4df3cebd4e6be5326bac106bf2119fbd",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "4f3ac045b4f3a3059404210aee97e9c4aebef68b",
+      "reviewedAt": "2026-12-02T07:30:47.527Z",
+      "note": "Cleco Dotco SP-102EN p. 98, 12S1282-02. Outil à disque 2 pouces, axe 7/16 pouce, 12 000 tr/min à vide, échappement arrière et 0,59 kg. Le 12S1206-02 a l’échappement avant, le 12S1273-03 l’exécution prête pour aspiration et 1,04 kg. La référence permet de choisir l’échappement sans changer de diamètre. Aucun débit mesuré en charge à relever dans le rang.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.clecotools.com/sites/clecotools/files/pim_pdfs/DOTCO%20Material%20Removal_SP-102EN_en.pdf#page=98",
+          "sha256": "93b7d3cdb96a91eecf95baaf172ed0953f2021cb336460e5f9a202ce7e687c10"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/cle-a-impulsions-zipp-pn073/",
+      "contentHash": "db587034f376e569730274e5c0d47d021c555246b5a7e6373ace4f7a293c690d",
+      "neighbors": [
+        "/outils-pneumatiques/cle-a-impulsions-zipp-pn043/",
+        "/outils-pneumatiques/cle-a-impulsions-zipp-pn063/"
+      ],
+      "contextHash": "83c45de97d0d2ab67afc020458fb63c2409c0b892346bdc93c1177ef86ca9751",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "4f3ac045b4f3a3059404210aee97e9c4aebef68b",
+      "reviewedAt": "2026-12-02T07:30:47.527Z",
+      "note": "ZIPP p. 35, PN073. Carré 3/8 pouce, M8–M10 et 5 500 tr/min à vide. Les valeurs de couple sur assemblage dur changent avec les colonnes d’essai et de réglage d’huile. Le PN063 garde M8–M10 à 5 800 tr/min avec une plage de couples différente. Le PN043 est donné pour M6–M8. Le débit moyen de 0,45 m³/min ne définit pas la demande maximale ni sa pression de mesure.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.airtools.com.tw/wp-content/uploads/ZIPP-TOOL-General-Catalog.pdf#page=35",
+          "sha256": "a775ada40d09420c6d5c77f5da66defb2adf2c36c5e32f2a047afa188fd38df3"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/derouilleur-a-aiguilles-zipp-zkj231-35/",
+      "contentHash": "647a13d97fbf3a537f913ad625c1e4b8453e4a234c37f9d4ee0f99d2bffb18ed",
+      "neighbors": [
+        "/outils-pneumatiques/derouilleur-a-aiguilles-zipp-zkj231-49/",
+        "/outils-pneumatiques/derouilleur-a-aiguilles-zipp-zkj231-66/"
+      ],
+      "contextHash": "af46351260aae91fc1e487f6534e1a552daa225e88d5be16ee90c3aa27189898",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "4f3ac045b4f3a3059404210aee97e9c4aebef68b",
+      "reviewedAt": "2026-12-02T07:30:47.527Z",
+      "note": "ZIPP p. 171, ZKJ231-35. Trente-cinq aiguilles de 4 × 180 mm, 2 500 coups/min et 6 kg. Les ZKJ231-49 et ZKJ231-66 emploient 49 aiguilles de 3 mm et 66 de 2 mm. Le choix de faisceau conserve la configuration exacte. Le tableau publie 210 L/min moyens pour ces trois références sans pression de mesure associée. Aucun débit de dimensionnement n’en est déduit.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.airtools.com.tw/wp-content/uploads/ZIPP-TOOL-General-Catalog.pdf#page=171",
+          "sha256": "a775ada40d09420c6d5c77f5da66defb2adf2c36c5e32f2a047afa188fd38df3"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/meuleuse-zipp-zag-966c/",
+      "contentHash": "1fa4dfa609eb63a02028b6656ac176a7d077c2cd306b8c58fba5802be7b6c54d",
+      "neighbors": [
+        "/outils-pneumatiques/meuleuse-zipp-zag-9656r/",
+        "/outils-pneumatiques/meuleuse-zipp-zag-966r/"
+      ],
+      "contextHash": "83bd1f3050be7e2d22e1b3d6703751c0f7bade50e9797bce05b45d6473168b42",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "4f3ac045b4f3a3059404210aee97e9c4aebef68b",
+      "reviewedAt": "2026-12-02T07:30:47.527Z",
+      "note": "ZIPP p. 123, ZAG-966C. Disque 5 pouces, 11 000 tr/min à vide, 1,8 kg et carter d’aspiration central d’après la légende de la référence. La ZAG-966R conserve le disque de 5 pouces et figure dans le groupe à échappement latéral orientable. La ZAG-9656R relève d’un autre diamètre. Le carter différencie les raccordements du poste. La consommation publiée reste hors dimensionnement sans pression et régime appariés.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.airtools.com.tw/wp-content/uploads/ZIPP-TOOL-General-Catalog.pdf#page=123",
+          "sha256": "a775ada40d09420c6d5c77f5da66defb2adf2c36c5e32f2a047afa188fd38df3"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/ponceuse-bande-zipp-zbs-382n6/",
+      "contentHash": "cf960288a24e7bf163b1d50962d756871f9114b8f3c982ca27a6b454bd477fe4",
+      "neighbors": [
+        "/outils-pneumatiques/ponceuse-bande-zipp-zbs-382n5/",
+        "/outils-pneumatiques/ponceuse-bande-zipp-zbs-382n7/"
+      ],
+      "contextHash": "cd5581886f0cec13299b7ac1ea7a3bd049738eaa136fbc290f8fd8573a09fe48",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "4f3ac045b4f3a3059404210aee97e9c4aebef68b",
+      "reviewedAt": "2026-12-02T07:30:47.527Z",
+      "note": "ZIPP p. 133, ZBS-382N6. Galet acier, bande 15 × 475 mm, 17 000 tr/min, longueur 390 mm et masse 0,9 kg. La N5 utilise 13 × 330 mm et la N7 8 × 475 mm. La largeur et la longueur de bande intéressent le choix de consommable indépendamment de la vitesse. Aucun point de consommation à régime et pression de mesure établis dans ce tableau.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.airtools.com.tw/wp-content/uploads/ZIPP-TOOL-General-Catalog.pdf#page=133",
+          "sha256": "a775ada40d09420c6d5c77f5da66defb2adf2c36c5e32f2a047afa188fd38df3"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/riveteuse-zipp-zrg510/",
+      "contentHash": "2b39debf0bba861cd886f0f532ac18889f71531cd47b5249e540d9a0035811a0",
+      "neighbors": [
+        "/outils-pneumatiques/riveteuse-zipp-zrg540/",
+        "/outils-pneumatiques/riveteuse-zipp-zrn210/"
+      ],
+      "contextHash": "2deaa74e772b23fac2f31a142ea30c81a3669740be88229588c2bb042ca4daf2",
+      "rulesHash": "2c64f9582e50e782703d2bc199d42335d02dce3e0136ebd5e7d01bcda92461de",
+      "sourceReleaseSha": "4f3ac045b4f3a3059404210aee97e9c4aebef68b",
+      "reviewedAt": "2026-12-02T07:30:47.527Z",
+      "note": "ZIPP p. 51, ZRG510. Course 15 mm, 1,66 kg, plage de rivets aveugles indiquée par matériau et 3/16 pouce limité à l’aluminium. Le ZRG540 a une course de 17,5 mm et une capacité matière différente. La ZRN210 est une autre architecture de fixation. Les 90 psi sont indiqués comme pression de service. Aucun volume d’air par cycle ni débit maximal n’est publié.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.airtools.com.tw/wp-content/uploads/ZIPP-TOOL-General-Catalog.pdf#page=51",
+          "sha256": "a775ada40d09420c6d5c77f5da66defb2adf2c36c5e32f2a047afa188fd38df3"
+        }
+      ]
     }
   ]
 }
