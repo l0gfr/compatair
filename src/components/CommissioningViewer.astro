@@ -253,7 +253,7 @@
 		}
 		query<HTMLAnchorElement>('[data-updated-passport]')?.setAttribute('href', updatedPassportUrl);
 		query<HTMLAnchorElement>('[data-start-monitoring]')?.setAttribute('href', updatedMonitoringUrl);
-		if (panel) { panel.hidden = false; panel.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+		if (panel) { panel.hidden = false; panel.scrollIntoView({ block: 'start' }); }
 		setText('[data-receipt-action-status]', `Reçu daté du ${report.configuration.commissioning?.observedOn}.`);
 	}
 
@@ -276,7 +276,7 @@
 			if (errorPanel) {
 				errorPanel.textContent = error instanceof Error ? error.message : 'Les mesures ne peuvent pas être évaluées.';
 				errorPanel.hidden = false;
-				errorPanel.scrollIntoView({ behavior: 'smooth', block: 'center' });
+				errorPanel.scrollIntoView({ block: 'center' });
 			}
 		}
 	}

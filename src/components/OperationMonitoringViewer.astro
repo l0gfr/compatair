@@ -99,7 +99,7 @@
 
 		<article class="operation-result" data-operation-result hidden>
 			<header data-operation-status>
-				<div><p class="eyebrow">Réponse du contrôle</p><h2 data-operation-verdict></h2><p data-operation-finding></p></div>
+				<div><p class="eyebrow">Réponse du contrôle</p><h2 tabindex="-1" data-operation-verdict></h2><p data-operation-finding></p></div>
 				<div class="operation-result-date"><strong data-operation-date></strong><span>relevé comparé</span></div>
 			</header>
 			<dl class="operation-metrics">
@@ -247,7 +247,7 @@
 		setText('[data-maintenance-action]', assessment.maintenance.action);
 		const diagnoseLink = query<HTMLAnchorElement>('[data-diagnose-link]');
 		if (diagnoseLink) { diagnoseLink.hidden = assessment.verdict !== 'degradation_observed'; diagnoseLink.href = diagnosisUrl(check.id); }
-		if (panel) { panel.hidden = false; if (scroll) panel.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+		if (panel) { panel.hidden = false; if (scroll) panel.scrollIntoView({ block: 'start' }); }
 	}
 
 	function renderHistory() {
@@ -273,9 +273,18 @@
 			] as const) { const row = document.createElement('div'); const dt = document.createElement('dt'); dt.textContent = term; const dd = document.createElement('dd'); dd.textContent = description; row.append(dt, dd); metrics.append(row); }
 			const intervention = document.createElement('p'); intervention.textContent = maintenanceActionLabel(check.maintenanceAction);
 			const diagnose = document.createElement('a'); diagnose.className = 'operation-history-diagnose'; diagnose.href = diagnosisUrl(check.id); diagnose.textContent = 'Diagnostiquer cet écart →'; diagnose.hidden = assessment.verdict !== 'degradation_observed'; diagnose.addEventListener('click', (event) => event.stopPropagation());
-			if (check.note) { const note = document.createElement('p'); note.className = 'operation-history-note'; note.textContent = check.note; article.append(header, metrics, intervention, note, diagnose); }
-			else article.append(header, metrics, intervention, diagnose);
-			article.addEventListener('click', () => renderAssessment(assessment, check));
+			const consult = document.createElement('button');
+			consult.type = 'button';
+			consult.className = 'inline-action history-result-button';
+			consult.textContent = 'Consulter le relevé';
+			consult.setAttribute('aria-label', `Consulter le relevé du ${time.textContent}`);
+			article.append(header, metrics, intervention);
+			if (check.note) { const note = document.createElement('p'); note.className = 'operation-history-note'; note.textContent = check.note; article.append(note); }
+			article.append(consult, diagnose);
+			article.addEventListener('click', () => {
+				renderAssessment(assessment, check);
+				query<HTMLElement>('[data-operation-verdict]')?.focus({ preventScroll: true });
+			});
 			remove.addEventListener('click', (event) => {
 				event.stopPropagation(); operationLog = removeOperationCheck(operationLog, check.id); saveLog('Relevé supprimé du stockage local.'); renderHistory();
 				if (!operationLog.entries.length) { const result = query<HTMLElement>('[data-operation-result]'); if (result) result.hidden = true; }
@@ -348,7 +357,7 @@
 			const check = checkFromForm(form); operationLog = appendOperationCheck(operationLog, check); const assessment = assessOperationCheck(report, operationLog, check);
 			saveLog(`Contrôle du ${formatDate(check.observedOn)} enregistré localement.`); renderHistory(); renderAssessment(assessment, check);
 		} catch (error) {
-			if (errorPanel) { errorPanel.textContent = error instanceof Error ? error.message : 'Le contrôle ne peut pas être évalué.'; errorPanel.hidden = false; errorPanel.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+			if (errorPanel) { errorPanel.textContent = error instanceof Error ? error.message : 'Le contrôle ne peut pas être évalué.'; errorPanel.hidden = false; errorPanel.scrollIntoView({ block: 'center' }); }
 		}
 	});
 	query<HTMLButtonElement>('[data-download-operation-json]')?.addEventListener('click', () => {

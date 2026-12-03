@@ -8,6 +8,7 @@ import SiteSearch from '../components/SiteSearch.astro';
 import BrandMark from '../components/BrandMark.astro';
 import JourneyContextBar from '../components/JourneyContextBar.astro';
 import ClearAnalyticsStorage from '../components/ClearAnalyticsStorage.astro';
+import { compressors, tools } from '../data/catalog';
 import { resolveDocumentTitle } from '../domain/metadata';
 import { socialCardKey } from '../domain/social-card';
 import { serializeJsonLd } from '../domain/structured-data';
@@ -59,6 +60,7 @@ const socialImage = new URL(imagePath ?? `/social/${socialCardKey(canonical.path
 const currentPath = Astro.url.pathname;
 const excludeFromIndex = noindex || !isIndexablePath(currentPath);
 const currentYear = new Date().getFullYear();
+const catalogCount = compressors.length + tools.length;
 const isCurrent = (href: string) => currentPath.startsWith(href);
 const exploreItems = [
 	{ href: '/compresseurs/', label: 'Compresseurs', detail: 'Débits et sources documentés' },
@@ -153,11 +155,11 @@ const breadcrumbJsonLd = breadcrumbs.length ? {
 	</head>
 	<body>
 		<a class="skip-link" href="#contenu">{lang === 'en' ? 'Skip to content' : 'Aller au contenu'}</a>
-		<header class="site-header">
+		<header class="site-header" lang="fr">
 			<nav class="container nav" aria-label="Navigation principale">
 				<div class="brand-cluster">
 					<a class="brand" href="/" aria-label="CompatAir, accueil"><BrandMark /><span class="brand-name"><span class="brand-wordmark"><span>Compat</span><strong>Air</strong></span><small>Quel compresseur pour vos outils&nbsp;?</small></span></a>
-					<span class="brand-corpus" data-catalog-corpus aria-label="Références du catalogue"><small>Catalogue</small><strong data-catalog-count>…</strong><i>réf.</i></span>
+					<span class="brand-corpus"><small>Catalogue</small><strong>{catalogCount}</strong><i>réf.</i></span>
 				</div>
 				<div class="desktop-nav">
 					<div class="nav-links nav-task-links">
@@ -191,7 +193,7 @@ const breadcrumbJsonLd = breadcrumbs.length ? {
 		</header>
 		{journeyContextIsRelevant && <JourneyContextBar />}
 		<main id="contenu" tabindex="-1"><slot /></main>
-		<footer class="site-footer" aria-label="Pied de page">
+		<footer class="site-footer" lang="fr" aria-label="Pied de page">
 			<div class="container footer-shell">
 				<div class="footer-topline">
 					<a class="footer-identity" href="/">
@@ -244,11 +246,3 @@ const breadcrumbJsonLd = breadcrumbs.length ? {
 		<ClearAnalyticsStorage />
 	</body>
 </html>
-
-<script>
- fetch('/data/verdicts.json?schema=2', { credentials: 'omit', cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(data => {
-  const values = [data?.scope?.compressor_count, data?.scope?.tool_count];
-  const element = document.querySelector('[data-catalog-count]');
-  if (element && values.every(n => Number.isSafeInteger(n) && n >= 0) && Number.isSafeInteger(values[0] + values[1])) element.textContent = String(values[0] + values[1]);
- }).catch(() => {});
-</script>

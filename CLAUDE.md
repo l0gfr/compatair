@@ -19,6 +19,12 @@ astro dev --background
 
 Manage the background server with `astro dev stop`, `astro dev status`, and `astro dev logs`.
 
+## Plateforme web
+
+- Consulter [Modern Web Guidance](https://developer.chrome.com/docs/modern-web-guidance) pour les changements d’interface et vérifier le niveau de prise en charge [Baseline](https://web.dev/baseline) des API introduites.
+- Privilégier les éléments natifs, le HTML rendu par Astro et l’amélioration progressive. Prévoir un comportement de base utilisable quand une fonction récente est indisponible.
+- Vérifier les parcours modifiés au clavier, sur écran étroit et avec la préférence de mouvement réduit si le changement touche les animations. Utiliser les contrôles `pnpm audit:dist` et `pnpm lighthouse` après la compilation pour les changements qui affectent le rendu ou le chargement.
+
 ## Documentation
 
 Full documentation: https://docs.astro.build

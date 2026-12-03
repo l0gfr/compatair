@@ -18,6 +18,8 @@ const catalogSnapshot = createCatalogSnapshot({ compressors, tools, toolTaxonomy
 const scope = catalogSnapshot.scope;
 const verdictSnapshot = getCurrentVerdictAudit();
 const formatNumber = (value: number) => value.toLocaleString('fr-FR');
+// Astro ne déclare pas encore l’attribut natif loading sur les vidéos.
+const lazyVideoAttributes = { loading: 'lazy' };
 ---
 
 <BaseLayout title="CompatAir : quel compresseur pour vos outils ?" description="Vérifiez si un compresseur peut alimenter vos outils pneumatiques : débit restitué (FAD), pression, sources constructeur et données manquantes visibles.">
@@ -103,7 +105,7 @@ const formatNumber = (value: number) => value.toLocaleString('fr-FR');
 					<summary>Démonstration vidéo</summary>
 					<p id="home-demo-description">Identifier une référence et vérifier une configuration.</p>
 					<div class="home-video-stage" data-home-video-stage>
-						<video data-home-video controls preload="metadata" playsinline aria-label="Démonstration de CompatAir" aria-describedby="home-demo-description">
+						<video data-home-video controls preload="none" {...lazyVideoAttributes} width="1920" height="1080" playsinline aria-label="Démonstration de CompatAir" aria-describedby="home-demo-description">
 							<source src="/media/compatair-parcours-utilisateur-complet.mp4" type="video/mp4" />
 							Votre navigateur ne permet pas de lire cette vidéo.
 						</video>
@@ -159,7 +161,7 @@ const formatNumber = (value: number) => value.toLocaleString('fr-FR');
 	.home-verdict-mix dt { color: #455c51; font-size: .8rem; }
 	.home-verdict-mix dd { margin: .4rem 0 0; color: var(--home-ink); font-size: clamp(1.2rem, 2.1vw, 1.65rem); font-weight: 750; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
 	.home-video-stage { width: 100%; overflow: hidden; border: 1px solid var(--home-line); border-radius: .75rem; background: #06140e; }
-	.home-video-stage video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #06140e; }
+	.home-video-stage video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: contain; background: #06140e; }
 	.home-video-stage video:fullscreen { width: 100vw; height: 100vh; object-fit: contain; background: black; }
 
 	@media (max-width: 760px) {
