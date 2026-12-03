@@ -320,7 +320,7 @@ import ContextHelp from './ContextHelp.astro';
 	});
 	query<HTMLButtonElement>('[data-recovery-photo]')?.addEventListener('click', () => {
 		const details = query<HTMLDetailsElement>('.scanner-photo-details');
-		if (details) { details.open = true; details.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' }); }
+		if (details) { details.open = true; details.scrollIntoView({ block: 'center' }); }
 	});
 	for (const link of root?.querySelectorAll<HTMLAnchorElement>('[data-result-scroll]') ?? []) link.addEventListener('click', (event) => {
 		const targetId = link.dataset.resultScroll ?? '';
@@ -335,7 +335,7 @@ import ContextHelp from './ContextHelp.astro';
 		const target = document.getElementById(targetId);
 		if (!target) return;
 		event.preventDefault();
-		target.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+		target.scrollIntoView({ block: 'start' });
 	});
 
 	form?.addEventListener('submit', async (event) => {
@@ -503,7 +503,7 @@ import ContextHelp from './ContextHelp.astro';
 			editHref: scannerHref,
 		} }));
 		setScannerUiState('success', `Référence reconnue : ${product.brand} ${product.model}. La réponse est affichée.`);
-		query<HTMLElement>('[data-result]')?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+		query<HTMLElement>('[data-result]')?.scrollIntoView({ block: 'start' });
 	});
 
 	window.addEventListener('pagehide', () => photoBitmap?.close(), { once: true });

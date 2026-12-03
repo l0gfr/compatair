@@ -1049,13 +1049,13 @@ const commercialOffers = activeOffers
 				mobileResult.textContent = contextualCompareLink && !contextualCompareLink.hidden ? 'Comparer les solutions' : 'Voir les solutions';
 			}
 			setCalculatorUiState('success', `Réponse calculée. ${lastPriorityIds.length} solution${lastPriorityIds.length > 1 ? 's' : ''} prioritaire${lastPriorityIds.length > 1 ? 's' : ''} affichée${lastPriorityIds.length > 1 ? 's' : ''}.`);
-			output.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+			output.scrollIntoView({ block: 'start' });
 		} catch (error) {
 			if (!errorTarget) return;
 			errorTarget.textContent = error instanceof Error ? error.message : 'La configuration contient une valeur invalide.';
 			errorTarget.hidden = false;
 			setCalculatorUiState('error', 'Le calcul n’a pas abouti. Corrigez la valeur signalée.');
-			errorTarget.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
+			errorTarget.scrollIntoView({ block: 'center' });
 		}
 	});
 
@@ -1072,7 +1072,7 @@ const commercialOffers = activeOffers
 		if (!link.hash.startsWith('#calculator-')) return;
 		const target = document.querySelector<HTMLElement>(link.hash); if (!target) return;
 		event.preventDefault();
-		target.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+		target.scrollIntoView({ block: 'start' });
 	});
 	root?.querySelector('[data-print]')?.addEventListener('click', () => window.print());
 	root?.querySelector('[data-copy-summary]')?.addEventListener('click', async () => { if (!lastSummary) return; await navigator.clipboard.writeText(lastSummary); root!.querySelector<HTMLElement>('[data-share-status]')!.textContent = 'Synthèse copiée'; });

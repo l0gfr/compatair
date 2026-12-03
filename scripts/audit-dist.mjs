@@ -540,8 +540,16 @@ else {
 if (!artifactPaths.has('/index.html')) errors.push('poste de contrôle: accueil rendu absent');
 else {
 	const homeHtml = await readFile(join(root, '/index.html'), 'utf8');
-	for (const marker of ['home-catalog-counts', 'home-snapshot-scope', 'data-home-video-stage', 'data-home-video', '/media/compatair-parcours-utilisateur-complet.mp4', 'controls', 'playsinline', 'Chiffres et limites du catalogue', '/calculateur/', '/radar-contradictions/', '/graphe-preuve/', '/scanner/', '/observatoire-qualite-documentaire/']) {
+	const catalogCount = auditedCatalog.compressors.length + auditedCatalog.tools.length;
+	if (!homeHtml.includes(`<span class="brand-corpus"><small>Catalogue</small><strong>${catalogCount}</strong>`)) {
+		errors.push('accueil: compteur du catalogue absent du HTML initial ou incohérent avec le catalogue publié');
+	}
+	for (const marker of ['home-catalog-counts', 'home-snapshot-scope', 'data-home-video-stage', '/media/compatair-parcours-utilisateur-complet.mp4', 'Chiffres et limites du catalogue', '/calculateur/', '/radar-contradictions/', '/graphe-preuve/', '/scanner/', '/observatoire-qualite-documentaire/']) {
 		if (!homeHtml.includes(marker)) errors.push(`poste de contrôle: accès ou marqueur absent ${marker}`);
+	}
+	const videoTag = homeHtml.match(/<video\b[^>]*\bdata-home-video(?=\s|>)[^>]*>/)?.[0] ?? '';
+	for (const attribute of ['controls', 'playsinline', 'preload="none"', 'loading="lazy"', 'width="1920"', 'height="1080"']) {
+		if (!videoTag.includes(` ${attribute}`)) errors.push(`poste de contrôle: attribut vidéo absent ${attribute}`);
 	}
 	for (const forbiddenMarker of ['data-home-video-launch', 'requestFullscreen', 'webkitEnterFullscreen', 'is-fallback-fullscreen']) {
 		if (homeHtml.includes(forbiddenMarker)) errors.push(`poste de contrôle: lancement plein écran automatique encore présent ${forbiddenMarker}`);

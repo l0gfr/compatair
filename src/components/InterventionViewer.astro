@@ -99,7 +99,7 @@
 
 		<article class="intervention-result" data-intervention-result hidden>
 			<header data-intervention-status>
-				<div><p class="eyebrow">Réponse après intervention</p><h2 data-intervention-outcome></h2><p data-intervention-finding></p></div>
+				<div><p class="eyebrow">Réponse après intervention</p><h2 tabindex="-1" data-intervention-outcome></h2><p data-intervention-finding></p></div>
 				<div class="intervention-result-date"><strong data-intervention-date></strong><span>contre-mesure</span></div>
 			</header>
 			<div class="intervention-before-after">
@@ -292,7 +292,7 @@
 		setText('[data-before-leak]', metric(sourceCheck.measuredLeakLpm, 'L/min')); setText('[data-after-leak]', metric(counter.measuredLeakLpm, 'L/min'));
 		setText('[data-diagnostic-summary]', `${assessment.diagnostic.completedCount}/${assessment.diagnostic.steps.length} contrôles réalisés · ${assessment.diagnostic.anomalyCount} anomalie${assessment.diagnostic.anomalyCount > 1 ? 's' : ''} déclarée${assessment.diagnostic.anomalyCount > 1 ? 's' : ''}`);
 		setText('[data-diagnostic-conclusion]', assessment.diagnostic.conclusion); renderRemainingSignals(assessment); renderActions(assessment.actions);
-		if (panel) { panel.hidden = false; if (scroll) panel.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+		if (panel) { panel.hidden = false; if (scroll) panel.scrollIntoView({ block: 'start' }); }
 	}
 
 	function renderHistory() {
@@ -306,7 +306,16 @@
 				const remove = document.createElement('button'); remove.type = 'button'; remove.textContent = 'Supprimer'; header.append(date, remove);
 				const category = document.createElement('p'); category.textContent = interventionCategoryLabel(record.category); const action = document.createElement('p'); action.className = 'intervention-history-action'; action.textContent = record.actionDescription;
 				const quality = document.createElement('small'); quality.textContent = `${assessment.diagnostic.completedCount}/${assessment.diagnostic.steps.length} contrôles diagnostic`;
-				article.append(header, category, action, quality); article.addEventListener('click', () => renderAssessment(record, assessment));
+				const consult = document.createElement('button');
+				consult.type = 'button';
+				consult.className = 'inline-action history-result-button';
+				consult.textContent = 'Consulter le dossier';
+				consult.setAttribute('aria-label', `Consulter le dossier du ${time.textContent}`);
+				article.append(header, category, action, quality, consult);
+				article.addEventListener('click', () => {
+					renderAssessment(record, assessment);
+					query<HTMLElement>('[data-intervention-outcome]')?.focus({ preventScroll: true });
+				});
 				remove.addEventListener('click', (event) => { event.stopPropagation(); interventionLog = removeIntervention(interventionLog, record.id); operationLog = removeOperationCheck(operationLog, record.counterCheckId); saveLogs('Dossier et contre-mesure supprimés du stockage local.'); renderHistory(); const result = query<HTMLElement>('[data-intervention-result]'); if (result) result.hidden = true; });
 				list.append(article);
 			} catch { /* Un dossier orphelin reste absent de l’affichage décisionnel. */ }
@@ -335,7 +344,7 @@
 			if (performed) { performed.value = today; performed.min = sourceCheck.observedOn; performed.max = today; }
 			if (observed) { observed.value = today; observed.min = sourceCheck.observedOn; observed.max = today; }
 			query<HTMLElement>('[data-intervention-loading]')!.hidden = true; query<HTMLElement>('[data-intervention-workspace]')!.hidden = false;
-			const latest = [...interventionLog.entries].reverse().find((entry) => entry.sourceCheckId === sourceCheck.id); if (latest) renderAssessment(latest, assessIntervention(report, operationLog, latest), false);
+			const latest = interventionLog.entries.findLast((entry) => entry.sourceCheckId === sourceCheck.id); if (latest) renderAssessment(latest, assessIntervention(report, operationLog, latest), false);
 		} catch (error) { setEmpty(error instanceof Error ? error.message : 'Le dossier ne peut pas être ouvert.'); }
 	}
 
@@ -347,7 +356,7 @@
 		try {
 			const data = new FormData(form); const counter = counterCheckFromForm(data); const nextOperationLog = appendOperationCheck(operationLog, counter); const record = recordFromForm(data, counter.id); const assessment = assessIntervention(report, nextOperationLog, record); const nextInterventionLog = appendIntervention(interventionLog, record);
 			operationLog = nextOperationLog; interventionLog = nextInterventionLog; saveLogs(`Intervention du ${formatDate(record.performedOn)} et contre-mesure enregistrées localement.`); renderHistory(); renderAssessment(record, assessment);
-		} catch (error) { if (errorPanel) { errorPanel.textContent = error instanceof Error ? error.message : 'Le dossier ne peut pas être évalué.'; errorPanel.hidden = false; errorPanel.scrollIntoView({ behavior: 'smooth', block: 'center' }); } }
+		} catch (error) { if (errorPanel) { errorPanel.textContent = error instanceof Error ? error.message : 'Le dossier ne peut pas être évalué.'; errorPanel.hidden = false; errorPanel.scrollIntoView({ block: 'center' }); } }
 	});
 	query<HTMLButtonElement>('[data-download-intervention-json]')?.addEventListener('click', () => {
 		const validated = interventionLogSchema.parse(interventionLog); const artifact = { artifactType: 'compatair-intervention-log', schemaVersion: validated.version, exportedAt: new Date().toISOString(), passport: { id: report.passportId, compressor: report.compressorLabel, tools: report.toolLabels }, operationLog, interventionLog: validated };

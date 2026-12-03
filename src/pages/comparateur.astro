@@ -57,9 +57,9 @@ import { compressorDisplayName, compressorOilLabel } from '../domain/product-dis
 						<a href="#compare-limits" data-compare-scroll="compare-limits"><span>03</span> Limites</a>
 						<a href="#compare-sources" data-compare-scroll="compare-sources" data-open-compare-sources><span>04</span> Sources</a>
 					</nav>
-					<header><div><p class="decision-index">Lecture côte à côte</p><h2>Les écarts utiles, sans note commerciale.</h2></div><button class="button" type="button" data-copy-comparison>Copier le lien</button></header>
+					<header><div><p class="decision-index">Lecture côte à côte</p><h2 id="compare-table-title">Les écarts utiles, sans note commerciale.</h2></div><button class="button" type="button" data-copy-comparison>Copier le lien</button></header>
 					<span class="compare-copy-status" data-copy-status role="status"></span>
-					<div class="compare-table-wrap" data-compare-output></div>
+					<div class="compare-table-wrap" tabindex="0" role="region" aria-labelledby="compare-table-title" data-compare-output></div>
 					<footer id="compare-limits"><p><strong>À retenir&nbsp;:</strong> le débit aspiré décrit l’entrée de la pompe. Pour vérifier un outil, utilisez le débit réellement restitué à la pression demandée.</p><a href="/guides/debit-restitue-fad-vs-debit-aspire/">Comprendre la différence</a></footer>
 					<details class="compare-source-guide" id="compare-sources"><summary>Sources et règle documentaire</summary><div><ContextHelp topic="sourceQuality" /><p>Les données sont alignées sans combler les absences. Ouvrez chaque fiche pour retrouver les documents et leurs dates de vérification.</p><a class="text-link" href="/sources-fiabilite/">Consulter la méthode de fiabilité →</a></div></details>
 				</section>
@@ -210,11 +210,11 @@ import { compressorDisplayName, compressorOilLabel } from '../domain/product-dis
 				['Qualité des données', (item) => sourceQualityDetail(item.confidence), 'is-quality'],
 			];
 			const table = document.createElement('table'); table.className = 'compare-table';
-			const thead = document.createElement('thead'); const heading = document.createElement('tr'); const corner = document.createElement('th'); corner.textContent = 'Caractéristique'; heading.append(corner);
-			for (const item of selected) { const th = document.createElement('th'); const link = document.createElement('a'); link.href = `/compresseurs/${item.slug}/`; link.textContent = item.displayName; const quality = document.createElement('small'); quality.textContent = sourceQualityLabel(item.confidence); th.append(link, quality); heading.append(th); }
+			const thead = document.createElement('thead'); const heading = document.createElement('tr'); const corner = document.createElement('th'); corner.scope = 'col'; corner.textContent = 'Caractéristique'; heading.append(corner);
+			for (const item of selected) { const th = document.createElement('th'); th.scope = 'col'; const link = document.createElement('a'); link.href = `/compresseurs/${item.slug}/`; link.textContent = item.displayName; const quality = document.createElement('small'); quality.textContent = sourceQualityLabel(item.confidence); th.append(link, quality); heading.append(th); }
 			thead.append(heading);
 			const tbody = document.createElement('tbody');
-			for (const [label, read, className] of rows) { const row = document.createElement('tr'); if (className) row.className = className; const th = document.createElement('th'); th.textContent = label; row.append(th, ...selected.map((item) => valueCell(read(item), read(item) === 'Non documenté' ? 'is-missing' : undefined))); tbody.append(row); }
+			for (const [label, read, className] of rows) { const row = document.createElement('tr'); if (className) row.className = className; const th = document.createElement('th'); th.scope = 'row'; th.textContent = label; row.append(th, ...selected.map((item) => valueCell(read(item), read(item) === 'Non documenté' ? 'is-missing' : undefined))); tbody.append(row); }
 			table.append(thead, tbody); output.replaceChildren(table); outputSection.hidden = false;
 		}
 
@@ -388,7 +388,7 @@ import { compressorDisplayName, compressorOilLabel } from '../domain/product-dis
 		contextCards?.addEventListener('click', (event) => {
 			const button = (event.target as Element).closest<HTMLButtonElement>('[data-retain-id]'); if (!button?.dataset.retainId) return;
 			retainedId = button.dataset.retainId; refresh();
-			contextChoice?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
+			contextChoice?.scrollIntoView({ block: 'center' });
 			contextChoice?.focus({ preventScroll: true });
 		});
 
@@ -415,7 +415,7 @@ import { compressorDisplayName, compressorOilLabel } from '../domain/product-dis
 			const target = document.getElementById(link.dataset.compareScroll ?? ''); if (!target) return;
 			event.preventDefault();
 			if (link.hasAttribute('data-open-compare-sources')) { const sources = document.querySelector<HTMLDetailsElement>('#compare-sources'); if (sources) sources.open = true; }
-			target.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+			target.scrollIntoView({ block: 'start' });
 		});
 		window.addEventListener('hashchange', () => { selectedIds = idsFromLocation(); refresh(); });
 
