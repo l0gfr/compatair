@@ -987,18 +987,32 @@ for (const file of htmlFiles) {
 	}
 
 	const sourcePath = label === 'index.html' ? '/' : `/${label.replace(/index\.html$/, '')}`;
-		const internalDestinations = new Set();
-		for (const match of html.matchAll(/<a\s+[^>]*href="([^"]+)"/g)) {
-			let target;
-			try { target = new URL(decodeXml(match[1]), siteOrigin); } catch { continue; }
-			if (target.origin !== siteOrigin) continue;
-			const targetPath = normalizeInternalDestination(target.pathname);
-			if (targetPath !== sourcePath) internalDestinations.add(targetPath);
-			if (['/calculateur/', '/graphe-preuve/'].includes(target.pathname) && target.search) errors.push(`${label}: lien de préremplissage bloqué par robots.txt ${match[1]}`);
-			if (!noindex && indexablePaths.has(sourcePath) && targetPath !== sourcePath && incomingIndexableLinks.has(targetPath)) incomingIndexableLinks.set(targetPath, incomingIndexableLinks.get(targetPath) + 1);
+	const sourceUrl = new URL(sourcePath, siteOrigin);
+	const isIndexable = !noindex && indexablePaths.has(sourcePath);
+	const internalDestinations = new Set();
+	// La densité d’un catalogue de marque dépend des liens de son contenu principal.
+	// Le plafond bloquant et le contrôle du maillage couvrent toujours toute la page.
+	const brandMain = /^\/marques\/[^/]+\/$/.test(sourcePath) ? /<main\b[^>]*>[\s\S]*?<\/main>/i.exec(html) : null;
+	const brandContentDestinations = new Set();
+	for (const match of html.matchAll(/<a\s+[^>]*href="([^"]+)"/g)) {
+		let target;
+		try { target = new URL(decodeXml(match[1]), sourceUrl); } catch { continue; }
+		if (target.origin !== siteOrigin) continue;
+		const targetPath = normalizeInternalDestination(target.pathname);
+		if (['/calculateur/', '/graphe-preuve/'].includes(target.pathname) && target.search) errors.push(`${label}: lien de préremplissage bloqué par robots.txt ${match[1]}`);
+		if (targetPath === sourcePath) continue;
+		internalDestinations.add(targetPath);
+		if (brandMain && match.index >= brandMain.index && match.index < brandMain.index + brandMain[0].length) {
+			brandContentDestinations.add(targetPath);
 		}
-		if (!noindex && indexablePaths.has(sourcePath) && internalDestinations.size > maximumIndexableInternalDestinations) errors.push(`${label}: ${internalDestinations.size} destinations internes uniques, plafond ${maximumIndexableInternalDestinations} dépassé`);
-		else if (!noindex && indexablePaths.has(sourcePath) && internalDestinations.size > maximumIndexableInternalDestinationsBeforeWarning) warnings.push(`${label}: ${internalDestinations.size} destinations internes uniques, seuil d’alerte ${maximumIndexableInternalDestinationsBeforeWarning} dépassé`);
+		if (isIndexable && incomingIndexableLinks.has(targetPath)) incomingIndexableLinks.set(targetPath, incomingIndexableLinks.get(targetPath) + 1);
+	}
+	const warningDestinationCount = brandMain ? brandContentDestinations.size : internalDestinations.size;
+	if (isIndexable && internalDestinations.size > maximumIndexableInternalDestinations) errors.push(`${label}: ${internalDestinations.size} destinations internes uniques, plafond ${maximumIndexableInternalDestinations} dépassé`);
+	else if (isIndexable && warningDestinationCount > maximumIndexableInternalDestinationsBeforeWarning) {
+		const scope = brandMain ? ' dans le contenu principal' : '';
+		warnings.push(`${label}: ${warningDestinationCount} destinations internes uniques${scope}, seuil d’alerte ${maximumIndexableInternalDestinationsBeforeWarning} dépassé`);
+	}
 
 	for (const match of html.matchAll(/<a\s+([^>]*href="(\/go\/[^"]+)"[^>]*)>/g)) {
 		const attributes = match[1];
