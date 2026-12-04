@@ -23,16 +23,17 @@ const product: ToolProfileInput = {
 		"sourceLabel": "Carte technique CompatAir, valeurs déclarées par le fabricant ; pas une photographie du produit"
 	},
 	"editorial": {
-		"overview": "DEPRAG 344-440-31U, référence 384210B. Le tableau fabricant publie 1 100 L/min et une plage d’utilisation de 6,3 à 6,3 bar. Couple minimal : 3.5 Nm. Couple maximal : 8 Nm.",
+		"overview": "Le DEPRAG 344-440-31U code 384210B associe 3,5–8 Nm à 1 700 tr/min. Le 344-340-31U présente 3,5–6,5 Nm à 2 400 tr/min et le 344-740-31U change de porte-embout et de plage de couple. Le suffixe et le code guident le choix de l’unité intégrée.",
 		"verifiedFacts": [
-			"La note du tableau indique une pression de fonctionnement de 6,3 bar.",
-			"Consommation publiée en m³/min dans le tableau de la référence ; conversion × 1 000 en L/min, contrôlée avec la valeur CFM voisine.",
 			"Référence fabricant : 384210B.",
 			"Couple minimal : 3.5 Nm.",
 			"Couple maximal : 8 Nm.",
-			"Vitesse à vide : 1700 tr/min."
+			"Vitesse à vide : 1700 tr/min.",
+			"Consommation annoncée dans la documentation : 1,1 m³/min, régime non indiqué.",
+			"La note des performances indique 6,3 bar."
 		],
 		"limitations": [
+			"La colonne de consommation ne qualifie pas le régime permettant de dimensionner le débit.",
 			"Le couple et la vitesse correspondent à la colonne de cette référence commande, pas à l’ensemble de la famille.",
 			"Les broches intégrées nécessitent aussi le dimensionnement des auxiliaires de l’installation, qui ne sont pas inclus dans la consommation du moteur de vissage."
 		]
@@ -40,16 +41,16 @@ const product: ToolProfileInput = {
 	"specifications": [
 		{
 			"label": "Condition de pression",
-			"value": "La note du tableau indique une pression de fonctionnement de 6,3 bar.",
+			"value": "La note des performances indique 6,3 bar.",
 			"evidenceIds": [
 				"deprag-384210b-20260926"
 			]
 		},
 		{
 			"label": "Condition de consommation",
-			"value": "Consommation publiée en m³/min dans le tableau de la référence ; conversion × 1 000 en L/min, contrôlée avec la valeur CFM voisine.",
+			"value": "1,1 m³/min, régime non indiqué. La colonne de consommation ne qualifie pas le régime permettant de dimensionner le débit.",
 			"evidenceIds": [
-				"deprag-384210b-20260926"
+				"review-december3-2026-deprag-344-440-31u"
 			]
 		},
 		{
@@ -86,6 +87,13 @@ const product: ToolProfileInput = {
 			"evidenceIds": [
 				"deprag-384210b-20260926"
 			]
+		},
+		{
+			"label": "Débit documentaire et conditions",
+			"value": "1,1 m³/min, régime non indiqué. La colonne de consommation ne qualifie pas le régime permettant de dimensionner le débit.",
+			"evidenceIds": [
+				"review-december3-2026-deprag-344-440-31u"
+			]
 		}
 	],
 	"evidence": [
@@ -97,6 +105,16 @@ const product: ToolProfileInput = {
 			"retrievedAt": "2026-09-26",
 			"confidence": "A",
 			"notes": "Consommation publiée en m³/min dans le tableau de la référence ; conversion × 1 000 en L/min, contrôlée avec la valeur CFM voisine."
+		},
+		{
+			"id": "review-december3-2026-deprag-344-440-31u",
+			"sourceUrl": "https://www.deprag.com/fileadmin/bilder_content/emedia/broschueren_pics/emedia_schraubtechnik/D3130/D3130en.pdf#page=12",
+			"sourceLabel": "DEPRAG 344-440-31U, document relu le 3 décembre 2026",
+			"sourceType": "manual",
+			"sourceRole": "primary",
+			"retrievedAt": "2026-12-03",
+			"confidence": "B",
+			"notes": "SHA-256 du corps complet 9d445214624acd388e222274452a61e9bc2026c82f3d78fae74d146516a75dbd. DEPRAG, PDF p. 12. Le DEPRAG 344-440-31U code 384210B associe 3,5–8 Nm à 1 700 tr/min. Le 344-340-31U présente 3,5–6,5 Nm à 2 400 tr/min et le 344-740-31U change de porte-embout et de plage de couple. Le suffixe et le code guident le choix de l’unité intégrée. Débit publié : 1,1 m³/min, régime non indiqué. La note des performances indique 6,3 bar. La colonne de consommation ne qualifie pas le régime permettant de dimensionner le débit. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
 		}
 	],
 	"fieldSources": {
@@ -108,6 +126,9 @@ const product: ToolProfileInput = {
 		],
 		"airflowLpm": [
 			"deprag-384210b-20260926"
+		],
+		"airflowBasis": [
+			"review-december3-2026-deprag-344-440-31u"
 		]
 	},
 	"notes": [
@@ -117,7 +138,8 @@ const product: ToolProfileInput = {
 		"min": 1100,
 		"typical": 1100,
 		"max": 1100
-	}
+	},
+	"airflowBasis": "unqualified"
 };
 
 export default product;

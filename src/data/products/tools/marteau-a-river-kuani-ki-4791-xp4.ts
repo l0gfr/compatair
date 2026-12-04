@@ -29,21 +29,14 @@ const product: ToolProfileInput = {
 		}
 	},
 	"editorial": {
-		"overview": "KUANI KI-4791-XP4. Consommation moyenne publiée sans facteur de marche ni point de pression de mesure : aucun débit en charge déterministe ne peut être retenu. Cadence de frappe publiée (coups/min) : 1,800. Course du piston (mm) : 78.",
+		"overview": "KUANI KI-4791-XP4 : 1 800 coups/min, course 78 mm, longueur 211 mm et masse 1,40 kg. Le KI-4791-XP3 est plus court de 25 mm avec une course de 73 mm. Le KI-4791A-XS4 droit mesure 256 mm et frappe à 1 740 coups/min.",
 		"verifiedFacts": [
-			"Cadence de frappe publiée (coups/min) : 1,800.",
-			"Course du piston (mm) : 78.",
-			"Longueur totale (mm) : 211.",
-			"Entrée d’air (pouce) : 1/4.",
-			"Diamètre intérieur de tuyau (pouce) : 3/8.",
-			"Consommation moyenne publiée (L/min) : 350.",
-			"Masse nette (kg) : 1.40."
+			"KUANI KI-4791-XP4 : 1 800 coups/min, course 78 mm, longueur 211 mm et masse 1,40 kg.",
+			"Le KI-4791-XP3 est plus court de 25 mm avec une course de 73 mm. Le KI-4791A-XS4 droit mesure 256 mm et frappe à 1 740 coups/min.",
+			"La moyenne publiée du XP4 est de 12,4 cfm (350 L/min)."
 		],
 		"limitations": [
-			"Consommation moyenne publiée sans facteur de marche ni point de pression de mesure : aucun débit en charge déterministe ne peut être retenu.",
-			"La consommation est explicitement une moyenne ; le facteur de marche, le régime en charge et le point de pression de mesure ne sont pas publiés dans ce tableau.",
-			"La référence est documentée dans le catalogue KUANI 202310-001-R2-2503 ; aucune disponibilité actuelle ni performance en usage continu n’est déduite.",
-			"Édition et source identifiées, disponibilité actuelle à confirmer. Vérifier la notice et la configuration exacte livrée."
+			"La consommation moyenne ne donne ni pression d’essai ni débit en charge."
 		]
 	},
 	"specifications": [
@@ -51,7 +44,7 @@ const product: ToolProfileInput = {
 			"label": "Cadence de frappe publiée (coups/min)",
 			"value": "1,800",
 			"evidenceIds": [
-				"october3c-tools-kuani-catalog-2503-p66"
+				"review-december3-2026-marteau-a-river-kuani-ki-4791-xp4"
 			]
 		},
 		{
@@ -65,7 +58,7 @@ const product: ToolProfileInput = {
 			"label": "Longueur totale (mm)",
 			"value": "211",
 			"evidenceIds": [
-				"october3c-tools-kuani-catalog-2503-p66"
+				"review-december3-2026-marteau-a-river-kuani-ki-4791-xp4"
 			]
 		},
 		{
@@ -121,6 +114,16 @@ const product: ToolProfileInput = {
 			"retrievedAt": "2026-10-03",
 			"confidence": "B",
 			"notes": "SHA-256 de la réponse source : 569aacfbb59d7f84482da0eff26f47c6a89293c02b85c46fc33d30338b0a6bba. Caractéristiques déclarées par le fabricant, sans essai physique CompatAir."
+		},
+		{
+			"id": "review-december3-2026-marteau-a-river-kuani-ki-4791-xp4",
+			"sourceUrl": "https://www.kuani.com/TW/ImgKuani/%E7%B6%9C%E5%90%88%E5%9E%8B%E9%8C%84%20202310-001-R2-2503%20%E5%A3%93%E7%B8%AE.pdf#page=66",
+			"sourceLabel": "KUANI KI-4791-XP4, document relu le 3 décembre 2026",
+			"sourceType": "manual",
+			"sourceRole": "primary",
+			"retrievedAt": "2026-12-03",
+			"confidence": "B",
+			"notes": "SHA-256 du corps complet 569aacfbb59d7f84482da0eff26f47c6a89293c02b85c46fc33d30338b0a6bba. Catalogue KUANI, page PDF 66 relue visuellement. KUANI KI-4791-XP4 : 1 800 coups/min, course 78 mm, longueur 211 mm et masse 1,40 kg. Le KI-4791-XP3 est plus court de 25 mm avec une course de 73 mm. Le KI-4791A-XS4 droit mesure 256 mm et frappe à 1 740 coups/min. La moyenne publiée du XP4 est de 12,4 cfm (350 L/min). Les chiffres 1 740 coups/min et 256 mm appartiennent à XS4. Le choix dépend de la course, de l’encombrement et de la poignée. La pression et le régime en charge restent indéterminés."
 		}
 	],
 	"fieldSources": {
@@ -135,7 +138,7 @@ const product: ToolProfileInput = {
 		]
 	},
 	"notes": [
-		"Consommation moyenne publiée sans facteur de marche ni point de pression de mesure : aucun débit en charge déterministe ne peut être retenu."
+		"La table exacte est celle située sous le modèle à poignée XP4, page imprimée 129. La moyenne publiée reste documentaire."
 	]
 };
 

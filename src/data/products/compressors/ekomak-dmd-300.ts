@@ -16,13 +16,7 @@ const product: CompressorInput = {
   },
   "maxPressureBar": 13,
   "maxPressureBasis": "selected-working-pressure-ceiling",
-  "fadCurve": [
-    {
-      "pressureBar": 13,
-      "litersPerMinute": 2783.333
-    }
-  ],
-  "dutyCycle": 1,
+  "fadCurve": [],
   "powerKw": 22,
   "oilType": "oil",
   "confidence": "B",
@@ -56,10 +50,10 @@ const product: CompressorInput = {
       ]
     },
     {
-      "label": "Air livré à 13 bar",
-      "value": "2 783,333 L/min",
+      "label": "FAD documentaire aux conditions de référence",
+      "value": "167 m³/h. Pression d’essai absente du tableau.",
       "evidenceIds": [
-        "october4c-ekomak-dmd-leaflet-2-p5"
+        "review-december3-2026-ekomak-dmd-300"
       ]
     },
     {
@@ -70,10 +64,10 @@ const product: CompressorInput = {
       ]
     },
     {
-      "label": "Cycle de service déclaré",
-      "value": "100 %",
+      "label": "Cycle de service de l’élément à vis",
+      "value": "100 % pour l’élément. Taux du groupe à confirmer.",
       "evidenceIds": [
-        "october4c-ekomak-dmd-leaflet-2-p2"
+        "review-december3-2026-ekomak-dmd-300"
       ]
     },
     {
@@ -85,12 +79,14 @@ const product: CompressorInput = {
     }
   ],
   "editorial": {
-    "overview": "Ekomak DMD 300. 2 783,333 L/min déclarés à 13 bar. Configuration constructeur : DMD 300.",
+    "overview": "Ekomak, brochure constructeur p. 5. Le DMD 300 est donné pour 167 m³/h sur le rang de pression maximale 13 bar et dans la colonne de débit aux conditions de référence. Les DMD 200 et DMD 400 ont leurs propres lignes et puissances nominales. Le tableau distingue également base, version avec sécheur et montage sur cuve. La pression de mesure associée au débit de ce rang n’est pas donnée séparément. Le cycle de 100 % est indiqué pour l’élément à vis et reste hors du calcul de service continu du groupe.",
     "verifiedFacts": [
       "Pression de la configuration documentée : 13 bar.",
-      "FAD sous pression identifié séparément des valeurs d’aspiration : 2 783,333 L/min déclarés à 13 bar."
+      "FAD déclaré aux conditions de référence : 167 m³/h. Pression maximale de la version : 13 bar."
     ],
     "limitations": [
+      "Le débit déclaré reste documentaire tant que sa pression de mesure n’est pas confirmée.",
+      "Le taux de marche du groupe reste indéterminé.",
       "Modèle de base sélectionné ; options de cuve et de séchage non transformées en nouvelles références. Cuve et fréquence électrique non qualifiées.",
       "Aucune interpolation de FAD, aucun essai physique CompatAir ; disponibilité et raccordement local à confirmer.",
       "Cuve non documentée : l’autonomie et le volume de stockage ne peuvent pas être conclus à partir de ce profil.",
@@ -117,6 +113,16 @@ const product: CompressorInput = {
       "retrievedAt": "2026-10-04",
       "confidence": "B",
       "notes": "SHA-256 609ea406512a3dadefd878925a1b50486dc5b4dbe0f307b41f2a45cd726584b8 de la réponse HTTP originale. Données déclarées ; aucun essai physique CompatAir."
+    },
+    {
+      "id": "review-december3-2026-ekomak-dmd-300",
+      "sourceUrl": "https://www.ekomak.com/content/dam/brands/ekomak/products-bp-structure/oil-injected-screw-compressor/ivr/eko-8-22-x-vst/eko-16-22-x-vst/leaflet/Ekomak%20DMD%20200-400%20EKO%2016-22X%20VST%20Sales%20Leaflet%20EN%206999970200.pdf#page=5",
+      "sourceLabel": "Ekomak DMD 300, document relu le 3 décembre 2026",
+      "sourceType": "manual",
+      "sourceRole": "primary",
+      "retrievedAt": "2026-12-03",
+      "confidence": "B",
+      "notes": "SHA-256 du corps complet 609ea406512a3dadefd878925a1b50486dc5b4dbe0f307b41f2a45cd726584b8. Ekomak, brochure constructeur p. 5. Le DMD 300 est donné pour 167 m³/h sur le rang de pression maximale 13 bar et dans la colonne de débit aux conditions de référence. Les DMD 200 et DMD 400 ont leurs propres lignes et puissances nominales. Le tableau distingue également base, version avec sécheur et montage sur cuve. La pression de mesure associée au débit de ce rang n’est pas donnée séparément. Le cycle de 100 % est indiqué pour l’élément à vis et reste hors du calcul de service continu du groupe."
     }
   ],
   "fieldSources": {
@@ -130,15 +136,12 @@ const product: CompressorInput = {
       "october4c-ekomak-dmd-leaflet-2-p5"
     ],
     "fadCurve": [
-      "october4c-ekomak-dmd-leaflet-2-p5"
+      "review-december3-2026-ekomak-dmd-300"
     ],
     "powerKw": [
       "october4c-ekomak-dmd-leaflet-2-p5"
     ],
     "oilType": [
-      "october4c-ekomak-dmd-leaflet-2-p2"
-    ],
-    "dutyCycle": [
       "october4c-ekomak-dmd-leaflet-2-p2"
     ]
   },

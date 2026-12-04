@@ -9,11 +9,9 @@ const product: ToolProfileInput = {
 	"categoryId": "ponceuse-orbitale",
 	"category": "ponceuse-orbitale",
 	"label": "Shinano SI-3103BM",
-	"demandModel": "fixed-flow",
+	"demandModel": "variable-volume",
 	"workingPressureBar": {
-		"min": 6.3,
-		"typical": 6.3,
-		"max": 6.3
+		"typical": 6.3
 	},
 	"confidence": "B",
 	"image": {
@@ -23,16 +21,18 @@ const product: ToolProfileInput = {
 		"sourceLabel": "Carte technique CompatAir, valeurs déclarées par le fabricant ; pas une photographie du produit"
 	},
 	"editorial": {
-		"overview": "Shinano SI-3103BM, référence SI-3103BM. Le tableau fabricant publie 474 L/min et une plage d’utilisation de 6,3 à 6,3 bar. Version et équipement : Plateau 125 mm, autoagrippant (Velcro) ; orbite 5 mm ; version Heavy Duty. Vitesse à vide publiée : 9000 tr/min.",
+		"overview": "Le SI-3103BM annonce un plateau autoagrippant de 125 mm, une orbite de 5 mm et 9 000 tr/min. Le SI-3103B du même bloc est fourni avec un plateau cuir. Le suffixe M qualifie le support d’abrasif à commander.",
 		"verifiedFacts": [
 			"Le catalogue général 2025, page PDF 43 (page imprimée 83), indique 0,63 MPa, soit 6,3 bar, outil en fonctionnement et commande entièrement actionnée.",
-			"Consommation maximale, colonne Max Air Consumption : 16.8 CFM / 7.9 L/s, soit 474 L/min. Tableau partagé uniquement entre les références nommées par Shinano.",
 			"Référence fabricant : SI-3103BM.",
 			"Version et équipement : Plateau 125 mm, autoagrippant (Velcro) ; orbite 5 mm ; version Heavy Duty.",
 			"Vitesse à vide publiée : 9000 tr/min.",
-			"Masse publiée : 1.18 kg."
+			"Masse publiée : 1.18 kg.",
+			"Consommation annoncée dans la documentation : 7,9 L/s au maximum et 1,3 L/s en moyenne.",
+			"Consigne de service de la notice p. 43, à l’outil en fonctionnement : 0,63 MPa."
 		],
 		"limitations": [
+			"Le document ne rattache pas le débit à une pression de mesure appariée.",
 			"Caractéristiques déclarées par Shinano, sans essai physique CompatAir.",
 			"La consommation moyenne, lorsqu’elle est également publiée, n’est pas utilisée à la place de la consommation de référence.",
 			"La taille de raccord ne suffit pas à établir son profil de filetage ; vérifier la version livrée."
@@ -41,16 +41,16 @@ const product: ToolProfileInput = {
 	"specifications": [
 		{
 			"label": "Condition de pression",
-			"value": "Le catalogue général 2025, page PDF 43 (page imprimée 83), indique 0,63 MPa, soit 6,3 bar, outil en fonctionnement et commande entièrement actionnée.",
+			"value": "Consigne de service de la notice p. 43, à l’outil en fonctionnement : 0,63 MPa.",
 			"evidenceIds": [
 				"shinano-si-3103bm-20260926-workingpressurebar-1"
 			]
 		},
 		{
 			"label": "Condition de consommation",
-			"value": "Consommation maximale, colonne Max Air Consumption : 16.8 CFM / 7.9 L/s, soit 474 L/min. Tableau partagé uniquement entre les références nommées par Shinano.",
+			"value": "7,9 L/s au maximum et 1,3 L/s en moyenne. Le document ne rattache pas le débit à une pression de mesure appariée.",
 			"evidenceIds": [
-				"shinano-si-3103bm-20260926"
+				"review-december3-2026-shinano-si-3103bm"
 			]
 		},
 		{
@@ -73,6 +73,13 @@ const product: ToolProfileInput = {
 			"evidenceIds": [
 				"shinano-si-3103bm-20260926"
 			]
+		},
+		{
+			"label": "Débit documentaire et conditions",
+			"value": "7,9 L/s au maximum et 1,3 L/s en moyenne. Le document ne rattache pas le débit à une pression de mesure appariée.",
+			"evidenceIds": [
+				"review-december3-2026-shinano-si-3103bm"
+			]
 		}
 	],
 	"evidence": [
@@ -93,6 +100,16 @@ const product: ToolProfileInput = {
 			"retrievedAt": "2026-09-26",
 			"confidence": "A",
 			"notes": "Pression publiée outil en fonctionnement, tableau Air Supply System. Ce modèle figure dans le même catalogue."
+		},
+		{
+			"id": "review-december3-2026-shinano-si-3103bm",
+			"sourceUrl": "https://shinanoinc.com/wp-content/uploads/SHINANO_General-Catalog_2025.pdf#page=11",
+			"sourceLabel": "Shinano SI-3103BM, document relu le 3 décembre 2026",
+			"sourceType": "manual",
+			"sourceRole": "primary",
+			"retrievedAt": "2026-12-03",
+			"confidence": "B",
+			"notes": "SHA-256 du corps complet 03b3841b7d1e4a2df2330b806ac10d0e67067766a4b3daaca3f7da7e4ebc0e6b. Shinano, PDF p. 11. Le SI-3103BM annonce un plateau autoagrippant de 125 mm, une orbite de 5 mm et 9 000 tr/min. Le SI-3103B du même bloc est fourni avec un plateau cuir. Le suffixe M qualifie le support d’abrasif à commander. Débit publié : 7,9 L/s au maximum et 1,3 L/s en moyenne. Consigne de service de la notice p. 43, à l’outil en fonctionnement : 0,63 MPa. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
 		}
 	],
 	"fieldSources": {
@@ -101,19 +118,12 @@ const product: ToolProfileInput = {
 		],
 		"workingPressureBar": [
 			"shinano-si-3103bm-20260926-workingpressurebar-1"
-		],
-		"airflowLpm": [
-			"shinano-si-3103bm-20260926"
 		]
 	},
 	"notes": [
 		"Données déclarées par le fabricant ; aucune mesure physique CompatAir."
 	],
-	"airflowLpm": {
-		"min": 474,
-		"typical": 474,
-		"max": 474
-	}
+	"demandExplanation": "Le document ne rattache pas le débit à une pression de mesure appariée."
 };
 
 export default product;

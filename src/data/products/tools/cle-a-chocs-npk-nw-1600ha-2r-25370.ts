@@ -9,18 +9,10 @@ const product: ToolProfileInput = {
 	"brand": "NPK",
 	"model": "NW-1600HA(2R)",
 	"mpn": "25370",
-	"demandModel": "fixed-flow",
+	"demandModel": "variable-volume",
 	"workingPressureBar": {
-		"min": 6,
-		"typical": 6,
-		"max": 6
+		"typical": 6
 	},
-	"airflowLpm": {
-		"min": 150,
-		"typical": 150,
-		"max": 150
-	},
-	"airflowBasis": "average",
 	"confidence": "B",
 	"image": {
 		"src": "/images/products/cle-a-chocs-npk-nw-1600ha-2r-25370.webp",
@@ -37,15 +29,14 @@ const product: ToolProfileInput = {
 		}
 	},
 	"editorial": {
-		"overview": "NPK NW-1600HA(2R), code 25370. Le tableau publie une consommation moyenne de 0,15 m³/min, soit 150 L/min. Pression de référence retenue : 6 bar.",
+		"overview": "Code NPK 25370, carré de 12,7 mm et vitesse à vide de 5 000 tr/min. L’enclume allongée porte l’outil à 245 mm, contre 195 mm pour le NW-1600HA(R) de code 25362. Le NW-1600SA(R) plus compact mesure 165 mm et tourne à 6 500 tr/min.",
 		"verifiedFacts": [
-			"Référence complète imprimée : 25370, page PDF 6.",
-			"Consommation moyenne publiée : 150 L/min après conversion de l’unité originale.",
-			"Use appropriate air pressure (0.6 MPa at the tool), impact-wrench instructions, PDF page 4."
+			"Code NPK 25370, carré de 12,7 mm et vitesse à vide de 5 000 tr/min.",
+			"L’enclume allongée porte l’outil à 245 mm, contre 195 mm pour le NW-1600HA(R) de code 25362. Le NW-1600SA(R) plus compact mesure 165 mm et tourne à 6 500 tr/min.",
+			"La ligne donne une moyenne de 0,15 m³/min (5,3 ft³/min). La consigne de service de la gamme est 0,6 MPa à l’outil."
 		],
 		"limitations": [
-			"Une moyenne ne permet pas de conclure sur le débit continu ou la pointe : le moteur conserve insufficient_data tant que le régime de consommation n’est pas documenté.",
-			"La disponibilité actuelle, les accessoires inclus et les conditions de sécurité doivent être confirmés sur la notice de cette référence."
+			"La consigne de 0,6 MPa et la consommation moyenne proviennent de rubriques différentes. Le besoin en charge reste à mesurer."
 		]
 	},
 	"specifications": [
@@ -72,9 +63,16 @@ const product: ToolProfileInput = {
 		},
 		{
 			"label": "Condition de pression au poste",
-			"value": "0,6 MPa à l’outil, consigne pour les clés à chocs",
+			"value": "0,6 MPa, consigne à l’outil. Pression d’essai de la moyenne absente du tableau.",
 			"evidenceIds": [
-				"documented-20260930-npk-2026"
+				"review-december3-2026-cle-a-chocs-npk-nw-1600ha-2r-25370"
+			]
+		},
+		{
+			"label": "Longueur avec enclume longue",
+			"value": "245 mm",
+			"evidenceIds": [
+				"review-december3-2026-cle-a-chocs-npk-nw-1600ha-2r-25370"
 			]
 		}
 	],
@@ -88,26 +86,33 @@ const product: ToolProfileInput = {
 			"retrievedAt": "2026-09-30",
 			"confidence": "B",
 			"notes": "Document constructeur consulté le 2026-09-30. SHA-256 bd5e6718ea1d625e053449706fd6e72b801cd772ef6c74826614889dfb8ca90c. La transcription et les pages PDF sont versionnées dans le lot documentaire. Le lieu d’hébergement ne constitue pas une validation indépendante."
+		},
+		{
+			"id": "review-december3-2026-cle-a-chocs-npk-nw-1600ha-2r-25370",
+			"sourceUrl": "https://www.npk-en.com/app/download/10804376570/NPK_air_tool_catologue_apr2026.pdf?t=1777353985",
+			"sourceLabel": "NPK NW-1600HA(2R), document relu le 3 décembre 2026",
+			"sourceType": "manual",
+			"sourceRole": "primary",
+			"retrievedAt": "2026-12-03",
+			"confidence": "B",
+			"notes": "SHA-256 du corps complet bd5e6718ea1d625e053449706fd6e72b801cd772ef6c74826614889dfb8ca90c. Catalogue NPK, tableau de la page PDF 6 et guide du choix des clés. Code NPK 25370, carré de 12,7 mm et vitesse à vide de 5 000 tr/min. L’enclume allongée porte l’outil à 245 mm, contre 195 mm pour le NW-1600HA(R) de code 25362. Le NW-1600SA(R) plus compact mesure 165 mm et tourne à 6 500 tr/min. La ligne donne une moyenne de 0,15 m³/min (5,3 ft³/min). La consigne de service de la gamme est 0,6 MPa à l’outil. La version longue répond à un accès en retrait. La pression de mesure de la moyenne reste inconnue."
 		}
 	],
 	"fieldSources": {
 		"mpn": [
 			"documented-20260930-npk-2026"
 		],
-		"airflowLpm": [
-			"documented-20260930-npk-2026"
-		],
 		"workingPressureBar": [
-			"documented-20260930-npk-2026"
+			"review-december3-2026-cle-a-chocs-npk-nw-1600ha-2r-25370"
 		],
-		"airflowBasis": [
-			"documented-20260930-npk-2026"
+		"demandExplanation": [
+			"review-december3-2026-cle-a-chocs-npk-nw-1600ha-2r-25370"
 		]
 	},
 	"notes": [
-		"consommation moyenne ; aucune conversion en consommation en charge n’est effectuée.",
-		"Pression publiée en MPa : 0.6."
-	]
+		"Consommation moyenne documentaire. Le débit en charge et ses conditions restent à établir."
+	],
+	"demandExplanation": "Consommation moyenne documentaire. Le débit en charge et ses conditions restent à établir."
 };
 
 export default product;

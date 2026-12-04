@@ -19,10 +19,10 @@ describe('public catalog data governance', () => {
 			compressor_count: 5159,
 			tool_count: 20087,
 			explorable_combination_count: 103_628_833,
-			fixed_flow_tool_count: 8778,
-			fixed_verdict_count: 45_285_702,
-			parametric_tool_count: 11309,
-			parametric_combination_count: 58_343_131,
+			fixed_flow_tool_count: 8734,
+			fixed_verdict_count: 45_058_706,
+			parametric_tool_count: 11353,
+			parametric_combination_count: 58_570_127,
 			parametric_inputs: ['action_rate', 'volume_and_target_time'],
 		});
 	});

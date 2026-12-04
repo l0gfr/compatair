@@ -1,3 +1,4 @@
+import { beforeDecember3ReserveReview } from '../../tests/fixtures/catalog-before-2026-12-03.mjs';
 import { applyReservedNovember3Followup } from './reviewed-catalog-amendments-2026-11-03-reserved.mjs';
 import { applyReservedOctober31Followup } from './reviewed-catalog-amendments-2026-10-31-reserved.mjs';
 import { applyReviewedOctober25Amendment } from './reviewed-catalog-amendments-2026-10-25.mjs';
@@ -56,8 +57,8 @@ describe('700 additional documented manufacturer references', () => {
   expect(expansion.tools.filter(p => p.demandModel === 'per-action')).toHaveLength(63);
  });
  it('reproduces the published products and every critical field from source transcriptions', () => {
-  for (const p of expansion.compressors) expect(compressors.find(x => x.id === p.id)).toEqual(compressorSchema.parse(withReviewedSources(p)));
-  for (const p of expansion.tools) expect(tools.find(x => x.id === p.id)).toEqual({ ...toolProfileSchema.parse(withReviewedSources(p)), category: toolCategoryLabel(withReviewedSources(p).categoryId) });
+  for (const p of expansion.compressors) expect(beforeDecember3ReserveReview(compressors.find(x => x.id === p.id))).toEqual(compressorSchema.parse(withReviewedSources(p)));
+  for (const p of expansion.tools) expect(beforeDecember3ReserveReview(tools.find(x => x.id === p.id))).toEqual({ ...toolProfileSchema.parse(withReviewedSources(p)), category: toolCategoryLabel(withReviewedSources(p).categoryId) });
  });
  it('rejects a relocation that would overwrite an unreviewed source observation', () => {
   const original = expansion.compressors.find(product => relocations.has(product.id) && !['aircraft-airboy-131-of-e', 'aircraft-airboy-186-of-e', 'aircraft-airboy-262-e'].includes(product.id));

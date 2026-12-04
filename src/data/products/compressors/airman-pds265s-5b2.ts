@@ -37,113 +37,135 @@ const product: CompressorInput = {
       "label": "Configuration constructeur",
       "value": "Box",
       "evidenceIds": [
-        "october8-airman-model-pds265s-5b2-p1"
+        "review-december3-2026-airman-pds265s-5b2"
       ]
     },
     {
       "label": "Pression du point documentaire",
       "value": "6,9 bar",
       "evidenceIds": [
-        "october8-airman-model-pds265s-5b2-p1"
+        "review-december3-2026-airman-pds265s-5b2"
       ]
     },
     {
       "label": "Débit restitué déclaré à 6,9 bar",
       "value": "7 500 L/min (7,5 m3/min publiés)",
       "evidenceIds": [
-        "october8-airman-model-pds265s-5b2-p1"
+        "review-december3-2026-airman-pds265s-5b2"
       ]
     },
     {
       "label": "Cuve de stockage",
       "value": "Non qualifiée en litres",
       "evidenceIds": [
-        "october8-airman-model-pds265s-5b2-p1"
+        "review-december3-2026-airman-pds265s-5b2"
       ]
     },
     {
       "label": "Type d’équipement publié dans la série",
       "value": "Box",
       "evidenceIds": [
-        "october8-airman-standard-p1"
+        "review-december3-2026-airman-pds265s-5b2"
       ]
     },
     {
       "label": "Motorisation thermique publiée",
       "value": "4TNV98T-NHK",
       "evidenceIds": [
-        "october8-airman-model-pds265s-5b2-p1"
+        "review-december3-2026-airman-pds265s-5b2"
       ]
     },
     {
       "label": "Constructeur du moteur",
       "value": "YANMAR",
       "evidenceIds": [
-        "october8-airman-model-pds265s-5b2-p1"
+        "review-december3-2026-airman-pds265s-5b2"
       ]
     },
     {
       "label": "Norme d’émissions déclarée",
       "value": "JPN Stage 2",
       "evidenceIds": [
-        "october8-airman-model-pds265s-5b2-p1"
+        "review-december3-2026-airman-pds265s-5b2"
       ]
     },
     {
-      "label": "Puissance du moteur thermique, kW/HP et régime natifs",
-      "value": "61.2 [82.1] / 2500",
+      "label": "Moteur thermique AIRMAN Asia",
+      "value": "61,2 kW et 83,2 PS à 2 500 tr/min",
       "evidenceIds": [
-        "october8-airman-model-pds265s-5b2-p1"
+        "review-december3-2026-airman-pds265s-5b2"
       ]
     },
     {
-      "label": "Dimensions publiées, mm",
-      "value": "2050×1200×1250",
+      "label": "Dimensions AIRMAN Asia, mm",
+      "value": "2050 × 1200 × 1250",
       "evidenceIds": [
-        "october8-airman-model-pds265s-5b2-p1"
+        "review-december3-2026-airman-pds265s-5b2"
       ]
     },
     {
-      "label": "Masse à sec et en service publiées, kg",
-      "value": "1150 (1290)",
+      "label": "Masse AIRMAN Asia à sec et en service, kg",
+      "value": "1140 (1290)",
       "evidenceIds": [
-        "october8-airman-model-pds265s-5b2-p1"
+        "review-december3-2026-airman-pds265s-5b2"
       ]
     },
     {
       "label": "Niveau de pression sonore publié, dB(A)",
       "value": "69",
       "evidenceIds": [
-        "october8-airman-model-pds265s-5b2-p1"
+        "review-december3-2026-airman-pds265s-5b2"
       ]
     },
     {
       "label": "Conditions de mesure acoustique",
       "value": "Sound pressure level is measured at 7m in 4 directions average.",
       "evidenceIds": [
-        "october8-airman-model-pds265s-5b2-p1"
+        "review-december3-2026-airman-pds265s-5b2"
       ]
     },
     {
       "label": "Robinets de sortie d’air publiés",
       "value": "3/4\"×4, 2\"×1(OP)",
       "evidenceIds": [
-        "october8-airman-model-pds265s-5b2-p1"
+        "review-december3-2026-airman-pds265s-5b2"
       ]
     },
     {
       "label": "Masse en service ou nette publiée",
       "value": "1 290 kg",
       "evidenceIds": [
+        "review-december3-2026-airman-pds265s-5b2"
+      ]
+    },
+    {
+      "label": "Puissance du moteur thermique, kW/HP et régime natifs (fiche japonaise historique)",
+      "value": "61.2 [82.1] / 2500",
+      "evidenceIds": [
+        "october8-airman-model-pds265s-5b2-p1"
+      ]
+    },
+    {
+      "label": "Dimensions publiées, mm (fiche japonaise historique)",
+      "value": "2050×1200×1250",
+      "evidenceIds": [
+        "october8-airman-model-pds265s-5b2-p1"
+      ]
+    },
+    {
+      "label": "Masse à sec et en service publiées, kg (fiche japonaise historique)",
+      "value": "1150 (1290)",
+      "evidenceIds": [
         "october8-airman-model-pds265s-5b2-p1"
       ]
     }
   ],
   "editorial": {
-    "overview": "AIRMAN PDS265S-5B2. 7 500 L/min déclarés à 6,9 bar. Configuration publiée : Box.",
+    "overview": "AIRMAN Asia et brochure commune p. 3. PDS265S-5B2 en caisson, 2 050 × 1 200 × 1 250 mm, 1 290 kg en service et 7,5 m³/min à 0,69 MPa. La fiche régionale donne 1 140 kg à sec et le relevé constructeur historique 1 150 kg. Le PDS265S-4B2 est la remorque de 1 500 kg en service. Le PDS265S-5C3 correspond à une autre motorisation et à la norme JPN Stage 3. Le choix dépend du transport, de l’encombrement et de la configuration.",
     "verifiedFacts": [
       "Débit réellement livré identifié séparément du déplacement : 7 500 L/min déclarés à 6,9 bar.",
-      "Plafond documentaire du point retenu : 6,9 bar."
+      "Plafond documentaire du point retenu : 6,9 bar.",
+      "Masse en service publiée : 1290 kg. Fiche AIRMAN Asia : 2050 × 1200 × 1250 mm."
     ],
     "limitations": [
       "La pression nominale de fonctionnement qualifie le point FAD ; elle ne prouve pas le maximum mécanique.",
@@ -153,7 +175,8 @@ const product: CompressorInput = {
       "Aucune interpolation de débit, aucun essai physique CompatAir ; disponibilité et raccordement local à confirmer.",
       "Cycle de service non documenté : une compatibilité continue ne peut pas être conclue à partir de ce seul profil.",
       "Cuve non qualifiée en litres : l’autonomie ne peut pas être conclue à partir de ce profil.",
-      "Le point de pression ne prouve pas le maximum matériel ; au-delà, le verdict doit rester données insuffisantes."
+      "Le point de pression ne prouve pas le maximum matériel ; au-delà, le verdict doit rester données insuffisantes.",
+      "L’ancienne fiche japonaise est conservée comme preuve historique. Les différences de dimensions ou de masse à sec sont indiquées pour éviter de les appliquer au modèle livré."
     ]
   },
   "evidence": [
@@ -176,26 +199,49 @@ const product: CompressorInput = {
       "retrievedAt": "2026-10-08",
       "confidence": "B",
       "notes": "SHA-256 fdc251e481dd7c943cc7e0865a85d4b179d1205a6b14dac132994ce5a3738406 de la réponse HTTP originale. Données déclarées ; aucun essai physique CompatAir."
+    },
+    {
+      "id": "review-december3-2026-airman-pds265s-5b2-catalogue",
+      "sourceUrl": "https://airman-asia.com/webs/files/catalog/20/download/AIRMAN%20Portable%20Air%20Compressor%202025_2503%28R%29_1760660210.pdf#page=3",
+      "sourceLabel": "AIRMAN, catalogue commun, page PDF 3",
+      "sourceType": "manual",
+      "sourceRole": "primary",
+      "retrievedAt": "2026-12-03",
+      "confidence": "B",
+      "notes": "SHA-256 du corps complet 5bc1a213be2ee767083f6664317a51056e961bcb7ab389ef50c59f2736ecf97b. Rang et montage relus."
+    },
+    {
+      "id": "review-december3-2026-airman-pds265s-5b2",
+      "sourceUrl": "https://airman-asia.com/product.php?catid=1&id=21",
+      "sourceLabel": "AIRMAN PDS265S-5B2, document relu le 3 décembre 2026",
+      "sourceType": "manufacturer",
+      "sourceRole": "primary",
+      "retrievedAt": "2026-12-03",
+      "confidence": "B",
+      "notes": "SHA-256 du corps complet b55471644d6e49f8d8cd624172852329b981fe388c1355d4f729abeff71e7b83. AIRMAN Asia et brochure commune p. 3. PDS265S-5B2 en caisson, 2 050 × 1 200 × 1 250 mm, 1 290 kg en service et 7,5 m³/min à 0,69 MPa. La fiche régionale donne 1 140 kg à sec et le relevé constructeur historique 1 150 kg. Le PDS265S-4B2 est la remorque de 1 500 kg en service. Le PDS265S-5C3 correspond à une autre motorisation et à la norme JPN Stage 3. Le choix dépend du transport, de l’encombrement et de la configuration."
     }
   ],
   "fieldSources": {
     "model": [
-      "october8-airman-model-pds265s-5b2-p1"
+      "review-december3-2026-airman-pds265s-5b2"
     ],
     "maxPressureBar": [
-      "october8-airman-model-pds265s-5b2-p1"
+      "review-december3-2026-airman-pds265s-5b2"
     ],
     "maxPressureBasis": [
-      "october8-airman-model-pds265s-5b2-p1"
+      "review-december3-2026-airman-pds265s-5b2"
     ],
     "fadCurve": [
-      "october8-airman-model-pds265s-5b2-p1"
+      "review-december3-2026-airman-pds265s-5b2"
     ],
     "weightKg": [
-      "october8-airman-model-pds265s-5b2-p1"
+      "review-december3-2026-airman-pds265s-5b2"
     ],
     "oilType": [
-      "october8-airman-model-pds265s-5b2-p1"
+      "review-december3-2026-airman-pds265s-5b2"
+    ],
+    "mobility": [
+      "review-december3-2026-airman-pds265s-5b2-catalogue"
     ]
   },
   "notes": [

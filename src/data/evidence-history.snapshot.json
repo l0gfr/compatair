@@ -773535,7 +773535,1647 @@
         "confidence": "B",
         "notes": "Fiche exacte AIRMAN Asia 285, tableau complet et voisine airman-pds185sc-5c5 relus. FAD de 5,2 m³/min et pression de fonctionnement de 0,7 MPa sont appariés dans la même ligne, soit 5 200 L/min à 7 bar. Les masses à sec/en service restent séparées. La longueur1 970 mm de la fiche Asia diffère du1 850 mm historique japonais, conservé comme transcription datée ; aucun arbitrage silencieux entre marchés. Les5C5/7C5 diffèrent par hauteur 1 080/1 300 mm, masses 765 (860)/835 (935) kg et carburant 90/92 L, pas par le FAD. Le service continu, la cuve et le maximum mécanique restent non qualifiés. GET complet SHA-256 a62907fc8e7a8bb40c9e8dc4812bdf64898e20f577bf43dd6b4ffe8730865bc7."
       }
+    },
+    {
+      "id": "added:aircraft-airprofi-403-90-v:review-december3-2026-aircraft-airprofi-403-90-v:2026-12-03",
+      "evidenceId": "review-december3-2026-aircraft-airprofi-403-90-v",
+      "productId": "aircraft-airprofi-403-90-v",
+      "productType": "compressor",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "901ec1fe01c5d6c3d6deb99e134c8f1a939f3c187ab5e2e337b6e5f0154d1a2b",
+      "snapshot": {
+        "id": "review-december3-2026-aircraft-airprofi-403-90-v",
+        "sourceUrl": "https://www.vaentek.de/WebRoot/Store22/Shops/93216177/61FD/5955/0240/FB5B/7B7E/0A0C/6D10/77D5/AC_BA_AIRPROFI_401_853_DE4.pdf#page=9",
+        "sourceLabel": "Aircraft AIRPROFI 403/90 V, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 106d307937d02d330e53860b8e95d7278248ed5bb397e29d674303426883d065. Notice originale Aircraft p. 9, article 2018434. Le rang donne 90 L, 400 V et environ 285 L/min de remplissage à 6 bar. La puissance en sortie est 2,2 kW pour 2,76 kW absorbés. Le 401/90 V partage l’encombrement selon le manuel, mais utilise 230 V et annonce environ 266 L/min de remplissage. Les deux puissances et les volumes aident à choisir le raccordement. La capacité de remplissage ne documente toujours pas un point FAD applicable au moteur."
+      }
+    },
+    {
+      "id": "added:aircraft-airprofi-440-100-of-pro:review-december3-2026-aircraft-airprofi-440-100-of-pro:2026-12-03",
+      "evidenceId": "review-december3-2026-aircraft-airprofi-440-100-of-pro",
+      "productId": "aircraft-airprofi-440-100-of-pro",
+      "productType": "compressor",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "89289ff4ab7ac6cb755711d3cad12099aac9a2e79f5daeceba27771e348ba486",
+      "snapshot": {
+        "id": "review-december3-2026-aircraft-airprofi-440-100-of-pro",
+        "sourceUrl": "https://www.mystuermer.com/MeDaPro/Rohdaten/Dokumente/Betriebsanleitung_de/AC_BA_AIRPROFI_220_440_OF-PRO_DE.pdf#page=9",
+        "sourceLabel": "Aircraft AIRPROFI 440/100 OF PRO, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 29ec41c29eebd4bdaafc0116731531fa1dca4287e9df2c5627c8dbeb05dd9a4b. Notice originale Aircraft p. 9, article 2015446. Le rang donne 100 L, 400 V et environ 270 L/min de remplissage à 6 bar. La puissance en sortie est 1,7 kW pour 2,2 kW absorbés. Le 440/90 V partage le débit de tableau avec une cuve de 90 L et une implantation verticale. Les deux puissances et les volumes aident à choisir le raccordement. La capacité de remplissage ne documente toujours pas un point FAD applicable au moteur."
+      }
+    },
+    {
+      "id": "added:airman-pds265s-4b2:review-december3-2026-airman-pds265s-4b2:2026-12-03",
+      "evidenceId": "review-december3-2026-airman-pds265s-4b2",
+      "productId": "airman-pds265s-4b2",
+      "productType": "compressor",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "6db383583f7b70d576372a3e02ca70c0cfd44e4d290b24ae56a5a34899d034ee",
+      "snapshot": {
+        "id": "review-december3-2026-airman-pds265s-4b2",
+        "sourceUrl": "https://www.airman-asia.com/product.php?catid=1&id=23",
+        "sourceLabel": "AIRMAN PDS265S-4B2, document relu le 3 décembre 2026",
+        "sourceType": "manufacturer",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet a5e1433bd4c808f555fb457283b131b626f6acf2fa0d1c731db8b052af7a08fd. AIRMAN Asia et brochure commune p. 3. PDS265S-4B2 sur remorque, avec 7,5 m³/min à 0,69 MPa et une masse en service de 1 500 kg. La fiche régionale donne 2 980 × 1 630 × 1 715 mm et la brochure 2 970 × 1 640 × 1 715 mm. Le PDS265S-5B2 en caisson pèse 1 290 kg en service. Les dimensions et le montage orientent l’accès au chantier et demandent confirmation pour la version livrée."
+      }
+    },
+    {
+      "id": "added:airman-pds265s-4b2:review-december3-2026-airman-pds265s-4b2-catalogue:2026-12-03",
+      "evidenceId": "review-december3-2026-airman-pds265s-4b2-catalogue",
+      "productId": "airman-pds265s-4b2",
+      "productType": "compressor",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "69f4998c78885899d056283a3106ffc86c646a199bf4054c55df7c5d68570033",
+      "snapshot": {
+        "id": "review-december3-2026-airman-pds265s-4b2-catalogue",
+        "sourceUrl": "https://airman-asia.com/webs/files/catalog/20/download/AIRMAN%20Portable%20Air%20Compressor%202025_2503%28R%29_1760660210.pdf#page=3",
+        "sourceLabel": "AIRMAN, catalogue commun, page PDF 3",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 5bc1a213be2ee767083f6664317a51056e961bcb7ab389ef50c59f2736ecf97b. Rang et montage relus."
+      }
+    },
+    {
+      "id": "added:airman-pds265s-5b2:review-december3-2026-airman-pds265s-5b2:2026-12-03",
+      "evidenceId": "review-december3-2026-airman-pds265s-5b2",
+      "productId": "airman-pds265s-5b2",
+      "productType": "compressor",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "44c3d72fcc4573a772776c0a3cf3f1a701bcddd0821252567e096d562bc51b00",
+      "snapshot": {
+        "id": "review-december3-2026-airman-pds265s-5b2",
+        "sourceUrl": "https://airman-asia.com/product.php?catid=1&id=21",
+        "sourceLabel": "AIRMAN PDS265S-5B2, document relu le 3 décembre 2026",
+        "sourceType": "manufacturer",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet b55471644d6e49f8d8cd624172852329b981fe388c1355d4f729abeff71e7b83. AIRMAN Asia et brochure commune p. 3. PDS265S-5B2 en caisson, 2 050 × 1 200 × 1 250 mm, 1 290 kg en service et 7,5 m³/min à 0,69 MPa. La fiche régionale donne 1 140 kg à sec et le relevé constructeur historique 1 150 kg. Le PDS265S-4B2 est la remorque de 1 500 kg en service. Le PDS265S-5C3 correspond à une autre motorisation et à la norme JPN Stage 3. Le choix dépend du transport, de l’encombrement et de la configuration."
+      }
+    },
+    {
+      "id": "added:airman-pds265s-5b2:review-december3-2026-airman-pds265s-5b2-catalogue:2026-12-03",
+      "evidenceId": "review-december3-2026-airman-pds265s-5b2-catalogue",
+      "productId": "airman-pds265s-5b2",
+      "productType": "compressor",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "1eda615015ff662ec520bb864dfa63a076b59918546242eb8f928a183f0e14c7",
+      "snapshot": {
+        "id": "review-december3-2026-airman-pds265s-5b2-catalogue",
+        "sourceUrl": "https://airman-asia.com/webs/files/catalog/20/download/AIRMAN%20Portable%20Air%20Compressor%202025_2503%28R%29_1760660210.pdf#page=3",
+        "sourceLabel": "AIRMAN, catalogue commun, page PDF 3",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 5bc1a213be2ee767083f6664317a51056e961bcb7ab389ef50c59f2736ecf97b. Rang et montage relus."
+      }
+    },
+    {
+      "id": "added:almig-f-drive-45:review-december3-2026-almig-f-drive-45:2026-12-03",
+      "evidenceId": "review-december3-2026-almig-f-drive-45",
+      "productId": "almig-f-drive-45",
+      "productType": "compressor",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "f77d1a497c7190ce0d2d42b19e930f00e8eee0337c674a5e2ff34fcb99b28002",
+      "snapshot": {
+        "id": "review-december3-2026-almig-f-drive-45",
+        "sourceUrl": "https://www.almig.de/fileadmin/user_upload/Prospekte/Schraubenbroschuere/ALMiG_Screwcpressor_catalog_20260706_en.pdf#page=16",
+        "sourceLabel": "ALMiG F-DRIVE 45, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet f5ca167dedaab25352808dc5001ba9badc7acffb2c37168c6d9f89182b752a0e. ALMiG p. 16, rang F-DRIVE 45. La plage annoncée à 7 bar et 50 Hz est de 0,88 à 8,34 m³/min. Le F-DRIVE 55 commence à 1,55 m³/min et monte à 10,77. Le minimum de modulation aide à comparer les versions pour un atelier à demande variable. Le taux de marche du groupe n’est pas quantifié par le document retenu. Le calcul ne suppose pas de service continu."
+      }
+    },
+    {
+      "id": "added:almig-f-drive-55:review-december3-2026-almig-f-drive-55:2026-12-03",
+      "evidenceId": "review-december3-2026-almig-f-drive-55",
+      "productId": "almig-f-drive-55",
+      "productType": "compressor",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "7594ab126ec792a192f02fcc9d5cc162b9761f2e4e5f7f2ec520420d8db18a0c",
+      "snapshot": {
+        "id": "review-december3-2026-almig-f-drive-55",
+        "sourceUrl": "https://www.almig.de/fileadmin/user_upload/Prospekte/Schraubenbroschuere/ALMiG_Screwcpressor_catalog_20260706_en.pdf#page=16",
+        "sourceLabel": "ALMiG F-DRIVE 55, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet f5ca167dedaab25352808dc5001ba9badc7acffb2c37168c6d9f89182b752a0e. ALMiG p. 16, rang F-DRIVE 55. La plage annoncée à 7 bar et 50 Hz est de 1,55 à 10,77 m³/min. Le F-DRIVE 45 documente 0,88 à 8,34 m³/min aux mêmes conditions. Comparer les deux bornes avant de choisir une version à vitesse variable. Le taux de marche du groupe n’est pas quantifié par le document retenu. Le calcul ne suppose pas de service continu."
+      }
+    },
+    {
+      "id": "added:biax-gaf-509:review-december3-2026-biax-gaf-509:2026-12-03",
+      "evidenceId": "review-december3-2026-biax-gaf-509",
+      "productId": "biax-gaf-509",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "0a8c2baa3331da39f603fd1a42736c9ba0830d7689fe9771e74c7d8906be5067",
+      "snapshot": {
+        "id": "review-december3-2026-biax-gaf-509",
+        "sourceUrl": "https://biax.de/wp-content/uploads/2025/02/BIAX_Schrauber_DE.pdf#page=8",
+        "sourceLabel": "BIAX GAF 509, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 234541dfd789768204963f04e6df723f00c634bb38ced6d544e88ac762382718. BIAX, PDF p. 8. Le GAF 509 code 150 619 415 a une vitesse de 900 tr/min. Les GAF 505 et 513 sont respectivement à 500 et 1 300 tr/min, avec le même débit de tableau. Le choix de vitesse est lié à l’assemblage, avec référence exacte dans la colonne GAF. Débit publié : 300 L/min, régime non indiqué. La note indique 6 bar dans la consigne de lubrification. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:biax-srd-3-55-2-ke:review-december3-2026-biax-srd-3-55-2-ke:2026-12-03",
+      "evidenceId": "review-december3-2026-biax-srd-3-55-2-ke",
+      "productId": "biax-srd-3-55-2-ke",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "cdee624f40ae88e92ee00e7b3a7a141d1032cfac4f3f46c08015399ef0aa55a0",
+      "snapshot": {
+        "id": "review-december3-2026-biax-srd-3-55-2-ke",
+        "sourceUrl": "https://biax.de/wp-content/uploads/2025/08/BIAX_Grinders-Files-and-Deburring-tools_EN-2.pdf#page=15",
+        "sourceLabel": "BIAX SRD 3-55/2 KE, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 318971fb9ba951f395b81cbca3d1e57938ce23b74db3aef25ff98bb8f0edc6c8. BIAX, PDF p. 15. Le SRD 3-55/2 KE code 150000965 tourne à 55 000 tr/min et ajoute un dispositif de cassage d’arête au SRD 3-55/2. Le suffixe KE est pertinent quand une largeur de chanfrein régulière doit être obtenue. Débit publié : 170 L/min, régime non indiqué. La note indique 6 bar dans la consigne de lubrification. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:boge-slf-181-3-13-bar-insonorisation-standard:review-december3-2026-boge-slf-181-3-13-bar-insonorisation-standard:2026-12-03",
+      "evidenceId": "review-december3-2026-boge-slf-181-3-13-bar-insonorisation-standard",
+      "productId": "boge-slf-181-3-13-bar-insonorisation-standard",
+      "productType": "compressor",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "5a05be93857cce741e525f7a69e2f2dd9cf1870fa3d8e3160872a7601065dd4f",
+      "snapshot": {
+        "id": "review-december3-2026-boge-slf-181-3-13-bar-insonorisation-standard",
+        "sourceUrl": "https://www.boge.com/f/287325279136465/x/55679246a0/boge-datenblatt-schraubenkompressor-s-3.pdf#page=1",
+        "sourceLabel": "BOGE SLF 181-3, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 516b7e8e9ad6af00cbdea1444d9394ba099b039f5d01c72db9c295211d69ef27. BOGE, tableau SLF 181-3, rang de service 13 bar. La plage publiée est 7,68 à 16,08 m³/min. Les rangs 7,5 et 10 bar portent respectivement 8,12–22,77 et 7,97–19,65 m³/min. Environnements de pression distincts et moteur de 132 kW commun. La fiche documente le choix de version et conserve les plages hors du calcul. Le taux de marche du groupe n’est pas quantifié par le document retenu. Le calcul ne suppose pas de service continu."
+      }
+    },
+    {
+      "id": "added:boge-slf-181-3-7-5-bar-insonorisation-standard:review-december3-2026-boge-slf-181-3-7-5-bar-insonorisation-standard:2026-12-03",
+      "evidenceId": "review-december3-2026-boge-slf-181-3-7-5-bar-insonorisation-standard",
+      "productId": "boge-slf-181-3-7-5-bar-insonorisation-standard",
+      "productType": "compressor",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "f0fc91f3baa7716b72a0c71d8e6a28a27137927444e8ec383ed96eeb9ddb2c15",
+      "snapshot": {
+        "id": "review-december3-2026-boge-slf-181-3-7-5-bar-insonorisation-standard",
+        "sourceUrl": "https://www.boge.com/f/287325279136465/x/55679246a0/boge-datenblatt-schraubenkompressor-s-3.pdf#page=1",
+        "sourceLabel": "BOGE SLF 181-3, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 516b7e8e9ad6af00cbdea1444d9394ba099b039f5d01c72db9c295211d69ef27. BOGE, tableau SLF 181-3, rang de service 7,5 bar. La plage publiée est 8,12 à 22,77 m³/min, contre 7,97–19,65 pour le rang 10 bar et 7,68–16,08 pour celui à 13 bar. La comparaison sert à distinguer les pressions des versions à puissance nominale commune. Le taux de marche du groupe n’est pas quantifié par le document retenu. Le calcul ne suppose pas de service continu."
+      }
+    },
+    {
+      "id": "added:boulonneuse-uryu-uan-611rm-30c-26822:review-december3-2026-boulonneuse-uryu-uan-611rm-30c-26822:2026-12-03",
+      "evidenceId": "review-december3-2026-boulonneuse-uryu-uan-611rm-30c-26822",
+      "productId": "boulonneuse-uryu-uan-611rm-30c-26822",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "10a4a1b192e641882c0e7bbf8c2cd31092f7b5f4b44722e1afda7ab977bb4192",
+      "snapshot": {
+        "id": "review-december3-2026-boulonneuse-uryu-uan-611rm-30c-26822",
+        "sourceUrl": "https://www.uryu.co.jp/wordpress/wp-content/themes/uryu-new/assets/pdf/product/en/2020/P37.pdf",
+        "sourceLabel": "URYU UAN-611RM-30C, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 89b37c84865085c98aa0bfaa6639cfbe9e7634d09c3657d12e05e9a8cef17a7b. URYU, PDF p. 1. Le code 26822 du UAN-611RM-30C indique 270 tr/min et une plage indicative de 13 à 25 Nm. Le 40C code 26832 affiche 400 tr/min et 10 à 18 Nm pour la même longueur de 409 mm. La vitesse et le couple séparent deux références d’encombrement égal. Débit publié : 0,60 m³/min en moyenne. Pression d’alimentation recommandée : 0,6 MPa. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:burineur-sumake-st-ah606h-q:review-december3-2026-burineur-sumake-st-ah606h-q:2026-12-03",
+      "evidenceId": "review-december3-2026-burineur-sumake-st-ah606h-q",
+      "productId": "burineur-sumake-st-ah606h-q",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "e4154ee00287174881f4b9c9179a92da8fa47df560564b7b39f7f0684f008d95",
+      "snapshot": {
+        "id": "review-december3-2026-burineur-sumake-st-ah606h-q",
+        "sourceUrl": "https://sumakenorthamerica.com/wp-content/uploads/2024/06/2024-Pneumatic-Tools-Catalog.pdf#page=53",
+        "sourceLabel": "Sumake ST-AH606H-Q, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 9ad8de928d1401a57c1094677b32441ea89915e2248ef4e7950148ac1d955299. Sumake, PDF p. 53. Le ST-AH606H-Q associe un emmanchement hexagonal de 11 mm à une course de 89 mm et 2 500 coups/min. Le ST-AH603H-Q utilise un hexagone de 10 mm. Ce diamètre vérifie la compatibilité des burins. Débit publié : 480 L/min et 17 cfm, régime non indiqué. Pression d’alimentation recommandée dans le catalogue : 6,2 bar. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:ceccato-csa-20-pack-au-sol-10-bar:review-december3-2026-ceccato-csa-20-pack-au-sol-10-bar:2026-12-03",
+      "evidenceId": "review-december3-2026-ceccato-csa-20-pack-au-sol-10-bar",
+      "productId": "ceccato-csa-20-pack-au-sol-10-bar",
+      "productType": "compressor",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "cc436a29cea3682929dfbf07204f99b4716a921fc184e4f4427744eede9887d8",
+      "snapshot": {
+        "id": "review-december3-2026-ceccato-csa-20-pack-au-sol-10-bar",
+        "sourceUrl": "https://www.ceccato.com/content/dam/brands/Ceccato/restyling-website-ceccato/products/screw-compressors/fixed-speed/csa-7-5-20-hp/leaflets/Ceccato_CSA_7.5-20_Leaflet_EN.pdf#page=6",
+        "sourceLabel": "Ceccato CSA 20, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet b36c0fbb8a63a69867b66a6e663923588ccfd8e2def16303b3be948aa706c23c. Ceccato CSA 20 PACK, brochure p. 6. Le rang de pression maximale 10 bar donne 119 m³/h à 9,5 bar. Le rang 13 bar documente 97 m³/h à 12,5 bar. Le PACK au sol est distinct des montages sur réservoir. Choisir le rang de pression et le montage avant de comparer le débit. Le taux de marche du groupe n’est pas quantifié par le document retenu. Le calcul ne suppose pas de service continu."
+      }
+    },
+    {
+      "id": "added:ceccato-csa-20-pack-au-sol-13-bar:review-december3-2026-ceccato-csa-20-pack-au-sol-13-bar:2026-12-03",
+      "evidenceId": "review-december3-2026-ceccato-csa-20-pack-au-sol-13-bar",
+      "productId": "ceccato-csa-20-pack-au-sol-13-bar",
+      "productType": "compressor",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "2f0397fbdd050b4c451ca696a0a87b8ffac3d93e655314948ebd69beb42c9c76",
+      "snapshot": {
+        "id": "review-december3-2026-ceccato-csa-20-pack-au-sol-13-bar",
+        "sourceUrl": "https://www.ceccato.com/content/dam/brands/Ceccato/restyling-website-ceccato/products/screw-compressors/fixed-speed/csa-7-5-20-hp/leaflets/Ceccato_CSA_7.5-20_Leaflet_EN.pdf#page=6",
+        "sourceLabel": "Ceccato CSA 20, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet b36c0fbb8a63a69867b66a6e663923588ccfd8e2def16303b3be948aa706c23c. Ceccato CSA 20 PACK, brochure p. 6. Le rang de pression maximale 13 bar donne 97 m³/h à 12,5 bar. Le rang 10 bar documente 119 m³/h à 9,5 bar. La différence de débit à pression de référence motive le choix de la version haute pression. Le taux de marche du groupe n’est pas quantifié par le document retenu. Le calcul ne suppose pas de service continu."
+      }
+    },
+    {
+      "id": "added:cle-a-chocs-sumake-st-55883:review-december3-2026-cle-a-chocs-sumake-st-55883:2026-12-03",
+      "evidenceId": "review-december3-2026-cle-a-chocs-sumake-st-55883",
+      "productId": "cle-a-chocs-sumake-st-55883",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "fe0fe1f88d84e07ed20f4d720cc005b8ca27ea1ec627dd7a453476a829341ca2",
+      "snapshot": {
+        "id": "review-december3-2026-cle-a-chocs-sumake-st-55883",
+        "sourceUrl": "https://sumakenorthamerica.com/wp-content/uploads/2024/06/2024-Pneumatic-Tools-Catalog.pdf#page=7",
+        "sourceLabel": "Sumake ST-55883, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 9ad8de928d1401a57c1094677b32441ea89915e2248ef4e7950148ac1d955299. Sumake, PDF p. 7. Le ST-55883 a un carré de 1 pouce dans la configuration standard. Le ST-55883-8 ajoute une enclume allongée de 8 pouces et le ST-55886 passe au carré de 1½ pouce. Choisir la référence en fonction du dégagement et des douilles. Débit publié : 708 L/min et 25 cfm, régime non indiqué. Pression d’alimentation recommandée dans le catalogue : 6,2 bar. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:cle-a-cliquet-sumake-st-5555a:review-december3-2026-cle-a-cliquet-sumake-st-5555a:2026-12-03",
+      "evidenceId": "review-december3-2026-cle-a-cliquet-sumake-st-5555a",
+      "productId": "cle-a-cliquet-sumake-st-5555a",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "06df1699926729e175c110d454a394e07ddf59f31a1e48de38d878889f880b94",
+      "snapshot": {
+        "id": "review-december3-2026-cle-a-cliquet-sumake-st-5555a",
+        "sourceUrl": "https://sumakenorthamerica.com/wp-content/uploads/2024/06/2024-Pneumatic-Tools-Catalog.pdf#page=11",
+        "sourceLabel": "Sumake ST-5555A, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 9ad8de928d1401a57c1094677b32441ea89915e2248ef4e7950148ac1d955299. Sumake, PDF p. 11. Le ST-5555A combine carré de 3/8 pouce, 230 tr/min et 34 Nm. Le ST-5555 a le même couple avec un carré de 1/4 pouce. Le ST-5557 conserve le carré 3/8 pouce avec 68 Nm et 170 tr/min. Le suffixe A détermine directement les douilles utilisables. Débit publié : 283 L/min et 10 cfm, régime non indiqué. Pression d’alimentation recommandée dans le catalogue : 6,2 bar. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:cle-a-impulsions-uryu-uxr-2000s-17632:review-december3-2026-cle-a-impulsions-uryu-uxr-2000s-17632:2026-12-03",
+      "evidenceId": "review-december3-2026-cle-a-impulsions-uryu-uxr-2000s-17632",
+      "productId": "cle-a-impulsions-uryu-uxr-2000s-17632",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "821fefc3200d5f51e18c5f4773b894e1a147fa7adcce9d5d39ddea4baf9e51db",
+      "snapshot": {
+        "id": "review-december3-2026-cle-a-impulsions-uryu-uxr-2000s-17632",
+        "sourceUrl": "https://www.uryu.co.jp/wordpress/wp-content/themes/uryu-new/assets/pdf/product/en/2020/P30_34.pdf",
+        "sourceLabel": "URYU UXR-2000S, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet bfedea87f312ccc461b6512e0086d674afcec922db3881306259e050187bb373. URYU, PDF p. 5. La ligne UXR-2000S code 17632 donne 340 mm, 7 kg et les deux vitesses de tableau 4 000 et 4 200 tr/min. Le UXR-2400S est plus long et donne 3 700 et 4 000 tr/min. La longueur et les régimes propres à la référence orientent le choix du poste. Débit publié : 0,90 m³/min en moyenne. Pression d’alimentation recommandée : 0,6 MPa. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:cleco-19pta15q:review-december3-2026-cleco-19pta15q:2026-12-03",
+      "evidenceId": "review-december3-2026-cleco-19pta15q",
+      "productId": "cleco-19pta15q",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "a9cbc5e56c1a89b5f0dcc3c64220a20fb463228f30e93a11b7e1c1467a1a3341",
+      "snapshot": {
+        "id": "review-december3-2026-cleco-19pta15q",
+        "sourceUrl": "https://www.clecotools.com/sites/clecotools/files/pim_pdfs/ATG_GI-1250-EU_en.pdf#page=69",
+        "sourceLabel": "Cleco 19PTA15Q, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 8668d5e77a6b2469dc9b9012841e65bbfb947234a8087faa6fdd90384b3babac. Cleco, PDF p. 69. Le 19PTA15Q est la version pistolet à sortie directe de 5,1–14,7 Nm et 260 tr/min. Le 19PTA09Q donne 1,7–8,9 Nm et 470 tr/min. Le 19TTA15Q partage le réglage de couple avec une autre sortie. La cadence, le couple et la sortie guident le choix. Débit publié : 310 L/min, consommation généralement annoncée. La note des performances indique 6,2 bar à l’entrée de l’outil. La colonne de consommation ne qualifie pas le régime permettant de dimensionner le débit. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:cleco-24raa07al3:review-december3-2026-cleco-24raa07al3:2026-12-03",
+      "evidenceId": "review-december3-2026-cleco-24raa07al3",
+      "productId": "cleco-24raa07al3",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "66ec657d15190770cc2cebf59e147569ea5846780585544e1a7326484867f6dd",
+      "snapshot": {
+        "id": "review-december3-2026-cleco-24raa07al3",
+        "sourceUrl": "https://www.clecotools.com/sites/clecotools/files/pim_pdfs/ATG_GI-1250-EU_en.pdf#page=75",
+        "sourceLabel": "Cleco 24RAA07AL3, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 8668d5e77a6b2469dc9b9012841e65bbfb947234a8087faa6fdd90384b3babac. Cleco, PDF p. 75. Le 24RAA07AL3 donne 5–7 Nm et 1 770 tr/min. Les 24RAA06AL3 et 24RAA11AL3 donnent respectivement 4–5,5 Nm à 2 200 tr/min et 7–11 Nm à 1 260 tr/min. La plage d’assemblage discrimine les trois lignes malgré une consommation annoncée identique. Débit publié : 0,68 m³/min, régime non indiqué. La note des performances indique 6,2 bar à l’entrée de l’outil. La colonne de consommation ne qualifie pas le régime permettant de dimensionner le débit. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:fiac-ax-403bd-10-400-50-ce:review-december3-2026-fiac-ax-403bd-10-400-50-ce:2026-12-03",
+      "evidenceId": "review-december3-2026-fiac-ax-403bd-10-400-50-ce",
+      "productId": "fiac-ax-403bd-10-400-50-ce",
+      "productType": "compressor",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "92b31c53d0eb0caf82004ba1fb7c18feec6e34d3746ec7fad2c9e018fefb2102",
+      "snapshot": {
+        "id": "review-december3-2026-fiac-ax-403bd-10-400-50-ce",
+        "sourceUrl": "https://shop.fiac.it/en-IT/products/4152026395/ax-403bd-10-40050-ce",
+        "sourceLabel": "FIAC AX 403BD 10 400/50 CE, document relu le 3 décembre 2026",
+        "sourceType": "manufacturer",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 37d7d5012420e752881c321cb29922f64b23fbb603f57d387183aec221edb533. La fiche FIAC 4152026395 annonce un FAD de 3 900 L/min et une pression maximale de 10 bar dans des champs distincts. La 4152026396 documente 3 436 L/min et 13 bar. La version DRY répond à un autre montage. Les valeurs de FAD restent documentaires jusqu’à confirmation de leur pression d’essai. La fiche ne donne pas la pression d’essai du débit restitué. Le débit déclaré reste visible dans la documentation et le verdict reste insufficient_data."
+      }
+    },
+    {
+      "id": "added:fiac-ax-403bd-13-400-50-ce:review-december3-2026-fiac-ax-403bd-13-400-50-ce:2026-12-03",
+      "evidenceId": "review-december3-2026-fiac-ax-403bd-13-400-50-ce",
+      "productId": "fiac-ax-403bd-13-400-50-ce",
+      "productType": "compressor",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "89262a3b33d9678b1bf6189cce2ee865e67ed834f1d82c4604d94d4642ced600",
+      "snapshot": {
+        "id": "review-december3-2026-fiac-ax-403bd-13-400-50-ce",
+        "sourceUrl": "https://shop.fiac.it/en-IT/products/4152026396/ax-403bd-13-40050-ce",
+        "sourceLabel": "FIAC AX 403BD 13 400/50 CE, document relu le 3 décembre 2026",
+        "sourceType": "manufacturer",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 191b0186edf20f443bd4843d58675eeaac983df4060251831fd41c5c4a72dd68. La fiche FIAC 4152026396 annonce un FAD de 3 436 L/min et une pression maximale de 13 bar dans des champs distincts. La 4152026395 documente 3 900 L/min et 10 bar. Le modèle sans montage de sécheur documenté se distingue de la référence DRY. Aucun point de calcul commun n’est dérivé de ces plafonds. La fiche ne donne pas la pression d’essai du débit restitué. Le débit déclaré reste visible dans la documentation et le verdict reste insufficient_data."
+      }
+    },
+    {
+      "id": "added:marteau-a-river-sumake-st-2402:review-december3-2026-marteau-a-river-sumake-st-2402:2026-12-03",
+      "evidenceId": "review-december3-2026-marteau-a-river-sumake-st-2402",
+      "productId": "marteau-a-river-sumake-st-2402",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "5790e1785792a4f4927c67e3b504a019d8f3e79ff70ee35a20f933a80a5e0957",
+      "snapshot": {
+        "id": "review-december3-2026-marteau-a-river-sumake-st-2402",
+        "sourceUrl": "https://sumakenorthamerica.com/wp-content/uploads/2024/06/2024-Pneumatic-Tools-Catalog.pdf#page=57",
+        "sourceLabel": "Sumake ST-2402, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 9ad8de928d1401a57c1094677b32441ea89915e2248ef4e7950148ac1d955299. Sumake, PDF p. 57. Le ST-2402 à poignée pistolet mesure 170 mm et donne 2 580 coups/min pour une course de 57,2 mm. Le ST-2402S droit mesure 215 mm avec les mêmes cadence et course. La forme de la poignée aide à choisir l’outil pour l’espace disponible. Débit publié : 400 L/min et 14 cfm, régime non indiqué. Pression d’alimentation recommandée dans le catalogue : 6,2 bar. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:marteau-a-river-uryu-brh-5ud-70952:review-december3-2026-marteau-a-river-uryu-brh-5ud-70952:2026-12-03",
+      "evidenceId": "review-december3-2026-marteau-a-river-uryu-brh-5ud-70952",
+      "productId": "marteau-a-river-uryu-brh-5ud-70952",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "3afe6deab8df1cd66fe1bbce7288b66e832a7fbd9fe1cadabb76fd3e894c4e33",
+      "snapshot": {
+        "id": "review-december3-2026-marteau-a-river-uryu-brh-5ud-70952",
+        "sourceUrl": "https://www.uryu.co.jp/wordpress/wp-content/themes/uryu-new/assets/pdf/product/en/2020/P70_71.pdf",
+        "sourceLabel": "URYU BRH-5UD, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 51a1fe7622e1fe09d10ce44fc0fdbe4bc87c11f14d72836a26e18c2a733d7884. URYU, PDF p. 1. Le 70952 appartient à la colonne H du BRH-5UD, frappe à 1 800 coups/min et mesure 211 mm. Le 70892 est le BRH-1UD H à 2 800 coups/min et 143 mm. Vérifier la variante H et l’accès en bout de pièce. Débit publié : 0,37 m³/min en moyenne. Pression d’alimentation recommandée : 0,6 MPa. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:mattei-ercs-2:review-december3-2026-mattei-ercs-2:2026-12-03",
+      "evidenceId": "review-december3-2026-mattei-ercs-2",
+      "productId": "mattei-ercs-2",
+      "productType": "compressor",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "79ed394f8e11b77dbe2dc248726b12277ba81c58efce52b93e0f9617ff887570",
+      "snapshot": {
+        "id": "review-december3-2026-mattei-ercs-2",
+        "sourceUrl": "https://4609801.fs1.hubspotusercontent-na1.net/hubfs/4609801/MATTEI%20CORPORATE%20NEW%20WEBSITE/CATALOGHI/INGLESE/EN_COMPRESSORI%20LUBRIFICATI/EN_SERIE%20CLASSIC/Classic_Range_EN.pdf#page=14",
+        "sourceLabel": "Mattei ERCS 2, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet db466718453e214d4ec391d1efb9788f63bc90284ff8146cedb3d41cc46274c2. Mattei Classic p. 14, table 50 Hz. ERCS 2 en alimentation 230 V monophasée et cuve de 90 L donne 2,2 kW et un FAD de 0,24 m³/min à la pression de travail 9,5 bar de la variante 10 bar. Les voisins ERCS 1 et ERCS 3 affichent 0,16 et 0,32 m³/min dans la même colonne. La puissance corrigée permet de choisir le raccordement électrique sans la confondre avec la pression totale ou le régime de service. La brochure distingue pression d’essai FAD et pression maximale. Le cycle de service du groupe n’est pas établi."
+      }
+    },
+    {
+      "id": "added:meuleuse-sumake-st-7784:review-december3-2026-meuleuse-sumake-st-7784:2026-12-03",
+      "evidenceId": "review-december3-2026-meuleuse-sumake-st-7784",
+      "productId": "meuleuse-sumake-st-7784",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "fe4eb3298bd1d08ad85aae219d5494b49f9e7df52661d3c5cdd44286b755ed87",
+      "snapshot": {
+        "id": "review-december3-2026-meuleuse-sumake-st-7784",
+        "sourceUrl": "https://sumakenorthamerica.com/wp-content/uploads/2024/06/2024-Pneumatic-Tools-Catalog.pdf#page=39",
+        "sourceLabel": "Sumake ST-7784, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 9ad8de928d1401a57c1094677b32441ea89915e2248ef4e7950148ac1d955299. Sumake, PDF p. 39. Le ST-7784 utilise un disque de 230 mm à 5 900 tr/min. Le ST-77847 utilise 178 mm à 7 000 tr/min. Le ST-7789 retrouve 230 mm à 6 500 tr/min avec une broche M16 × 2,0. Le disque et la broche doivent correspondre à la version. Débit publié : 1 130 L/min et 40 cfm, régime non indiqué. Pression d’alimentation recommandée dans le catalogue : 6,2 bar. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:meuleuse-top-cat-300ge-30000-1-4:review-december3-2026-meuleuse-top-cat-300ge-30000-1-4:2026-12-03",
+      "evidenceId": "review-december3-2026-meuleuse-top-cat-300ge-30000-1-4",
+      "productId": "meuleuse-top-cat-300ge-30000-1-4",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "9488137eb58b3f0b1fce1e17431aef5ee8192522eaa5c02c67d2e743dc952ad4",
+      "snapshot": {
+        "id": "review-december3-2026-meuleuse-top-cat-300ge-30000-1-4",
+        "sourceUrl": "https://www.intlairtool.com/content/catalogs-page-pdfs/Top-Cat-Air-Tools.pdf",
+        "sourceLabel": "Top Cat 300GE;30000;1/4, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 4b4cea2c0cb0cfea87b1e287908e271388254005eda2136bb116549893decf7a. Top Cat, PDF p. 62. Le 300GE à 30 000 tr/min utilise la pince de 1/4 pouce et un levier standard. Le 300GEK à même vitesse a le levier de sécurité. Le 300GE à 25 000 tr/min conserve le principe de commande standard. Choisir ensemble le type de levier et la vitesse. Débit publié : 11,8 L/s au maximum pour la série 300GE. La notice indique 90 psi comme limite de service. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:meuleuse-uryu-ag-100s-in-53902:review-december3-2026-meuleuse-uryu-ag-100s-in-53902:2026-12-03",
+      "evidenceId": "review-december3-2026-meuleuse-uryu-ag-100s-in-53902",
+      "productId": "meuleuse-uryu-ag-100s-in-53902",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "f5ff7f12440cf3403b3ce5e6427b5384e5b4520cdde9bceee12f7824dd8a4e84",
+      "snapshot": {
+        "id": "review-december3-2026-meuleuse-uryu-ag-100s-in-53902",
+        "sourceUrl": "https://www.uryu.co.jp/wordpress/wp-content/themes/uryu-new/assets/pdf/product/en/2020/P57_61.pdf",
+        "sourceLabel": "URYU AG-100S(IN), document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet f00ce52018de3cd2c8f093e9762bb4f6c63230f68c6a1b04217089408fe89245. URYU, PDF p. 2. Le code 53902 identifie l’AG-100S avec échappement IN, disque de 100 mm, 13 500 tr/min et longueur de 175 mm. Le 53972 donne l’AG-100L OUT à 179 mm et conserve le diamètre. L’emplacement de l’échappement et l’encombrement distinguent les montages. Débit publié : 0,50 m³/min en moyenne. Pression d’alimentation recommandée : 0,6 MPa. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:perceuse-sumake-st-c112ac:review-december3-2026-perceuse-sumake-st-c112ac:2026-12-03",
+      "evidenceId": "review-december3-2026-perceuse-sumake-st-c112ac",
+      "productId": "perceuse-sumake-st-c112ac",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "d7ca61b9ec7a31c28c6c6d2acb672b90e3a9607ec60a62f3892194e6cf86bd8e",
+      "snapshot": {
+        "id": "review-december3-2026-perceuse-sumake-st-c112ac",
+        "sourceUrl": "https://sumakenorthamerica.com/wp-content/uploads/2024/06/2024-Pneumatic-Tools-Catalog.pdf#page=20",
+        "sourceLabel": "Sumake ST-C112AC, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 9ad8de928d1401a57c1094677b32441ea89915e2248ef4e7950148ac1d955299. Sumake, PDF p. 20. Le ST-C112AC est la variante à mandrin sans clé de 13 mm à 450 tr/min. Le ST-C112A partage 450 tr/min et le ST-C112C à mandrin sans clé monte à 800 tr/min. Le suffixe permet de choisir le mandrin et la vitesse à vide conjointement. Débit publié : 340 L/min et 12 cfm, régime non indiqué. Pression d’alimentation recommandée dans le catalogue : 6,2 bar. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:perceuse-top-cat-300d3mk-8250-d3-8:review-december3-2026-perceuse-top-cat-300d3mk-8250-d3-8:2026-12-03",
+      "evidenceId": "review-december3-2026-perceuse-top-cat-300d3mk-8250-d3-8",
+      "productId": "perceuse-top-cat-300d3mk-8250-d3-8",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "0023e913a09bf5b64192beb367d0958cd8b0319d67a1d6ab7283b7d47e3a3c72",
+      "snapshot": {
+        "id": "review-december3-2026-perceuse-top-cat-300d3mk-8250-d3-8",
+        "sourceUrl": "https://www.intlairtool.com/content/catalogs-page-pdfs/Top-Cat-Air-Tools.pdf",
+        "sourceLabel": "Top Cat 300D3mK;8250;D3/8, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 4b4cea2c0cb0cfea87b1e287908e271388254005eda2136bb116549893decf7a. Top Cat, PDF p. 70. Le 300D3MK associe le rapport 3:1, un levier de sécurité, un mandrin 3/8 pouce et 8 250 tr/min. Le 400D3MK associe 1/2 pouce à 5 500 tr/min. Le 300D5M à mandrin 3/8 passe à 5:1 et 6 000 tr/min avec levier standard. La réduction et la commande déterminent la variante. Débit publié : 11,8 L/s au maximum pour la série 300. La notice indique 90 psi comme limite de service. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:polisseuse-sumake-st-c121:review-december3-2026-polisseuse-sumake-st-c121:2026-12-03",
+      "evidenceId": "review-december3-2026-polisseuse-sumake-st-c121",
+      "productId": "polisseuse-sumake-st-c121",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "7d17984f4fe30ad7e8b8228e403b8d773578c85b9878fdb8d10b746735488e8d",
+      "snapshot": {
+        "id": "review-december3-2026-polisseuse-sumake-st-c121",
+        "sourceUrl": "https://sumakenorthamerica.com/wp-content/uploads/2024/06/2024-Pneumatic-Tools-Catalog.pdf#page=20",
+        "sourceLabel": "Sumake ST-C121, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 9ad8de928d1401a57c1094677b32441ea89915e2248ef4e7950148ac1d955299. Sumake, PDF p. 20. Le ST-C121 est une polisseuse de 76 mm à 2 100 tr/min avec filetage 5/16-24T. Le ST-C120 orbital atteint 17 000 tr/min. Le ST-C122 rotatif de 76 mm tourne aussi à 17 000 tr/min avec filetage 1/4-20T. Les plateaux de même diamètre demandent de vérifier filetage et usage. Débit publié : 340 L/min et 12 cfm, régime non indiqué. Pression d’alimentation recommandée dans le catalogue : 6,2 bar. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:ponceuse-bande-sumake-st-bs111k:review-december3-2026-ponceuse-bande-sumake-st-bs111k:2026-12-03",
+      "evidenceId": "review-december3-2026-ponceuse-bande-sumake-st-bs111k",
+      "productId": "ponceuse-bande-sumake-st-bs111k",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "140a21b1e6bb69e0970a4eab4806429f6c6be2ab3e4213e0793f87e44f62c4d3",
+      "snapshot": {
+        "id": "review-december3-2026-ponceuse-bande-sumake-st-bs111k",
+        "sourceUrl": "https://sumakenorthamerica.com/wp-content/uploads/2024/06/2024-Pneumatic-Tools-Catalog.pdf#page=49",
+        "sourceLabel": "Sumake ST-BS111K, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 9ad8de928d1401a57c1094677b32441ea89915e2248ef4e7950148ac1d955299. Sumake, PDF p. 49. Le kit ST-BS111K à 16 000 tr/min prévoit cinq formats de bandes, dont 10 × 330 mm pour la bande fournie. Le ST-BS111G et le ST-BS112G sont décrits avec bande 20 × 520 mm et galets respectivement en fer et caoutchouc. Le kit se distingue par le choix du galet et du format. Débit publié : 480 L/min et 17 cfm, régime non indiqué. Pression d’alimentation recommandée dans le catalogue : 6,2 bar. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:ponceuse-rotative-sumake-st-c122-2:review-december3-2026-ponceuse-rotative-sumake-st-c122-2:2026-12-03",
+      "evidenceId": "review-december3-2026-ponceuse-rotative-sumake-st-c122-2",
+      "productId": "ponceuse-rotative-sumake-st-c122-2",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "6d71c22ac163e2d95671974d16f2c7e5d3d9081419796207da752a40b45f1fce",
+      "snapshot": {
+        "id": "review-december3-2026-ponceuse-rotative-sumake-st-c122-2",
+        "sourceUrl": "https://sumakenorthamerica.com/wp-content/uploads/2024/06/2024-Pneumatic-Tools-Catalog.pdf#page=20",
+        "sourceLabel": "Sumake ST-C122-2, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 9ad8de928d1401a57c1094677b32441ea89915e2248ef4e7950148ac1d955299. Sumake, PDF p. 20. Le ST-C122-2 prend un plateau de 51 mm et le ST-C122 un plateau de 76 mm. Les deux lignes donnent 17 000 tr/min et le filetage 1/4-20T. Le suffixe distingue la surface de travail pour une même vitesse. Débit publié : 340 L/min et 12 cfm, régime non indiqué. Pression d’alimentation recommandée dans le catalogue : 6,2 bar. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:ponceuse-rotative-top-cat-300ra5m2k-3000-5sp:review-december3-2026-ponceuse-rotative-top-cat-300ra5m2k-3000-5sp:2026-12-03",
+      "evidenceId": "review-december3-2026-ponceuse-rotative-top-cat-300ra5m2k-3000-5sp",
+      "productId": "ponceuse-rotative-top-cat-300ra5m2k-3000-5sp",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "2d436e1dd305aae7e987865251c4c709f50873b229549ca4cfed06f5e31a903b",
+      "snapshot": {
+        "id": "review-december3-2026-ponceuse-rotative-top-cat-300ra5m2k-3000-5sp",
+        "sourceUrl": "https://www.intlairtool.com/content/catalogs-page-pdfs/Top-Cat-Air-Tools.pdf",
+        "sourceLabel": "Top Cat 300RA5m2K;3000;5SP, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 4b4cea2c0cb0cfea87b1e287908e271388254005eda2136bb116549893decf7a. Top Cat, PDF p. 40. Le 300RA5M2K à levier de sécurité prend un plateau de 5 pouces à 3 000 tr/min. Le 400RA5M2K de même type de levier prend 7 pouces à 2 200 tr/min. Vérifier la dimension du plateau et le régime admissible de son support. Débit publié : 11,8 L/s au maximum pour la série 300. La notice indique 90 psi comme limite de service. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:ponceuse-rotative-uryu-usg-7s-57312:review-december3-2026-ponceuse-rotative-uryu-usg-7s-57312:2026-12-03",
+      "evidenceId": "review-december3-2026-ponceuse-rotative-uryu-usg-7s-57312",
+      "productId": "ponceuse-rotative-uryu-usg-7s-57312",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "21f292554ba021f6db92a524a4d3299b9b6f154f1f887b9b63257fe524ac863b",
+      "snapshot": {
+        "id": "review-december3-2026-ponceuse-rotative-uryu-usg-7s-57312",
+        "sourceUrl": "https://www.uryu.co.jp/wordpress/wp-content/themes/uryu-new/assets/pdf/product/en/2020/P57_61.pdf",
+        "sourceLabel": "URYU USG-7S, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet f00ce52018de3cd2c8f093e9762bb4f6c63230f68c6a1b04217089408fe89245. URYU, PDF p. 2. Le USG-7S code 57312 indique 180 mm, 7 600 tr/min et un raccord NPT 3/8. Le USG-4S indique 100 mm et NPT 1/4. Le USG-L180D conserve 180 mm mais mesure 267 mm contre 296 mm. Les écarts orientent le choix du disque et du raccordement. Débit publié : 1,30 m³/min en moyenne. Pression d’alimentation recommandée : 0,6 MPa. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:red-rooster-rr-24n:review-december3-2026-red-rooster-rr-24n:2026-12-03",
+      "evidenceId": "review-december3-2026-red-rooster-rr-24n",
+      "productId": "red-rooster-rr-24n",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "7235b6d6c593d2888d0c6eeff19779afd6e814cf37ac190a935f557e1beccc53",
+      "snapshot": {
+        "id": "review-december3-2026-red-rooster-rr-24n",
+        "sourceUrl": "https://www.rami-yokota.com/media/mpnb45zf/powertools_spread_fr.pdf#page=38",
+        "sourceLabel": "Red Rooster RR-24N, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet f22d1a57dc63da65a76cb6ba58b2c7f43dba3dbb28ee9032eca6ab1e1fa99c0e. Red Rooster, PDF p. 38. Le RR-24N à carré de 3/4 pouce pèse 3,4 kg. Le RR-24N 1 utilise un carré de 1 pouce et pèse 3,7 kg malgré la même valeur de débit. Le MI-20PG à carré de 3/4 publie quatre niveaux avant et arrière. Le choix dépend du carré et du réglage par sens. Débit publié : 16 L/s en charge selon le tableau. Consigne générale de service dynamique : 6,3 bar à l’outil en fonctionnement. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:red-rooster-rrg-260rel:review-december3-2026-red-rooster-rrg-260rel:2026-12-03",
+      "evidenceId": "review-december3-2026-red-rooster-rrg-260rel",
+      "productId": "red-rooster-rrg-260rel",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "42c0e26141c4f188210edbb4281ab0af02bdde4fac0c6cf5dd6e47b4c0d33639",
+      "snapshot": {
+        "id": "review-december3-2026-red-rooster-rrg-260rel",
+        "sourceUrl": "https://www.rami-yokota.com/media/mpnb45zf/powertools_spread_fr.pdf#page=44",
+        "sourceLabel": "Red Rooster RRG-260REL, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet f22d1a57dc63da65a76cb6ba58b2c7f43dba3dbb28ee9032eca6ab1e1fa99c0e. Red Rooster, PDF p. 44. Le RRG-260REL a un axe de 116 mm, une pince de 6 mm et une vitesse à vide de 25 000 tr/min. Le RRG-541REL porte l’axe à 180 mm. Comparer la profondeur d’accès plutôt que déduire la portée de la seule désignation longue. Débit publié : 7,5 L/s, régime non indiqué. Consigne générale de service dynamique : 6,3 bar à l’outil en fonctionnement. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:red-rooster-rri-200:review-december3-2026-red-rooster-rri-200:2026-12-03",
+      "evidenceId": "review-december3-2026-red-rooster-rri-200",
+      "productId": "red-rooster-rri-200",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "ff74294bb181655d957ea6217da7b68928273edb8de0d5fd526c1bfbdcd5ad21",
+      "snapshot": {
+        "id": "review-december3-2026-red-rooster-rri-200",
+        "sourceUrl": "https://www.rami-yokota.com/media/godd0tdm/2026_fr_outils_d-assemblage_spreads.pdf#page=23",
+        "sourceLabel": "Red Rooster RRI-200, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 6b7dca4923bfef1dbe2c7f6691e91e07f92fec5c1fa3b8d56f211ecbdb5e4845. Red Rooster, PDF p. 23. Le RRI-200 est annoncé à 220–390 Nm et 3 000 tr/min. Le RRI-180 est à 180–255 Nm et 2 700 tr/min. Partageant le carré 3/4 pouce, les deux appareils couvrent des plages de serrage différentes. Débit publié : 26 L/s, régime non indiqué. Consigne générale de service dynamique : 6,3 bar à l’outil en fonctionnement. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:red-rooster-rri-4596r:review-december3-2026-red-rooster-rri-4596r:2026-12-03",
+      "evidenceId": "review-december3-2026-red-rooster-rri-4596r",
+      "productId": "red-rooster-rri-4596r",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "286ec3f91ae7c89d6bf6068332f860a59f4d8f48135793a5819ebe48ce5e60fa",
+      "snapshot": {
+        "id": "review-december3-2026-red-rooster-rri-4596r",
+        "sourceUrl": "https://www.rami-yokota.com/media/mpnb45zf/powertools_spread_fr.pdf#page=50",
+        "sourceLabel": "Red Rooster RRI-4596R, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet f22d1a57dc63da65a76cb6ba58b2c7f43dba3dbb28ee9032eca6ab1e1fa99c0e. Red Rooster, PDF p. 50. Le RRI-4596R a un emmanchement de 25 × 75 mm et une masse de 9,7 kg. Le RRI-4596/1 utilise 22 × 82 mm et pèse 10,7 kg. Le Toku THA-4BRH utilise 19 × 50 mm. Ces emmanchements tranchent le choix du burin. Débit publié : 15 L/s, régime non indiqué. Consigne générale de service dynamique : 6,3 bar à l’outil en fonctionnement. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:red-rooster-rri-sa10704:review-december3-2026-red-rooster-rri-sa10704:2026-12-03",
+      "evidenceId": "review-december3-2026-red-rooster-rri-sa10704",
+      "productId": "red-rooster-rri-sa10704",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "773ebd53bf909a7d1b03e94decce94877e5207bfac9275fd664d237c45af0254",
+      "snapshot": {
+        "id": "review-december3-2026-red-rooster-rri-sa10704",
+        "sourceUrl": "https://www.rami-yokota.com/media/godd0tdm/2026_fr_outils_d-assemblage_spreads.pdf#page=29",
+        "sourceLabel": "Red Rooster RRI-SA10704, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 6b7dca4923bfef1dbe2c7f6691e91e07f92fec5c1fa3b8d56f211ecbdb5e4845. Red Rooster, PDF p. 29. Le RRI-SA10704 emploie un carré de 1/4 pouce à 750 tr/min et couvre 0,8–4 Nm. Le suffixe W passe à 3/8 pouce. Le SA11103 revient au carré 1/4 pouce avec une plage de 0,5–3 Nm et 1 100 tr/min. Le carré et la plage de serrage permettent de départager ces exécutions. Débit publié : 7,5 L/s, régime non indiqué. Consigne générale de service dynamique : 6,3 bar à l’outil en fonctionnement. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:renner-rsd-pro-11-0-310507:review-december3-2026-renner-rsd-pro-11-0-310507:2026-12-03",
+      "evidenceId": "review-december3-2026-renner-rsd-pro-11-0-310507",
+      "productId": "renner-rsd-pro-11-0-310507",
+      "productType": "compressor",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "0a809825c9e5fc954b81d10c8346d346a93e0b272676a31222f83fd9755e5098",
+      "snapshot": {
+        "id": "review-december3-2026-renner-rsd-pro-11-0-310507",
+        "sourceUrl": "https://www.renner-kompressoren.de/fileadmin/DATA/Medien/Newsletter/Deutsch/03_2026/RENNER_-_Produktkatalog_-_2026_-_DE_3.pdf",
+        "sourceLabel": "RENNER RSD-PRO 11.0, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 35bd2421c2cc333bc6a0d6cd20c09bbf6b3c2af621021cb6cd2a254d23e74f8a. RENNER, catalogue 2026 p. 26, rang 310507. Groupe RSD-PRO 11,0 avec réservoir 500 L, 11 kW et débit restitué 1,61 m³/min pour la version 7,5 bar. Le 310508 indique 1,56 m³/min pour la version 10 bar et le 310509 relève d’un autre rang de pression. Choisir le code complet selon la pression et le volume de la cuve. Le taux de marche du groupe n’est pas quantifié par le document retenu. Le calcul ne suppose pas de service continu."
+      }
+    },
+    {
+      "id": "added:renner-rsd-pro-11-0-310508:review-december3-2026-renner-rsd-pro-11-0-310508:2026-12-03",
+      "evidenceId": "review-december3-2026-renner-rsd-pro-11-0-310508",
+      "productId": "renner-rsd-pro-11-0-310508",
+      "productType": "compressor",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "8ff58a3e1e70177930c4099c356d4c44540ccdf67d82ed3e303907d3f911454d",
+      "snapshot": {
+        "id": "review-december3-2026-renner-rsd-pro-11-0-310508",
+        "sourceUrl": "https://www.renner-kompressoren.de/fileadmin/DATA/Medien/Newsletter/Deutsch/03_2026/RENNER_-_Produktkatalog_-_2026_-_DE_3.pdf",
+        "sourceLabel": "RENNER RSD-PRO 11.0, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 35bd2421c2cc333bc6a0d6cd20c09bbf6b3c2af621021cb6cd2a254d23e74f8a. RENNER, catalogue 2026 p. 26, rang 310508. Groupe RSD-PRO 11,0 avec réservoir 500 L et 1,56 m³/min pour la version 10 bar. Le 310507 documente 1,61 m³/min pour 7,5 bar. Les codes voisins ne fournissent pas d’autres points de la courbe de cette version. Le taux de marche du groupe n’est pas quantifié par le document retenu. Le calcul ne suppose pas de service continu."
+      }
+    },
+    {
+      "id": "added:riveteuse-sumake-st-6361s:review-december3-2026-riveteuse-sumake-st-6361s:2026-12-03",
+      "evidenceId": "review-december3-2026-riveteuse-sumake-st-6361s",
+      "productId": "riveteuse-sumake-st-6361s",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "ab20e3eefc57f521e9070b96ad4c30ae8c71671637c794cd693ef2db3ef3c9b5",
+      "snapshot": {
+        "id": "review-december3-2026-riveteuse-sumake-st-6361s",
+        "sourceUrl": "https://sumakenorthamerica.com/wp-content/uploads/2024/06/2024-Pneumatic-Tools-Catalog.pdf#page=62",
+        "sourceLabel": "Sumake ST-6361S, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 9ad8de928d1401a57c1094677b32441ea89915e2248ef4e7950148ac1d955299. Sumake, PDF p. 62. Le ST-6361S emploie les filetages en pouces du #8-32 au 1/2-13 dans les tailles listées, avec une course de 7 mm. Le ST-6361M est métrique, M4 à M12, et le ST-6360S se limite aux tailles en pouces allant jusqu’au 5/16. Vérifier le mandrin et la taille d’écrou avant de choisir. Débit publié : 450 L/min et 16 cfm, régime non indiqué. Pression d’alimentation recommandée dans le catalogue : 6,2 bar. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:taraudeuse-sumake-st-tt140:review-december3-2026-taraudeuse-sumake-st-tt140:2026-12-03",
+      "evidenceId": "review-december3-2026-taraudeuse-sumake-st-tt140",
+      "productId": "taraudeuse-sumake-st-tt140",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "daa809711aa338d409c8e584ecd471d62570997df1720164976e6070a3cff60d",
+      "snapshot": {
+        "id": "review-december3-2026-taraudeuse-sumake-st-tt140",
+        "sourceUrl": "https://sumakenorthamerica.com/wp-content/uploads/2024/06/2024-Pneumatic-Tools-Catalog.pdf#page=27",
+        "sourceLabel": "Sumake ST-TT140, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 9ad8de928d1401a57c1094677b32441ea89915e2248ef4e7950148ac1d955299. Sumake, PDF p. 27. Le ST-TT140 couvre M3 à M12 avec attache B16 et 350 tr/min. Le ST-TT130 couvre M3 à M8 avec B12 à la même vitesse. L’attache du mandrin et le diamètre maximal séparent les deux références. Débit publié : 396 L/min et 14 cfm, régime non indiqué. Pression d’alimentation recommandée dans le catalogue : 6,2 bar. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:toku-mi-20pg:review-december3-2026-toku-mi-20pg:2026-12-03",
+      "evidenceId": "review-december3-2026-toku-mi-20pg",
+      "productId": "toku-mi-20pg",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "78683f5f38c20dff34df2c1bcef1af4c357523e4916562ccd808cb0bf60e98a8",
+      "snapshot": {
+        "id": "review-december3-2026-toku-mi-20pg",
+        "sourceUrl": "https://www.rami-yokota.com/media/mpnb45zf/powertools_spread_fr.pdf#page=38",
+        "sourceLabel": "Toku MI-20PG, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet f22d1a57dc63da65a76cb6ba58b2c7f43dba3dbb28ee9032eca6ab1e1fa99c0e. Toku, PDF p. 38. Le MI-20PG indique 3/4 pouce, 5 000 tr/min, 1 000 Nm et quatre niveaux dans les deux sens. Le MI-20PGL reprend ces données avec le rang de 4 kg contre 3,9 kg. Le RR-24N partage le carré et compte trois niveaux avant. Vérifier la commande par sens et la variante de corps lors du choix. Débit publié : 15 L/s en charge selon le tableau. Consigne générale de service dynamique : 6,3 bar à l’outil en fonctionnement. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:toku-tag-900qjl:review-december3-2026-toku-tag-900qjl:2026-12-03",
+      "evidenceId": "review-december3-2026-toku-tag-900qjl",
+      "productId": "toku-tag-900qjl",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "b5ccfc7e73083b739c557d3cbf36450b16e2ddf73ec3db2d614b75abdebded31",
+      "snapshot": {
+        "id": "review-december3-2026-toku-tag-900qjl",
+        "sourceUrl": "https://www.rami-yokota.com/media/mpnb45zf/powertools_spread_fr.pdf#page=45",
+        "sourceLabel": "Toku TAG-900QJL, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet f22d1a57dc63da65a76cb6ba58b2c7f43dba3dbb28ee9032eca6ab1e1fa99c0e. Toku, PDF p. 45. Le TAG-900QJL accepte 230 mm à 6 500 tr/min. Le TAG-700QJL accepte 180 mm à 8 500 tr/min. Le tableau donne le même alésage de 22,2 mm et le même débit, ce qui laisse diamètre et vitesse comme critères de choix de meule. Débit publié : 16,6 L/s, régime non indiqué. Consigne générale de service dynamique : 6,3 bar à l’outil en fonctionnement. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:toku-tha-4brh19x50:review-december3-2026-toku-tha-4brh19x50:2026-12-03",
+      "evidenceId": "review-december3-2026-toku-tha-4brh19x50",
+      "productId": "toku-tha-4brh19x50",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "a30a1362fc8d49e258f04d736da24317de439da52e120ba2dfb00862ce51fbc9",
+      "snapshot": {
+        "id": "review-december3-2026-toku-tha-4brh19x50",
+        "sourceUrl": "https://www.rami-yokota.com/media/mpnb45zf/powertools_spread_fr.pdf#page=50",
+        "sourceLabel": "Toku THA-4BRH19x50, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet f22d1a57dc63da65a76cb6ba58b2c7f43dba3dbb28ee9032eca6ab1e1fa99c0e. Toku, PDF p. 50. La version THA-4BRH19x50 combine l’emmanchement 19 × 50 mm, une course de 102 mm et 1 800 coups/min. Le RRI-4596R utilise 25 × 75 mm et le TPB-40SV 25 × 108 mm. La géométrie des accessoires évite de transférer un burin d’une variante à l’autre. Débit publié : 15,8 L/s, régime non indiqué. Consigne générale de service dynamique : 6,3 bar à l’outil en fonctionnement. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:visseuse-sumake-st-4470a:review-december3-2026-visseuse-sumake-st-4470a:2026-12-03",
+      "evidenceId": "review-december3-2026-visseuse-sumake-st-4470a",
+      "productId": "visseuse-sumake-st-4470a",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "1cfcdcf5061778523d6c2858ff864c409fb72b39f4719b7c59fa230a10f15d41",
+      "snapshot": {
+        "id": "review-december3-2026-visseuse-sumake-st-4470a",
+        "sourceUrl": "https://sumakenorthamerica.com/wp-content/uploads/2024/06/2024-Pneumatic-Tools-Catalog.pdf#page=12",
+        "sourceLabel": "Sumake ST-4470A, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 9ad8de928d1401a57c1094677b32441ea89915e2248ef4e7950148ac1d955299. Sumake, PDF p. 12. Le ST-4470A est donné à 8 000 tr/min à vide, 225 mm et 1,1 kg. À embout de 6,35 mm et couple de tableau de 148 Nm identiques, le ST-4469 indique 7 500 tr/min, 230 mm et 1,12 kg. Contrôler l’encombrement et la vitesse propres à la référence. Débit publié : 270 L/min et 9,5 cfm, régime non indiqué. Pression d’alimentation recommandée dans le catalogue : 6,2 bar. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:yokota-mg-oa:review-december3-2026-yokota-mg-oa:2026-12-03",
+      "evidenceId": "review-december3-2026-yokota-mg-oa",
+      "productId": "yokota-mg-oa",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "2ccac4ae1949d9aae715cf8a02320d007e1a1e3d24d8e4724b94bdfe27dbf364",
+      "snapshot": {
+        "id": "review-december3-2026-yokota-mg-oa",
+        "sourceUrl": "https://www.rami-yokota.com/media/mpnb45zf/powertools_spread_fr.pdf#page=44",
+        "sourceLabel": "Yokota MG-OA, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet f22d1a57dc63da65a76cb6ba58b2c7f43dba3dbb28ee9032eca6ab1e1fa99c0e. Yokota, PDF p. 44. Le MG-OA est la meuleuse d’angle de 20 mm à pince de 6 mm et 25 000 tr/min. Le RRI-3430 du même tableau indique des pinces de 3 et 6 mm à 30 000 tr/min. Le MG-OC figure dans l’autre groupe du tableau. Les pinces et le format du corps guident le choix pour un accès étroit. Débit publié : 6,2 L/s, régime non indiqué. Consigne générale de service dynamique : 6,3 bar à l’outil en fonctionnement. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:yokota-yd-600sz:review-december3-2026-yokota-yd-600sz:2026-12-03",
+      "evidenceId": "review-december3-2026-yokota-yd-600sz",
+      "productId": "yokota-yd-600sz",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "849d5481fe02ff78d66d66649fade5fbea48cd595ecad4c829fbe769108cd3a0",
+      "snapshot": {
+        "id": "review-december3-2026-yokota-yd-600sz",
+        "sourceUrl": "https://www.rami-yokota.com/media/mpnb45zf/powertools_spread_fr.pdf#page=41",
+        "sourceLabel": "Yokota YD-600SZ, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet f22d1a57dc63da65a76cb6ba58b2c7f43dba3dbb28ee9032eca6ab1e1fa99c0e. Yokota, PDF p. 41. Le YD-600SZ droit utilise un embout six pans de 1/4 pouce à 7 500 tr/min. Sa gâchette offre quatre crans d’admission d’air. Le YD-40PZ à poignée pistolet monte à 14 000 tr/min. Le choix porte sur la forme d’accès et la manière de régler l’outil. Débit publié : 5 L/s, régime non indiqué. Consigne générale de service dynamique : 6,3 bar à l’outil en fonctionnement. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:yokota-yla70e:review-december3-2026-yokota-yla70e:2026-12-03",
+      "evidenceId": "review-december3-2026-yokota-yla70e",
+      "productId": "yokota-yla70e",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "4be2122019f5c57dc4f6c4faff56775c2a11284208bcfa9fc55441faaac29e0a",
+      "snapshot": {
+        "id": "review-december3-2026-yokota-yla70e",
+        "sourceUrl": "https://www.rami-yokota.com/media/godd0tdm/2026_fr_outils_d-assemblage_spreads.pdf#page=17",
+        "sourceLabel": "Yokota YLA70E, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 6b7dca4923bfef1dbe2c7f6691e91e07f92fec5c1fa3b8d56f211ecbdb5e4845. Yokota, PDF p. 17. Le YLA70E à carré de 3/8 pouce couvre 20–35 Nm à la pression d’essai de couple de 0,5–0,6 MPa. Le YLA60E couvre 13–22 Nm avec le même carré et le YLA70A utilise un six pans de 1/4 pouce. Le couple et l’entraînement distinguent les versions. Débit publié : 5,5 L/s à plein régime et 6,1 L/s à vide. Le tableau rattache 0,5–0,6 MPa à la colonne de couple. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:deprag-344-440-31u:review-december3-2026-deprag-344-440-31u:2026-12-03",
+      "evidenceId": "review-december3-2026-deprag-344-440-31u",
+      "productId": "deprag-344-440-31u",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "02fbe30d447bc18e6326363110cf2798b58ae2e657184f04d2c1c8cd95ba0217",
+      "snapshot": {
+        "id": "review-december3-2026-deprag-344-440-31u",
+        "sourceUrl": "https://www.deprag.com/fileadmin/bilder_content/emedia/broschueren_pics/emedia_schraubtechnik/D3130/D3130en.pdf#page=12",
+        "sourceLabel": "DEPRAG 344-440-31U, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 9d445214624acd388e222274452a61e9bc2026c82f3d78fae74d146516a75dbd. DEPRAG, PDF p. 12. Le DEPRAG 344-440-31U code 384210B associe 3,5–8 Nm à 1 700 tr/min. Le 344-340-31U présente 3,5–6,5 Nm à 2 400 tr/min et le 344-740-31U change de porte-embout et de plage de couple. Le suffixe et le code guident le choix de l’unité intégrée. Débit publié : 1,1 m³/min, régime non indiqué. La note des performances indique 6,3 bar. La colonne de consommation ne qualifie pas le régime permettant de dimensionner le débit. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:meuleuse-puma-at-7439:review-december3-2026-meuleuse-puma-at-7439:2026-12-03",
+      "evidenceId": "review-december3-2026-meuleuse-puma-at-7439",
+      "productId": "meuleuse-puma-at-7439",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "bd7ce79c4fb01eaf24771575f6718d6dfba057f5cc05066a5d5c9f42d00c0256",
+      "snapshot": {
+        "id": "review-december3-2026-meuleuse-puma-at-7439",
+        "sourceUrl": "https://www.pumaair.com/product-Air-Die-Grinder-AirDieGrinder-.html",
+        "sourceLabel": "PUMA AT-7439, document relu le 3 décembre 2026",
+        "sourceType": "manufacturer",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 88c358540d4f9f7e7a8a80814394047f181a06868b06c9ab2f446507be7c51d7. PUMA, tableau fabricant des meuleuses. Le rang AT-7439 donne une pince de 1/4 pouce, 20 000 tr/min, 220 mm, 0,84 kg, un raccord PT 1/4 et un flexible intérieur de 3/8 pouce. La consommation moyenne publiée est 13 scfm et 368 L/min. Le rang AT-7438 donne 24 000 tr/min et 205 mm. Le AT-7439M conserve le corps et la vitesse avec une pince de 6 mm. Vérifier la pince et l’encombrement de la référence livrée."
+      }
+    },
+    {
+      "id": "added:mirka-ros-525cv:review-december3-2026-mirka-ros-525cv:2026-12-03",
+      "evidenceId": "review-december3-2026-mirka-ros-525cv",
+      "productId": "mirka-ros-525cv",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "3bbf0494b1d13391a4e8c75152d4eec9c5963789b4333cb9a37462c1b019e253",
+      "snapshot": {
+        "id": "review-december3-2026-mirka-ros-525cv",
+        "sourceUrl": "https://cms.mirka.com/globalassets/msc/pdf/mirka-product-catalog-2022-low-res.pdf#page=110",
+        "sourceLabel": "Mirka ROS 525CV, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 2ced0651411b4d8c2cd50ec1e250c15d9fda73d452ffd72b2a9cbe8910647fc2. Mirka, PDF p. 110. Le Mirka ROS 525CV, code 8992725111, possède un plateau centralisé de 125 mm et une orbite de 2,5 mm. Le ROS 550CV conserve 125 mm et passe à 5 mm d’orbite. L’orbite guide le choix de finition entre deux plateaux de même diamètre. Débit publié : 481 L/min publiés sans pression de mesure associée. La pression d’essai du débit reste à confirmer. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:ponceuse-orbitale-gison-gp-os30:review-december3-2026-ponceuse-orbitale-gison-gp-os30:2026-12-03",
+      "evidenceId": "review-december3-2026-ponceuse-orbitale-gison-gp-os30",
+      "productId": "ponceuse-orbitale-gison-gp-os30",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "65733a055590c12dba2011fdb65177bcbdd5f4de747b89ff716c8369d24897da",
+      "snapshot": {
+        "id": "review-december3-2026-ponceuse-orbitale-gison-gp-os30",
+        "sourceUrl": "https://www.gison.com.tw/Templates/att/GISON-Air-Tools-Pneumatic-Tools-Catalogs-2018-2019-en-A4.pdf?lng=en#page=37",
+        "sourceLabel": "GISON GP-OS30, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet a2a15bbc194483ea2ed75229c0aea942929e93844a169903e6690ba1a2cb6077. GISON p. 37 du PDF, tableau des ponceuses pour bras robotisé. Le GP-OS30 pèse 1,15 kg et mesure 80 × 80 × 75 mm. Le 0,45 est la consommation en m³/min, sans régime ou pression de mesure associés. Le plateau de 75 mm distingue le modèle des GP-OS50 de 125 mm et GP-OS60 de 150 mm. Les trois diamètres d’orbite annoncés sont 2,5, 5 ou 7 mm selon l’exécution. Choisir le diamètre de plateau et confirmer l’orbite lors de la commande."
+      }
+    },
+    {
+      "id": "added:rupes-ra75a:review-december3-2026-rupes-ra75a:2026-12-03",
+      "evidenceId": "review-december3-2026-rupes-ra75a",
+      "productId": "rupes-ra75a",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "313c981e59bd861dd9509c0ee7246c04147e6bd75ce9a08c71843dae37440768",
+      "snapshot": {
+        "id": "review-december3-2026-rupes-ra75a",
+        "sourceUrl": "https://www.rupes.com/catalogue/2026/RUPES_Catalogue-2026_EN.pdf#page=62",
+        "sourceLabel": "RUPES RA75A, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 018272fb053802b4e419d3f70bb75a46a02a62aec2a0404862ded7c21b443a63. RUPES, PDF p. 62. Le RA75A travaille avec un plateau 75 mm à trois trous, une orbite de 3 mm et une aspiration centralisée. Le RA75 de même diamètre n’a pas les trois trous ni le raccord d’aspiration. Le RA150A passe à 150 mm et 5 mm d’orbite. La version A détermine l’équipement d’aspiration. Débit publié : 380 L/min au maximum. La table indique 6,2 bar dans la ligne de pression de travail. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:shinano-si-1435:review-december3-2026-shinano-si-1435:2026-12-03",
+      "evidenceId": "review-december3-2026-shinano-si-1435",
+      "productId": "shinano-si-1435",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "4e730a6a39e07d8148a34f87f2f3db51b2ddd0738eb92360ba4e1b50517296cf",
+      "snapshot": {
+        "id": "review-december3-2026-shinano-si-1435",
+        "sourceUrl": "https://shinanoinc.com/wp-content/uploads/SHINANO_General-Catalog_2025.pdf#page=10",
+        "sourceLabel": "Shinano SI-1435, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 03b3841b7d1e4a2df2330b806ac10d0e67067766a4b3daaca3f7da7e4ebc0e6b. Shinano, PDF p. 10. Le SI-1435 a un carré de 1/2 pouce, 160 Nm maximum et 140 tr/min à vide. Le SI-1262 à même carré annonce 115 Nm et 170 tr/min. Le SI-1435 mesure 368 mm d’après le dessin, contre 259 mm pour le SI-1262. Le dégagement et le couple distinguent ces deux cliquets. Débit publié : 13,3 L/s au maximum et 2,2 L/s en moyenne. Consigne de service de la notice p. 43, à l’outil en fonctionnement : 0,63 MPa. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:shinano-si-1550:review-december3-2026-shinano-si-1550:2026-12-03",
+      "evidenceId": "review-december3-2026-shinano-si-1550",
+      "productId": "shinano-si-1550",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "8ef913bf9260167486ee7e88025abbb50f2c0413f372243a74d75888fcae60ab",
+      "snapshot": {
+        "id": "review-december3-2026-shinano-si-1550",
+        "sourceUrl": "https://shinanoinc.com/wp-content/uploads/SHINANO_General-Catalog_2025.pdf#page=5",
+        "sourceLabel": "Shinano SI-1550, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 03b3841b7d1e4a2df2330b806ac10d0e67067766a4b3daaca3f7da7e4ebc0e6b. Shinano, PDF p. 5. Le SI-1550 à carré de 3/4 pouce mesure 218 mm et annonce 1 650 Nm maximum. Le SI-1556 à enclume prolongée de 6 pouces mesure 366 mm et annonce 1 550 Nm. Le SI-1550SR ajoute la commande de pleine puissance en marche arrière. Choisir l’enclume et la commande pour l’assemblage. Débit publié : 22,6 L/s au maximum et 3,8 L/s en moyenne. Consigne de service de la notice p. 43, à l’outil en fonctionnement : 0,63 MPa. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:shinano-si-2022s-6:review-december3-2026-shinano-si-2022s-6:2026-12-03",
+      "evidenceId": "review-december3-2026-shinano-si-2022s-6",
+      "productId": "shinano-si-2022s-6",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "c40d2b8f43516434d8c98d1f3fe4fb94e7e6af5eea508bf39a7325016d9073f4",
+      "snapshot": {
+        "id": "review-december3-2026-shinano-si-2022s-6",
+        "sourceUrl": "https://shinanoinc.com/wp-content/uploads/SHINANO_General-Catalog_2025.pdf#page=20",
+        "sourceLabel": "Shinano SI-2022S-6, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 03b3841b7d1e4a2df2330b806ac10d0e67067766a4b3daaca3f7da7e4ebc0e6b. Shinano, PDF p. 20. Le SI-2022S-6 à pince de 6 mm et axe prolongé annonce 24 000 tr/min. Le SI-2022S utilise une pince de 1/4 pouce, et le SI-2023-6 à pince de 6 mm fonctionne à 6 000 tr/min. La pince métrique et la vitesse à vide déterminent l’accessoire approprié. Débit publié : 12,7 L/s au maximum et 2,1 L/s en moyenne. Consigne de service de la notice p. 43, à l’outil en fonctionnement : 0,63 MPa. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:shinano-si-3103bm:review-december3-2026-shinano-si-3103bm:2026-12-03",
+      "evidenceId": "review-december3-2026-shinano-si-3103bm",
+      "productId": "shinano-si-3103bm",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "297e858b68b9210f7fd9935ff33c9edeaca7816e57987191b1f27e98e9d5b486",
+      "snapshot": {
+        "id": "review-december3-2026-shinano-si-3103bm",
+        "sourceUrl": "https://shinanoinc.com/wp-content/uploads/SHINANO_General-Catalog_2025.pdf#page=11",
+        "sourceLabel": "Shinano SI-3103BM, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 03b3841b7d1e4a2df2330b806ac10d0e67067766a4b3daaca3f7da7e4ebc0e6b. Shinano, PDF p. 11. Le SI-3103BM annonce un plateau autoagrippant de 125 mm, une orbite de 5 mm et 9 000 tr/min. Le SI-3103B du même bloc est fourni avec un plateau cuir. Le suffixe M qualifie le support d’abrasif à commander. Débit publié : 7,9 L/s au maximum et 1,3 L/s en moyenne. Consigne de service de la notice p. 43, à l’outil en fonctionnement : 0,63 MPa. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
+      }
+    },
+    {
+      "id": "added:dalgakiran-inversys-plus-pm-37:review-december3-2026-dalgakiran-inversys-plus-pm-37:2026-12-03",
+      "evidenceId": "review-december3-2026-dalgakiran-inversys-plus-pm-37",
+      "productId": "dalgakiran-inversys-plus-pm-37",
+      "productType": "compressor",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "3abf1c136cc46747f8abbccb4db0de160279a0a1573173b9ad30b8aafec9243d",
+      "snapshot": {
+        "id": "review-december3-2026-dalgakiran-inversys-plus-pm-37",
+        "sourceUrl": "https://www.dalgakiran.com/Files/compressor-catalogue.pdf#page=20",
+        "sourceLabel": "Dalgakiran INVERSYS PLUS PM 37, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet aabb3138e3f934f46cf268df131ac7aa179a19ac716715bf2661475fef36438b. Dalgakiran, tableau de capacité p. 20. Le INVERSYS PLUS PM 37 est donné pour 1 310 L/min à 4 540 L/min au rang 13 bar, selon l’essai de FAD déclaré par le catalogue suivant ISO 1217, annexe E. À 13 bar, le PM 30 annonce 1,20 à 3,87 m³/min et le PM 45 n’a pas de valeur dans ce rang. Le maximum documente la capacité au point retenu. Le minimum sert à comparer la modulation. Le cycle de marche du groupe et la tenue continue restent indéterminés."
+      }
+    },
+    {
+      "id": "added:dalgakiran-inversys-plus-pm-45:review-december3-2026-dalgakiran-inversys-plus-pm-45:2026-12-03",
+      "evidenceId": "review-december3-2026-dalgakiran-inversys-plus-pm-45",
+      "productId": "dalgakiran-inversys-plus-pm-45",
+      "productType": "compressor",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "fe1c36f5902b96aad153bb101255c7456e9923bd3a5113b41309319c66c8ab0f",
+      "snapshot": {
+        "id": "review-december3-2026-dalgakiran-inversys-plus-pm-45",
+        "sourceUrl": "https://www.dalgakiran.com/Files/compressor-catalogue.pdf#page=20",
+        "sourceLabel": "Dalgakiran INVERSYS PLUS PM 45, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet aabb3138e3f934f46cf268df131ac7aa179a19ac716715bf2661475fef36438b. Dalgakiran, tableau de capacité p. 20. Le INVERSYS PLUS PM 45 est donné pour 1 370 L/min à 7 220 L/min au rang 10 bar, selon l’essai de FAD déclaré par le catalogue suivant ISO 1217, annexe E. À 10 bar, le PM 37 annonce 1,51 à 5,55 m³/min et le PM 55 annonce 2,42 à 8,76 m³/min. Le maximum documente la capacité au point retenu. Le minimum sert à comparer la modulation. Le cycle de marche du groupe et la tenue continue restent indéterminés."
+      }
+    },
+    {
+      "id": "added:ekomak-dmd-300:review-december3-2026-ekomak-dmd-300:2026-12-03",
+      "evidenceId": "review-december3-2026-ekomak-dmd-300",
+      "productId": "ekomak-dmd-300",
+      "productType": "compressor",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "452cb522cccad34238c70716bd6b43efa00c1eaff907910990ae9b51605c263a",
+      "snapshot": {
+        "id": "review-december3-2026-ekomak-dmd-300",
+        "sourceUrl": "https://www.ekomak.com/content/dam/brands/ekomak/products-bp-structure/oil-injected-screw-compressor/ivr/eko-8-22-x-vst/eko-16-22-x-vst/leaflet/Ekomak%20DMD%20200-400%20EKO%2016-22X%20VST%20Sales%20Leaflet%20EN%206999970200.pdf#page=5",
+        "sourceLabel": "Ekomak DMD 300, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 609ea406512a3dadefd878925a1b50486dc5b4dbe0f307b41f2a45cd726584b8. Ekomak, brochure constructeur p. 5. Le DMD 300 est donné pour 167 m³/h sur le rang de pression maximale 13 bar et dans la colonne de débit aux conditions de référence. Les DMD 200 et DMD 400 ont leurs propres lignes et puissances nominales. Le tableau distingue également base, version avec sécheur et montage sur cuve. La pression de mesure associée au débit de ce rang n’est pas donnée séparément. Le cycle de 100 % est indiqué pour l’élément à vis et reste hors du calcul de service continu du groupe."
+      }
+    },
+    {
+      "id": "added:ekomak-dmd-40-cr:review-december3-2026-ekomak-dmd-40-cr:2026-12-03",
+      "evidenceId": "review-december3-2026-ekomak-dmd-40-cr",
+      "productId": "ekomak-dmd-40-cr",
+      "productType": "compressor",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "fededb57571fec6f682c2f33e38473658773c4ceb018c6cf3df03877a78999d4",
+      "snapshot": {
+        "id": "review-december3-2026-ekomak-dmd-40-cr",
+        "sourceUrl": "https://www.ekomak.com/content/dam/brands/ekomak/products-bp-structure/oil-injected-screw-compressor/fixed-speed/dmd-30-400/Ekomak%20DMD%2030-75%20Sales%20Leaflet%206999970220%20EN%20LR.pdf#page=3",
+        "sourceLabel": "Ekomak DMD 40 CR, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet fd54c02e168a7e0a604263b5b075e20280c649b5647ec0210fed527225764387. Ekomak, brochure constructeur p. 3. Le DMD 40 CR se distingue par la cuve de 270 L et annonce 0,38 m³/min dans la colonne 10 bar. Le 40 C et le 40 CRD ont le même débit de tableau avec d’autres montages. Le CRD ajoute un sécheur et la masse indiquée passe de 170 à 195 kg. Le choix dépend de l’équipement d’air demandé. Le cycle de 100 % est indiqué pour l’élément à vis et reste hors du calcul de service continu du groupe."
+      }
+    },
+    {
+      "id": "added:burineur-taylor-pneumatic-t-2-chipping-hammer-t-2:review-december3-2026-burineur-taylor-pneumatic-t-2-chipping-hammer-t-2:2026-12-03",
+      "evidenceId": "review-december3-2026-burineur-taylor-pneumatic-t-2-chipping-hammer-t-2",
+      "productId": "burineur-taylor-pneumatic-t-2-chipping-hammer-t-2",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "1b3312a0b18ee70d0743b152220cfc88c8cbc64d48a88fb4f07700e63d5520ad",
+      "snapshot": {
+        "id": "review-december3-2026-burineur-taylor-pneumatic-t-2-chipping-hammer-t-2",
+        "sourceUrl": "https://taylorpneumatic.com/products/t-2-chipping-hammer",
+        "sourceLabel": "Taylor Pneumatic T-#2 Chipping Hammer, document relu le 3 décembre 2026",
+        "sourceType": "manufacturer",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 641c34f7a6c97a6824e1fe1900b6143361af37caa91ac44577e94e841a2c4160. Fiches constructeur Taylor Pneumatic de la référence et de sa voisine. Le T-#2 a une course de 2 pouces et 2 150 coups/min. Le T-#3 a une course de 3 pouces et 1 900 coups/min. Le burin .680 rond est la configuration standard T-#2. Le T-#2H utilise une queue .580 hexagonale, qui limite la rotation du burin. La table met 25 dans la colonne de consommation en charge. L’unité et la pression d’essai ne sont pas indiquées."
+      }
+    },
+    {
+      "id": "added:cle-a-chocs-npk-nw-1600ha-2r-25370:review-december3-2026-cle-a-chocs-npk-nw-1600ha-2r-25370:2026-12-03",
+      "evidenceId": "review-december3-2026-cle-a-chocs-npk-nw-1600ha-2r-25370",
+      "productId": "cle-a-chocs-npk-nw-1600ha-2r-25370",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "44cfd288d88a3828189f8d8f2ee4adbce01c858a929da0dfb4e4b0ae84fb3e2b",
+      "snapshot": {
+        "id": "review-december3-2026-cle-a-chocs-npk-nw-1600ha-2r-25370",
+        "sourceUrl": "https://www.npk-en.com/app/download/10804376570/NPK_air_tool_catologue_apr2026.pdf?t=1777353985",
+        "sourceLabel": "NPK NW-1600HA(2R), document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet bd5e6718ea1d625e053449706fd6e72b801cd772ef6c74826614889dfb8ca90c. Catalogue NPK, tableau de la page PDF 6 et guide du choix des clés. Code NPK 25370, carré de 12,7 mm et vitesse à vide de 5 000 tr/min. L’enclume allongée porte l’outil à 245 mm, contre 195 mm pour le NW-1600HA(R) de code 25362. Le NW-1600SA(R) plus compact mesure 165 mm et tourne à 6 500 tr/min. La ligne donne une moyenne de 0,15 m³/min (5,3 ft³/min). La consigne de service de la gamme est 0,6 MPa à l’outil. La version longue répond à un accès en retrait. La pression de mesure de la moyenne reste inconnue."
+      }
+    },
+    {
+      "id": "added:derouilleur-a-aiguilles-taylor-pneumatic-t-6356-mini-needle-scaler-t-6356:review-december3-2026-derouilleur-a-aiguilles-taylor-pneumatic-t-6356-mini-needle-scaler-t-6356:2026-12-03",
+      "evidenceId": "review-december3-2026-derouilleur-a-aiguilles-taylor-pneumatic-t-6356-mini-needle-scaler-t-6356",
+      "productId": "derouilleur-a-aiguilles-taylor-pneumatic-t-6356-mini-needle-scaler-t-6356",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "91578f0ccfb76f6b2b19b825a1134b5e55bd6f7c8612da2b153cd8bbff781fe2",
+      "snapshot": {
+        "id": "review-december3-2026-derouilleur-a-aiguilles-taylor-pneumatic-t-6356-mini-needle-scaler-t-6356",
+        "sourceUrl": "https://taylorpneumatic.com/products/t-6356-mini-needle-scaler",
+        "sourceLabel": "Taylor Pneumatic T-6356 Mini Needle Scaler, document relu le 3 décembre 2026",
+        "sourceType": "manufacturer",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 7011781de6d90a53344348f66dd854015552571f432320e9a2e21ac7c43a4a6b. Fiches constructeur Taylor Pneumatic de la référence et de sa voisine. Le T-6356 utilise 12 aiguilles de 3 mm à 4 200 coups/min, avec une course de 1 pouce. Le T-6356SL reprend ces valeurs avec un verrou de sûreté sur son levier. Cette différence est utile lorsque la sélection exige ce verrou. Le tableau de cette fiche ne donne aucun débit d’air."
+      }
+    },
+    {
+      "id": "added:detoureuse-taylor-pneumatic-t-8705r-5-hp-router-t-8705r:review-december3-2026-detoureuse-taylor-pneumatic-t-8705r-5-hp-router-t-8705r:2026-12-03",
+      "evidenceId": "review-december3-2026-detoureuse-taylor-pneumatic-t-8705r-5-hp-router-t-8705r",
+      "productId": "detoureuse-taylor-pneumatic-t-8705r-5-hp-router-t-8705r",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "d4d68807a8af84ae6c16d70ecc91055267788575587502180bb8900853dbad94",
+      "snapshot": {
+        "id": "review-december3-2026-detoureuse-taylor-pneumatic-t-8705r-5-hp-router-t-8705r",
+        "sourceUrl": "https://taylorpneumatic.com/products/t-8705r",
+        "sourceLabel": "Taylor Pneumatic T-8705R .5 HP Router, document relu le 3 décembre 2026",
+        "sourceType": "manufacturer",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 2d10ba47e008b031c6174fc8450343eca378580905011901899010a293c06aaa. Fiches constructeur Taylor Pneumatic de la référence et de sa voisine. La T-8705R annonce 0,5 hp à 22 000 tr/min, une pince de 1/4 pouce et une base réglable. La T-9705R annonce 0,9 hp et 18 000 tr/min avec la même taille de pince. La vitesse admissible de la fraise et le besoin sous charge orientent le choix. La table indique une consommation moyenne de 8 sans préciser son unité ni la pression de mesure."
+      }
+    },
+    {
+      "id": "added:fiam-15c2apa-3i-2cs:review-december3-2026-fiam-15c2apa-3i-2cs:2026-12-03",
+      "evidenceId": "review-december3-2026-fiam-15c2apa-3i-2cs",
+      "productId": "fiam-15c2apa-3i-2cs",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "eb8a5cee82d7a34c11b2b87ed2a608a6f9fe7060585f4cc5da234bbf2f6108d8",
+      "snapshot": {
+        "id": "review-december3-2026-fiam-15c2apa-3i-2cs",
+        "sourceUrl": "https://www.fiamgroup.com/wp-content/uploads/2019/11/en-98.pdf#page=4",
+        "sourceLabel": "Fiam 15C2APA-3I-2CS, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 404a87000558613bd03106b8db96d71b2e231cecfa159123e5e6e54a598c834d. Fiam, fiche constructeur et PDF p. 4. Code Fiam 112507008, 0,6 à 2,2 Nm et 2 200 tr/min à vide. Le suffixe 2CS identifie le double signal pneumatique pour le contrôle du serrage, absent du 15C2APA3I de code 112514529. La voisine 15C3APA3I-2CS couvre 0,4 à 3,5 Nm à 1 400 tr/min. Le tableau donne 6 L/s (360 L/min) à la pression de référence 6,3 bar. Le régime de consommation nécessaire au dimensionnement reste inconnu."
+      }
+    },
+    {
+      "id": "added:fiam-fo16p:review-december3-2026-fiam-fo16p:2026-12-03",
+      "evidenceId": "review-december3-2026-fiam-fo16p",
+      "productId": "fiam-fo16p",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "4ba0334e103b2fa218f35bf41fb1906bdc33c782395bd3f5cf789e2a8028878e",
+      "snapshot": {
+        "id": "review-december3-2026-fiam-fo16p",
+        "sourceUrl": "https://www.fiamgroup.com/wp-content/uploads/2019/11/en-34.pdf#page=13",
+        "sourceLabel": "Fiam FO16P, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 4bc7b8a199880ed886511848f97c3d61ae9b8a50dbb5f0f0318dddc819dcbf62. Fiam, fiche constructeur et PDF p. 13. Code Fiam 127011516, 950 tr/min à vide, 745 W et 3,6 kg. Sortie conique nº 2, sans mandrin fourni. La FO12P tourne à 2 000 tr/min et la FO20P à 600 tr/min. Le tableau donne 14 L/s (840 L/min) à la pression de référence 6,3 bar. Le régime de consommation nécessaire au dimensionnement reste inconnu."
+      }
+    },
+    {
+      "id": "added:fs-curtis-eco-pure-vsd-132w:review-december3-2026-fs-curtis-eco-pure-vsd-132w:2026-12-03",
+      "evidenceId": "review-december3-2026-fs-curtis-eco-pure-vsd-132w",
+      "productId": "fs-curtis-eco-pure-vsd-132w",
+      "productType": "compressor",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "0620c697b03732f8cc776d8a12728a3acd7a5c9c2377734190534d7643b0f019",
+      "snapshot": {
+        "id": "review-december3-2026-fs-curtis-eco-pure-vsd-132w",
+        "sourceUrl": "https://us.fscurtis.com/wp-content/uploads/2026/08/ep-vsd-132w-100psi-cagi-data-sheet.pdf",
+        "sourceLabel": "FS-Curtis ECO-Pure VSD 132W, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet c0dd8228dae0e4703b6899b8d444094de4c0cedb128e9acd6ac4ca2276743c02. Fiches constructeur au format CAGI, page 1, datées du 28 novembre 2025. Les octets de la fiche du modèle correspondent à la transcription historique. ECO-Pure VSD 132W, compresseur sans huile à deux étages refroidi à eau. À 100 psig, la table de vitesse variable donne 436,2 à 806,0 acfm aux conditions d’entrée, selon ISO 1217, annexe E. Au débit maximal, la puissance électrique du groupe est 149,5 kW. La variante 132A, refroidie à air, affiche les mêmes débits et 153,4 kW à ce point. Le moteur nominal annonce 175 hp. Le débit nul du groupe est mesuré séparément à 80,9 kW. Le choix dépend du refroidissement et de la puissance absorbée. Le taux de marche du groupe et la pression maximale matérielle restent indéterminés."
+      }
+    },
+    {
+      "id": "added:fs-curtis-eco-pure-vsd-160a:review-december3-2026-fs-curtis-eco-pure-vsd-160a:2026-12-03",
+      "evidenceId": "review-december3-2026-fs-curtis-eco-pure-vsd-160a",
+      "productId": "fs-curtis-eco-pure-vsd-160a",
+      "productType": "compressor",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "94d6d4d0edd4b4e4dbb1e35a2251d7560a3e6f380ee85de2a850aec8523469c6",
+      "snapshot": {
+        "id": "review-december3-2026-fs-curtis-eco-pure-vsd-160a",
+        "sourceUrl": "https://us.fscurtis.com/wp-content/uploads/2026/08/ep-vsd-160a-100psi-cagi-data-sheet.pdf",
+        "sourceLabel": "FS-Curtis ECO-Pure VSD 160A, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet e181963c2db7b4e91a478ad198d2215db828bcae199936f577d2dc9f46e3e784. Fiches constructeur au format CAGI, page 1, datées du 28 novembre 2025. Les octets de la fiche du modèle correspondent à la transcription historique. ECO-Pure VSD 160A, compresseur sans huile à deux étages refroidi à air. À 100 psig, la table de vitesse variable donne 482,0 à 941,7 acfm aux conditions d’entrée, selon ISO 1217, annexe E. Au débit maximal, la puissance électrique du groupe est 180,0 kW. La variante 160W, refroidie à eau, affiche les mêmes débits et 176,1 kW à ce point. Le moteur nominal annonce 220 hp. Le débit nul du groupe est mesuré séparément à 83,0 kW. Le choix dépend du refroidissement et de la puissance absorbée. Le taux de marche du groupe et la pression maximale matérielle restent indéterminés."
+      }
+    },
+    {
+      "id": "added:kaeser-aircenter-3-secheur-et-cuve-integres-11-bar:review-december3-2026-kaeser-aircenter-3-secheur-et-cuve-integres-11-bar:2026-12-03",
+      "evidenceId": "review-december3-2026-kaeser-aircenter-3-secheur-et-cuve-integres-11-bar",
+      "productId": "kaeser-aircenter-3-secheur-et-cuve-integres-11-bar",
+      "productType": "compressor",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "31e7f1bc2156b6ed62cfc6001b3a32d0a43a665ce7ed4a41bbec60b04c05a52f",
+      "snapshot": {
+        "id": "review-december3-2026-kaeser-aircenter-3-secheur-et-cuve-integres-11-bar",
+        "sourceUrl": "https://d15gaovuyz6h3b.cloudfront.net/asset/204664918567/document_hta8dripf17chev8lit7a8c21t?content-disposition=inline#page=8",
+        "sourceLabel": "KAESER AIRCENTER 3, document relu le 3 décembre 2026",
+        "sourceType": "manufacturer",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet f787092631e05fd6445ec9a68de0498865f7aaae7f2dd538cdc345ae390b166e. Brochure KAESER SX reliée à la page constructeur AIRCENTER, pages PDF 5 et 8. AIRCENTER 3 avec sécheur frigorifique ABT 4, cuve de 200 L, moteur 2,2 kW et masse 285 kg. Configuration 11 bar : 260 L/min à 10 bar. La configuration 8 bar donne 340 L/min à 7,5 bar. Le débit du groupe complet est donné à la pression de travail selon ISO 1217:2009, annexe C/E, pression d’admission 1 bar absolu et températures d’admission et de refroidissement de 20 °C. La brochure retrouvée ne quantifie pas le taux de marche du groupe. Seul le point de débit de la configuration exacte est utilisé."
+      }
+    },
+    {
+      "id": "added:kaeser-aircenter-3-secheur-et-cuve-integres-8-bar:review-december3-2026-kaeser-aircenter-3-secheur-et-cuve-integres-8-bar:2026-12-03",
+      "evidenceId": "review-december3-2026-kaeser-aircenter-3-secheur-et-cuve-integres-8-bar",
+      "productId": "kaeser-aircenter-3-secheur-et-cuve-integres-8-bar",
+      "productType": "compressor",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "791177e86e7b3b796a37baac716b43a20541e168b822b0f00d6e6c24bb7a007f",
+      "snapshot": {
+        "id": "review-december3-2026-kaeser-aircenter-3-secheur-et-cuve-integres-8-bar",
+        "sourceUrl": "https://d15gaovuyz6h3b.cloudfront.net/asset/204664918567/document_hta8dripf17chev8lit7a8c21t?content-disposition=inline#page=8",
+        "sourceLabel": "KAESER AIRCENTER 3, document relu le 3 décembre 2026",
+        "sourceType": "manufacturer",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet f787092631e05fd6445ec9a68de0498865f7aaae7f2dd538cdc345ae390b166e. Brochure KAESER SX reliée à la page constructeur AIRCENTER, pages PDF 5 et 8. AIRCENTER 3 avec sécheur frigorifique ABT 4, cuve de 200 L, moteur 2,2 kW et masse 285 kg. Configuration 8 bar : 340 L/min à 7,5 bar. La configuration 11 bar donne 260 L/min à 10 bar. Le débit du groupe complet est donné à la pression de travail selon ISO 1217:2009, annexe C/E, pression d’admission 1 bar absolu et températures d’admission et de refroidissement de 20 °C. La brochure retrouvée ne quantifie pas le taux de marche du groupe. Seul le point de débit de la configuration exacte est utilisé."
+      }
+    },
+    {
+      "id": "added:lupamat-lpyi-110-14-k:review-december3-2026-lupamat-lpyi-110-14-k:2026-12-03",
+      "evidenceId": "review-december3-2026-lupamat-lpyi-110-14-k",
+      "productId": "lupamat-lpyi-110-14-k",
+      "productType": "compressor",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "cd67c97b72de95002d40f084ecedb8159cc6ddc8910c570ffbd6a417af9effba",
+      "snapshot": {
+        "id": "review-december3-2026-lupamat-lpyi-110-14-k",
+        "sourceUrl": "https://lupamat.com/pdf/Lupamat-EN-Katalog.pdf#page=22",
+        "sourceLabel": "Lupamat LPYI 110/14 K, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 3330cc258da3e7cf4f293c5af0da2ae3ced11d881237b550687f50e1f01fd978. Catalogue Lupamat, page PDF 22, tableau de droite. La variante K est carénée sans cuve intégrée, selon la rubrique Cabinet Type. Les modèles K, KD et D de 11 kW à 14 bar se distinguent par leur montage. Le D utilise une cuve de 387 L avec une autre implantation. La table sépare 1 545 L/min de déplacement et 1 050 L/min de FAD. Elle donne 14 bar comme pression maximale. La table n’indique pas de pression d’essai pour le FAD de 1 050 L/min. Le taux de marche du groupe reste indéterminé."
+      }
+    },
+    {
+      "id": "added:lupamat-lpyi-110-14-kd:review-december3-2026-lupamat-lpyi-110-14-kd:2026-12-03",
+      "evidenceId": "review-december3-2026-lupamat-lpyi-110-14-kd",
+      "productId": "lupamat-lpyi-110-14-kd",
+      "productType": "compressor",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "35c83aad29a98fe438f4762bf43d5742d42eb61e54cdaa14404cdb7d03371519",
+      "snapshot": {
+        "id": "review-december3-2026-lupamat-lpyi-110-14-kd",
+        "sourceUrl": "https://lupamat.com/pdf/Lupamat-EN-Katalog.pdf#page=22",
+        "sourceLabel": "Lupamat LPYI 110/14 KD, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 3330cc258da3e7cf4f293c5af0da2ae3ced11d881237b550687f50e1f01fd978. Catalogue Lupamat, page PDF 22, tableau de droite. La variante KD combine caisson et cuve de 387 L dans la rubrique Receiver Mounted Cabinet Type. Les modèles K, KD et D de 11 kW à 14 bar se distinguent par leur montage. Le D utilise une cuve de 387 L avec une autre implantation. La table sépare 1 545 L/min de déplacement et 1 050 L/min de FAD. Elle donne 14 bar comme pression maximale. La table n’indique pas de pression d’essai pour le FAD de 1 050 L/min. Le taux de marche du groupe reste indéterminé."
+      }
+    },
+    {
+      "id": "added:marteau-a-river-kuani-ki-4791-xp4:review-december3-2026-marteau-a-river-kuani-ki-4791-xp4:2026-12-03",
+      "evidenceId": "review-december3-2026-marteau-a-river-kuani-ki-4791-xp4",
+      "productId": "marteau-a-river-kuani-ki-4791-xp4",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "06d29075ff6f20fce7efa45c2d3d0539816bc95668bb716675b9c74f7777928e",
+      "snapshot": {
+        "id": "review-december3-2026-marteau-a-river-kuani-ki-4791-xp4",
+        "sourceUrl": "https://www.kuani.com/TW/ImgKuani/%E7%B6%9C%E5%90%88%E5%9E%8B%E9%8C%84%20202310-001-R2-2503%20%E5%A3%93%E7%B8%AE.pdf#page=66",
+        "sourceLabel": "KUANI KI-4791-XP4, document relu le 3 décembre 2026",
+        "sourceType": "manual",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 569aacfbb59d7f84482da0eff26f47c6a89293c02b85c46fc33d30338b0a6bba. Catalogue KUANI, page PDF 66 relue visuellement. KUANI KI-4791-XP4 : 1 800 coups/min, course 78 mm, longueur 211 mm et masse 1,40 kg. Le KI-4791-XP3 est plus court de 25 mm avec une course de 73 mm. Le KI-4791A-XS4 droit mesure 256 mm et frappe à 1 740 coups/min. La moyenne publiée du XP4 est de 12,4 cfm (350 L/min). Les chiffres 1 740 coups/min et 256 mm appartiennent à XS4. Le choix dépend de la course, de l’encombrement et de la poignée. La pression et le régime en charge restent indéterminés."
+      }
+    },
+    {
+      "id": "added:marteau-a-river-taylor-pneumatic-t-1x-401-jiffy-style-shank-rivet-hammer-2850-bpm-t-1x:review-december3-2026-marteau-a-river-taylor-pneumatic-t-1x-401-jiffy-style-shank-rivet-hammer-2850-bpm-t-1x:2026-12-03",
+      "evidenceId": "review-december3-2026-marteau-a-river-taylor-pneumatic-t-1x-401-jiffy-style-shank-rivet-hammer-2850-bpm-t-1x",
+      "productId": "marteau-a-river-taylor-pneumatic-t-1x-401-jiffy-style-shank-rivet-hammer-2850-bpm-t-1x",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "3485e28395740a3252f1c3aaa08a2dd2412a54b3f5d30010f478f36b5b8bf496",
+      "snapshot": {
+        "id": "review-december3-2026-marteau-a-river-taylor-pneumatic-t-1x-401-jiffy-style-shank-rivet-hammer-2850-bpm-t-1x",
+        "sourceUrl": "https://taylorpneumatic.com/products/t-1x-401-shank-rivet-hammer-2600-bpm",
+        "sourceLabel": "Taylor Pneumatic T-1X .401(Jiffy Style) Shank Rivet Hammer 2850 Bpm, document relu le 3 décembre 2026",
+        "sourceType": "manufacturer",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 1451a909ee77c044f3ad915b36bf2373d4a55108e5757ecbf5edbb8eecbf8522. Fiches constructeur Taylor Pneumatic de la référence et de sa voisine. Le T-1X combine une queue .401 de type Jiffy, 2 850 coups/min et une longueur de 4 pouces pour intervenir dans un espace réduit. Le T-1XS partage les mesures de la table et ajoute une butée de réglage de la course de gâchette. Cette butée distingue les deux versions. La table indique 9 en charge sans unité ni pression d’essai. Le plafond de service est 90 psi."
+      }
+    },
+    {
+      "id": "added:pferd-pbs-5-155-hv-1924:review-december3-2026-pferd-pbs-5-155-hv-1924:2026-12-03",
+      "evidenceId": "review-december3-2026-pferd-pbs-5-155-hv-1924",
+      "productId": "pferd-pbs-5-155-hv-1924",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "5e10a25e84158cad4caa334d273626b2ed2976ef1ae0805927820cab5a6704d9",
+      "snapshot": {
+        "id": "review-december3-2026-pferd-pbs-5-155-hv-1924",
+        "sourceUrl": "https://fr.pferd.com/fr/ponceuse-a-bande-pneumatique-pbs-5155?a%5Btype-tds%5D=BSVA+5%2F155-19%2F24x480+compris",
+        "sourceLabel": "PFERD PBS 5/155 HV 1924, document relu le 3 décembre 2026",
+        "sourceType": "manufacturer",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet 72bc0b89d5bc93b4b031e56882a7a965d6abe5aaa2d1b0ff63fba6df3f1ce68e. Fiches PFERD de la référence et de sa voisine. Article PFERD 80704020, 370 W et vitesse de bande 21 m/s. Le bras BSVA 5/155-19/24 × 480 fourni se distingue du bras BSVA 5/155-8/24 × 480 de la HV 824. La fiche groupe bien les deux options de bande et leurs bras distincts. Débits distincts : 0,40 m³/min sous charge et 0,60 m³/min à vide. Pression de service recommandée : 6,3 bar. La fiche ne donne pas la pression de mesure associée à ces valeurs."
+      }
+    },
+    {
+      "id": "added:pferd-pg-8-160-hv:review-december3-2026-pferd-pg-8-160-hv:2026-12-03",
+      "evidenceId": "review-december3-2026-pferd-pg-8-160-hv",
+      "productId": "pferd-pg-8-160-hv",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "5b36b3bf7ea1862054cd6e57f5a4104990d27c88033cda617949bfc7d699d4f2",
+      "snapshot": {
+        "id": "review-december3-2026-pferd-pg-8-160-hv",
+        "sourceUrl": "https://fr.pferd.com/fr/meuleuse-droite-pneumatique-pg-8160",
+        "sourceLabel": "PFERD PG 8/160 HV, document relu le 3 décembre 2026",
+        "sourceType": "manufacturer",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet fdf302d1721b2d625706b5fdbcb8b6871b6df59d8afec5fc54af6a64797660a5. Fiches PFERD de la référence et de sa voisine. Article PFERD 80107041, 600 W, 16 000 tr/min et pince de 6 mm fournie. La PG 8/100 HV a la même puissance mais tourne à 10 000 tr/min. Vérifier la vitesse admise par l’outil monté. Débits distincts : 0,85 m³/min sous charge et 0,34 m³/min à vide. Pression de service recommandée : 6,3 bar. La fiche ne donne pas la pression de mesure associée à ces valeurs."
+      }
+    },
+    {
+      "id": "added:scie-taylor-pneumatic-t-7702-reciprocating-mini-saw-t-7702:review-december3-2026-scie-taylor-pneumatic-t-7702-reciprocating-mini-saw-t-7702:2026-12-03",
+      "evidenceId": "review-december3-2026-scie-taylor-pneumatic-t-7702-reciprocating-mini-saw-t-7702",
+      "productId": "scie-taylor-pneumatic-t-7702-reciprocating-mini-saw-t-7702",
+      "productType": "tool",
+      "occurredAt": "2026-12-03",
+      "kind": "added",
+      "summary": "Source officielle ajoutée lors de l’extension du catalogue technique.",
+      "fingerprint": "407943670c95ad331e255a282ae86a71c3d64302b6b87e3e95126a2e502ad3ef",
+      "snapshot": {
+        "id": "review-december3-2026-scie-taylor-pneumatic-t-7702-reciprocating-mini-saw-t-7702",
+        "sourceUrl": "https://taylorpneumatic.com/products/t-7702-reciprocating-mini-saw",
+        "sourceLabel": "Taylor Pneumatic T-7702 Reciprocating Mini Saw, document relu le 3 décembre 2026",
+        "sourceType": "manufacturer",
+        "sourceRole": "primary",
+        "retrievedAt": "2026-12-03",
+        "confidence": "B",
+        "notes": "SHA-256 du corps complet f5c55510be5b51789327b1d8a229400b831527b06995b711110539e3e1fb79b7. Fiches constructeur Taylor Pneumatic de la référence et de sa voisine. La mini-scie T-7702 a une course de 1/4 pouce et 10 000 courses/min. Sa table indique 5 cfm en charge. La T-9702 partage le débit de tableau mais a une course de 7/16 pouce et une cadence annoncée de 5 000. La course et l’encombrement orientent le choix de travail. La fiche donne 5 cfm en charge et un plafond de service de 90 psi. La pression de mesure du débit reste inconnue."
+      }
     }
   ],
-  "historyVersion": "5c4cbde33219c1e2cee7cf86b7af2d545144444f4b6e536e8a228b3f7713ef3b"
+  "historyVersion": "6258043d12b390d575839c424336142b8bdfa30bed6b45c2564c4befac8cda1b"
 }

@@ -1,3 +1,4 @@
+import { beforeDecember3ReserveReview } from '../../tests/fixtures/catalog-before-2026-12-03.mjs';
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { describe, expect, it } from 'vitest';
@@ -84,8 +85,8 @@ describe('November1 factual corrections of reserved references', () => {
  it('explains the scope delta from exactly seven retired fixed-flow profiles', () => {
   const retired = snapshot.rows.filter(row => row.before.demandModel === 'fixed-flow' && row.after.demandModel === 'variable-volume');
   expect(retired).toHaveLength(7);
-  const previous = createCatalogScope(compressors.map(beforeReservedNovember1Followup), tools.map(beforeReservedNovember1Followup));
-  const current = createCatalogScope(compressors.map(beforeReservedNovember3Followup), tools.map(beforeReservedNovember3Followup));
+  const previous = createCatalogScope(compressors.map(beforeDecember3ReserveReview).map(beforeReservedNovember1Followup), tools.map(beforeDecember3ReserveReview).map(beforeReservedNovember1Followup));
+  const current = createCatalogScope(compressors.map(beforeDecember3ReserveReview).map(beforeReservedNovember3Followup), tools.map(beforeDecember3ReserveReview).map(beforeReservedNovember3Followup));
   expect(previous.fixed_flow_tool_count).toBe(8876);
   expect(previous.fixed_verdict_count).toBe(45791284);
   expect(previous.parametric_combination_count).toBe(57837549);

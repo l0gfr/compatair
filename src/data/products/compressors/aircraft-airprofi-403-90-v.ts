@@ -19,21 +19,17 @@ const product: CompressorInput = {
 		"sourceLabel": "Carte technique CompatAir, valeurs déclarées par le fabricant ; pas une photographie du produit ; fondée sur le relevé fabricant historique conservé par CompatAir"
 	},
 	"editorial": {
-		"overview": "Aircraft AIRPROFI 403/90 V, référence 2018434 : cuve de 90 L, pression maximale publiée de 10 bar. Aucun débit FAD avec conditions de mesure complètes n’est établi dans les sources retenues ; la compatibilité pneumatique reste indéterminée. Capacité de remplissage approximative : 285 l/min. Condition de remplissage publiée : à 6 bar de pression de travail.",
+		"overview": "Notice originale Aircraft p. 9, article 2018434. Le rang donne 90 L, 400 V et environ 285 L/min de remplissage à 6 bar. La puissance en sortie est 2,2 kW pour 2,76 kW absorbés. Le 401/90 V partage l’encombrement selon le manuel, mais utilise 230 V et annonce environ 266 L/min de remplissage. Les deux puissances et les volumes aident à choisir le raccordement. La capacité de remplissage ne documente toujours pas un point FAD applicable au moteur.",
 		"verifiedFacts": [
-			"Débit FAD exploitable pour un verdict : non établi dans les sources retenues.",
-			"Compresseur à pistons. Puissance moteur publiée : 2,2 kW.",
-			"Débit aspiré : 390 L/min, distinct du débit restitué.",
-			"Alimentation publiée : 400 V.",
-			"Capacité de remplissage approximative : 285 l/min.",
-			"Condition de remplissage publiée : à 6 bar de pression de travail.",
-			"Nombre de cylindres : 2."
+			"Puissance en sortie 2,2 kW et puissance absorbée 2,76 kW selon la table du manuel.",
+			"Cuve 90 L. Masse 77 kg et dimensions 600 × 600 × 1030 mm dans cette édition.",
+			"Débit aspiré approximatif 390 L/min. Capacité de remplissage à 6 bar : environ 285 L/min.",
+			"Alimentation 400 V à 50 Hz. La notice déclare un régime S3 avec 60 % dans son tableau."
 		],
 		"limitations": [
-			"Une valeur de débit sans pression de mesure associée ne permet pas de construire une courbe FAD. Aucun point n’est estimé.",
-			"Le taux de marche continu n’est pas établi dans cette fiche. La disponibilité commerciale reste à confirmer.",
-			"La capacité de remplissage et sa pression éventuelle ne sont pas assimilées à un débit FAD certifié. Demander les conditions d’essai et le débit utile à la pression de l’outil.",
-			"Écarts entre documents fabricant : Puissance (kW, qualification à confirmer) : relevé de fiche du 27/09/2026 = 2,2 ; AIRCRAFT Hauptkatalog 2026/27 = 2,8. Dimensions L × l × H (mm) : relevé de fiche du 27/09/2026 = 600 × 600 × 1030 ; AIRCRAFT Hauptkatalog 2026/27 = 600 × 600 × 1070. Masse approximative (kg) : relevé de fiche du 27/09/2026 = 77 ; AIRCRAFT Hauptkatalog 2026/27 = 66."
+			"La table de remplissage n’établit pas le FAD de calcul et le verdict reste insufficient_data.",
+			"Les chiffres du manuel s’appliquent à l’article et à l’édition indiqués. Des différences sont conservées dans la transcription historique.",
+			"Confirmer l’encombrement et le régime sur la plaque de la machine livrée."
 		]
 	},
 	"specifications": [
@@ -116,6 +112,27 @@ const product: CompressorInput = {
 				"aircraft-2018434-20260927",
 				"aircraft-2018434-documentation-20261023"
 			]
+		},
+		{
+			"label": "Puissances en sortie et absorbée selon le manuel",
+			"value": "2,2 kW et 2,76 kW",
+			"evidenceIds": [
+				"review-december3-2026-aircraft-airprofi-403-90-v"
+			]
+		},
+		{
+			"label": "Remplissage à 6 bar selon le manuel",
+			"value": "Environ 285 L/min",
+			"evidenceIds": [
+				"review-december3-2026-aircraft-airprofi-403-90-v"
+			]
+		},
+		{
+			"label": "Encombrement et masse dans le manuel",
+			"value": "600 × 600 × 1030 mm et 77 kg",
+			"evidenceIds": [
+				"review-december3-2026-aircraft-airprofi-403-90-v"
+			]
 		}
 	],
 	"evidence": [
@@ -138,32 +155,42 @@ const product: CompressorInput = {
 			"retrievedAt": "2026-10-23",
 			"confidence": "A",
 			"notes": "Document fabricant consulté le 23/10/2026. Diffusion : OXOMI, portail public MROSE, fournisseur Stürmer 702076. Empreinte PDF SHA-256 : 3917824170e53035dbe1f3eb1fbfd745f22d0ddb7009209b82efabe2ca9b1e7c. Identité exacte vérifiée. Périmètre et écarts consignés dans le registre de revue du 23/10/2026 ; les caractéristiques de la fiche web de septembre gardent leur preuve historique distincte."
+		},
+		{
+			"id": "review-december3-2026-aircraft-airprofi-403-90-v",
+			"sourceUrl": "https://www.vaentek.de/WebRoot/Store22/Shops/93216177/61FD/5955/0240/FB5B/7B7E/0A0C/6D10/77D5/AC_BA_AIRPROFI_401_853_DE4.pdf#page=9",
+			"sourceLabel": "Aircraft AIRPROFI 403/90 V, document relu le 3 décembre 2026",
+			"sourceType": "manual",
+			"sourceRole": "primary",
+			"retrievedAt": "2026-12-03",
+			"confidence": "B",
+			"notes": "SHA-256 du corps complet 106d307937d02d330e53860b8e95d7278248ed5bb397e29d674303426883d065. Notice originale Aircraft p. 9, article 2018434. Le rang donne 90 L, 400 V et environ 285 L/min de remplissage à 6 bar. La puissance en sortie est 2,2 kW pour 2,76 kW absorbés. Le 401/90 V partage l’encombrement selon le manuel, mais utilise 230 V et annonce environ 266 L/min de remplissage. Les deux puissances et les volumes aident à choisir le raccordement. La capacité de remplissage ne documente toujours pas un point FAD applicable au moteur."
 		}
 	],
 	"fieldSources": {
 		"mpn": [
-			"aircraft-2018434-20260927"
+			"review-december3-2026-aircraft-airprofi-403-90-v"
 		],
 		"tankLiters": [
-			"aircraft-2018434-20260927"
+			"review-december3-2026-aircraft-airprofi-403-90-v"
 		],
 		"maxPressureBar": [
-			"aircraft-2018434-20260927"
+			"review-december3-2026-aircraft-airprofi-403-90-v"
 		],
 		"fadCurve": [
-			"aircraft-2018434-20260927"
+			"review-december3-2026-aircraft-airprofi-403-90-v"
 		],
 		"oilType": [
-			"aircraft-2018434-20260927"
+			"review-december3-2026-aircraft-airprofi-403-90-v"
 		],
 		"intakeFlowLpm": [
-			"aircraft-2018434-20260927"
+			"review-december3-2026-aircraft-airprofi-403-90-v"
 		],
 		"powerKw": [
-			"aircraft-2018434-20260927"
+			"review-december3-2026-aircraft-airprofi-403-90-v"
 		],
 		"voltage": [
-			"aircraft-2018434-20260927"
+			"review-december3-2026-aircraft-airprofi-403-90-v"
 		]
 	},
 	"notes": [

@@ -9,11 +9,9 @@ const product: ToolProfileInput = {
 	"categoryId": "ponceuse-bande",
 	"category": "ponceuse-bande",
 	"label": "PFERD PBS 5/155 HV 1924",
-	"demandModel": "fixed-flow",
+	"demandModel": "variable-volume",
 	"workingPressureBar": {
-		"min": 6.3,
-		"typical": 6.3,
-		"max": 6.3
+		"typical": 6.3
 	},
 	"confidence": "B",
 	"image": {
@@ -23,34 +21,31 @@ const product: ToolProfileInput = {
 		"sourceLabel": "Carte technique CompatAir, valeurs déclarées par le fabricant ; pas une photographie du produit"
 	},
 	"editorial": {
-		"overview": "PFERD PBS 5/155 HV 1924, référence 80704020. Le dimensionnement utilise 600 L/min à 6,3 bar, selon les régimes publiés par le fabricant. Longueur : 397 mm. Poids net de la machine : 1.39 kg. Puissance délivrée : 370 Watt.",
+		"overview": "Article PFERD 80704020, 370 W et vitesse de bande 21 m/s. Le bras BSVA 5/155-19/24 × 480 fourni se distingue du bras BSVA 5/155-8/24 × 480 de la HV 824. La fiche groupe bien les deux options de bande et leurs bras distincts.",
 		"verifiedFacts": [
-			"Pression de service publiée sur cette fiche : 6.3 bar. Aucune autre pression de fonctionnement n’est déduite.",
-			"Consommation sous charge : 0.4 m³/min ; à vide : 0.6 m³/min. La valeur la plus élevée est retenue pour le dimensionnement : 600 L/min (m³/min × 1 000).",
-			"Référence fabricant : 80704020.",
-			"Longueur : 397 mm.",
-			"Poids net de la machine : 1.39 kg.",
-			"Puissance délivrée : 370 Watt."
+			"Article PFERD 80704020, 370 W et vitesse de bande 21 m/s.",
+			"Le bras BSVA 5/155-19/24 × 480 fourni se distingue du bras BSVA 5/155-8/24 × 480 de la HV 824. La fiche groupe bien les deux options de bande et leurs bras distincts.",
+			"Débits du tableau : 0,40 m³/min sous charge et 0,60 m³/min à vide.",
+			"Pression de service recommandée : 6,3 bar."
 		],
 		"limitations": [
-			"Caractéristiques déclarées par le constructeur ; aucune mesure physique réalisée par CompatAir.",
-			"La présence au catalogue fabricant ne prouve ni le stock d’un distributeur, ni un volume de ventes.",
-			"La valeur la plus élevée à vide ou en charge couvre les deux régimes documentés ; aucune moyenne de cycle n’est substituée à ces valeurs."
+			"La fiche ne donne pas la pression de mesure associée à ces valeurs.",
+			"Les deux valeurs documentent les régimes sans fournir un point de calcul à la pression de service."
 		]
 	},
 	"specifications": [
 		{
 			"label": "Condition de pression",
-			"value": "Pression de service publiée sur cette fiche : 6.3 bar. Aucune autre pression de fonctionnement n’est déduite.",
+			"value": "Pression de service recommandée : 6,3 bar. La fiche ne donne pas la pression de mesure associée à ces valeurs.",
 			"evidenceIds": [
-				"pferd-80704020-20260927"
+				"review-december3-2026-pferd-pbs-5-155-hv-1924"
 			]
 		},
 		{
 			"label": "Condition de consommation",
-			"value": "Consommation sous charge : 0.4 m³/min ; à vide : 0.6 m³/min. La valeur la plus élevée est retenue pour le dimensionnement : 600 L/min (m³/min × 1 000).",
+			"value": "0,40 m³/min sous charge et 0,60 m³/min à vide. Pression d’essai absente du tableau.",
 			"evidenceIds": [
-				"pferd-80704020-20260927"
+				"review-december3-2026-pferd-pbs-5-155-hv-1924"
 			]
 		},
 		{
@@ -98,6 +93,16 @@ const product: ToolProfileInput = {
 			"retrievedAt": "2026-09-27",
 			"confidence": "A",
 			"notes": "Consommation sous charge : 0.4 m³/min ; à vide : 0.6 m³/min. La valeur la plus élevée est retenue pour le dimensionnement : 600 L/min (m³/min × 1 000)."
+		},
+		{
+			"id": "review-december3-2026-pferd-pbs-5-155-hv-1924",
+			"sourceUrl": "https://fr.pferd.com/fr/ponceuse-a-bande-pneumatique-pbs-5155?a%5Btype-tds%5D=BSVA+5%2F155-19%2F24x480+compris",
+			"sourceLabel": "PFERD PBS 5/155 HV 1924, document relu le 3 décembre 2026",
+			"sourceType": "manufacturer",
+			"sourceRole": "primary",
+			"retrievedAt": "2026-12-03",
+			"confidence": "B",
+			"notes": "SHA-256 du corps complet 72bc0b89d5bc93b4b031e56882a7a965d6abe5aaa2d1b0ff63fba6df3f1ce68e. Fiches PFERD de la référence et de sa voisine. Article PFERD 80704020, 370 W et vitesse de bande 21 m/s. Le bras BSVA 5/155-19/24 × 480 fourni se distingue du bras BSVA 5/155-8/24 × 480 de la HV 824. La fiche groupe bien les deux options de bande et leurs bras distincts. Débits distincts : 0,40 m³/min sous charge et 0,60 m³/min à vide. Pression de service recommandée : 6,3 bar. La fiche ne donne pas la pression de mesure associée à ces valeurs."
 		}
 	],
 	"fieldSources": {
@@ -105,20 +110,17 @@ const product: ToolProfileInput = {
 			"pferd-80704020-20260927"
 		],
 		"workingPressureBar": [
-			"pferd-80704020-20260927"
+			"review-december3-2026-pferd-pbs-5-155-hv-1924"
 		],
-		"airflowLpm": [
-			"pferd-80704020-20260927"
+		"demandExplanation": [
+			"review-december3-2026-pferd-pbs-5-155-hv-1924"
 		]
 	},
 	"notes": [
-		"Données déclarées par le fabricant ; aucune mesure physique CompatAir."
+		"La fiche ne donne pas la pression de mesure associée à ces valeurs.",
+		"Caractéristiques déclarées par le fabricant."
 	],
-	"airflowLpm": {
-		"min": 600,
-		"typical": 600,
-		"max": 600
-	}
+	"demandExplanation": "La fiche ne donne pas la pression de mesure associée à ces valeurs."
 };
 
 export default product;

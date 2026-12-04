@@ -31,10 +31,11 @@ describe('Exact AIRMAN regional sources after the separate 434-page preparation'
   }
  });
  it('preserves all39207 historical events and appends four exact proofs', () => {
-  expect(evidenceHistory.events).toHaveLength(39211);
-  expect(hash(JSON.stringify(evidenceHistory.events.slice(0,39207)))).toBe(s.evidenceHistoryAppend.previousEventsSha256);
+  const historical = evidenceHistory.events.slice(0, 39211);
+  expect(historical).toHaveLength(39211);
+  expect(hash(JSON.stringify(historical.slice(0,39207)))).toBe(s.evidenceHistoryAppend.previousEventsSha256);
   expect(s.evidenceHistoryAppend.previousEventCount).toBe(39207); expect(s.evidenceHistoryAppend.addedEvents).toBe(4);
-  for(const e of evidenceHistory.events.slice(39207)) expect(hash(JSON.stringify({productId:e.productId,evidence:e.snapshot}))).toBe(e.fingerprint);
+  for(const e of historical.slice(39207)) expect(hash(JSON.stringify({productId:e.productId,evidence:e.snapshot}))).toBe(e.fingerprint);
   for(const r of s.rows) expect(r.after.evidence.slice(0,r.before.evidence.length)).toEqual(r.before.evidence);
  });
  it('keeps FAD, selected operating ceiling and thermal power separate in both engines', () => {

@@ -17,7 +17,6 @@ const product: CompressorInput = {
 	"tankLiters": 0,
 	"maxPressureBar": 7.5,
 	"fadCurve": [],
-	"dutyCycle": 1,
 	"oilType": "oil",
 	"powerKw": 132,
 	"mobility": "fixed",
@@ -74,13 +73,14 @@ const product: CompressorInput = {
 		}
 	],
 	"editorial": {
-		"overview": "BOGE SLF 181-3, 7.5 bar, insonorisation standard. S-3, insonorisation standard. La livraison effective est publiée, mais sa pression de mesure n’est pas séparément établie : aucun FAD calculable n’est ajouté.",
+		"overview": "BOGE, tableau SLF 181-3, rang de service 7,5 bar. La plage publiée est 8,12 à 22,77 m³/min, contre 7,97–19,65 pour le rang 10 bar et 7,68–16,08 pour celui à 13 bar. La comparaison sert à distinguer les pressions des versions à puissance nominale commune.",
 		"verifiedFacts": [
 			"Dimensions publiées : 3150 × 1910 × 2140 mm.",
 			"Puissance moteur publiée : 132 kW.",
-			"La documentation constructeur de cette série prévoit le service continu, sous ses conditions d’installation et d’entretien."
+			"Version et conditions de débit identifiées dans la table constructeur."
 		],
 		"limitations": [
+			"Le taux de marche du groupe n’est pas quantifié par le document retenu. Le calcul ne suppose pas de service continu.",
 			"La disponibilité actuelle et le contenu de la configuration livrée restent à confirmer.",
 			"Le maximum de pression n’est pas assimilé à une pression de mesure du FAD. Le verdict reste insufficient_data.",
 			"La classe de qualité d’air du réseau, les pertes de pression et le refroidissement nécessitent une vérification sur l’installation."
@@ -106,6 +106,16 @@ const product: CompressorInput = {
 			"retrievedAt": "2026-09-30",
 			"confidence": "B",
 			"notes": "SHA-256 721b071d19957929d82543cb2851fa494476c228f6440fe41e5ee21bcc5e038c. Transcription, unités originales et périmètre conservés dans le lot documentaire. Aucun essai physique réalisé."
+		},
+		{
+			"id": "review-december3-2026-boge-slf-181-3-7-5-bar-insonorisation-standard",
+			"sourceUrl": "https://www.boge.com/f/287325279136465/x/55679246a0/boge-datenblatt-schraubenkompressor-s-3.pdf#page=1",
+			"sourceLabel": "BOGE SLF 181-3, document relu le 3 décembre 2026",
+			"sourceType": "manual",
+			"sourceRole": "primary",
+			"retrievedAt": "2026-12-03",
+			"confidence": "B",
+			"notes": "SHA-256 du corps complet 516b7e8e9ad6af00cbdea1444d9394ba099b039f5d01c72db9c295211d69ef27. BOGE, tableau SLF 181-3, rang de service 7,5 bar. La plage publiée est 8,12 à 22,77 m³/min, contre 7,97–19,65 pour le rang 10 bar et 7,68–16,08 pour celui à 13 bar. La comparaison sert à distinguer les pressions des versions à puissance nominale commune. Le taux de marche du groupe n’est pas quantifié par le document retenu. Le calcul ne suppose pas de service continu."
 		}
 	],
 	"fieldSources": {
@@ -123,9 +133,6 @@ const product: CompressorInput = {
 		],
 		"oilType": [
 			"documented-d-boge-s3-current-p1"
-		],
-		"dutyCycle": [
-			"documented-d-boge-s3-duty"
 		]
 	},
 	"notes": [

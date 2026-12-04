@@ -22,7 +22,6 @@ const product: CompressorInput = {
 			"litersPerMinute": 10770
 		}
 	],
-	"dutyCycle": 1,
 	"oilType": "unknown",
 	"powerKw": 55,
 	"weightKg": 1700,
@@ -73,13 +72,14 @@ const product: CompressorInput = {
 		}
 	],
 	"editorial": {
-		"overview": "ALMiG F-DRIVE 55. Air cooled. Débit restitué : 10 770 L/min à 7 bar.",
+		"overview": "ALMiG p. 16, rang F-DRIVE 55. La plage annoncée à 7 bar et 50 Hz est de 1,55 à 10,77 m³/min. Le F-DRIVE 45 documente 0,88 à 8,34 m³/min aux mêmes conditions. Comparer les deux bornes avant de choisir une version à vitesse variable.",
 		"verifiedFacts": [
 			"Dimensions publiées : 1395 × 1155 × 2000 mm.",
 			"Puissance moteur publiée : 55 kW.",
-			"La documentation constructeur de cette série prévoit le service continu, sous ses conditions d’installation et d’entretien."
+			"Version et conditions de débit identifiées dans la table constructeur."
 		],
 		"limitations": [
+			"Le taux de marche du groupe n’est pas quantifié par le document retenu. Le calcul ne suppose pas de service continu.",
 			"La disponibilité actuelle et le contenu de la configuration livrée restent à confirmer.",
 			"Aucun débit n’est extrapolé au-delà des pressions publiées ; les minima de modulation ne sont pas des débits moyens d’atelier.",
 			"Le mode de lubrification n’est pas établi ici. Aucun niveau de qualité d’air n’en est déduit.",
@@ -106,6 +106,16 @@ const product: CompressorInput = {
 			"retrievedAt": "2026-09-30",
 			"confidence": "B",
 			"notes": "SHA-256 a42ca92be39e4a81a11cf3e4ec6bb3ce237552363c3b0a7d16a43761d852266f. Transcription, unités originales et périmètre conservés dans le lot documentaire. Aucun essai physique réalisé."
+		},
+		{
+			"id": "review-december3-2026-almig-f-drive-55",
+			"sourceUrl": "https://www.almig.de/fileadmin/user_upload/Prospekte/Schraubenbroschuere/ALMiG_Screwcpressor_catalog_20260706_en.pdf#page=16",
+			"sourceLabel": "ALMiG F-DRIVE 55, document relu le 3 décembre 2026",
+			"sourceType": "manual",
+			"sourceRole": "primary",
+			"retrievedAt": "2026-12-03",
+			"confidence": "B",
+			"notes": "SHA-256 du corps complet f5ca167dedaab25352808dc5001ba9badc7acffb2c37168c6d9f89182b752a0e. ALMiG p. 16, rang F-DRIVE 55. La plage annoncée à 7 bar et 50 Hz est de 1,55 à 10,77 m³/min. Le F-DRIVE 45 documente 0,88 à 8,34 m³/min aux mêmes conditions. Comparer les deux bornes avant de choisir une version à vitesse variable. Le taux de marche du groupe n’est pas quantifié par le document retenu. Le calcul ne suppose pas de service continu."
 		}
 	],
 	"fieldSources": {
@@ -123,9 +133,6 @@ const product: CompressorInput = {
 		],
 		"weightKg": [
 			"documented-d-almig-2026-p16"
-		],
-		"dutyCycle": [
-			"documented-d-almig-screw-duty"
 		]
 	},
 	"notes": [

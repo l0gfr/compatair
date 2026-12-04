@@ -1,3 +1,4 @@
+import { beforeDecember3ReserveReview, cardBeforeDecember3ReserveReview } from '../../tests/fixtures/catalog-before-2026-12-03.mjs';
 import { beforeReservedNovember6Followup } from './reviewed-catalog-amendments-2026-11-06-followup.mjs';
 const cardsNovember3 = new Map(JSON.parse(readFileSync(new URL('../../src/data/imports/catalog-amendments-reviewed-2026-11-03-reserved.json', import.meta.url))).technicalCards.map(card => [card.path, card]));
 import { beforeOctober25Review } from './reviewed-catalog-test-projection.mjs';
@@ -103,7 +104,7 @@ const withoutBasis = value => { const p = structuredClone(value); delete p.maxPr
 const demand = pressure => ({ id: 'fixture', demandModel: 'fixed-flow', workingPressureBar: { min: pressure, typical: pressure, max: pressure }, airflowLpm: { min: 100, typical: 100, max: 100 }, confidence: 'B' });
 const loadProduct = id => {
  const text = readFileSync(new URL(`../../src/data/products/compressors/${id}.ts`, import.meta.url), 'utf8');
- return compressorSchema.parse(parseCatalogProductSource('compressors', text));
+ return compressorSchema.parse(beforeDecember3ReserveReview(parseCatalogProductSource('compressors', text)));
 };
 
 describe('documented pressure basis migration October 7', () => {
@@ -121,7 +122,7 @@ describe('documented pressure basis migration October 7', () => {
     expect(product, expected.id).toEqual(expected);
     canonical.push([product.id, withoutBasis(beforeOctober17(beforeOctober18(beforeOctober19(beforeOctober20(beforeOctober21(beforeOctober24(beforeOctober25Review(product))))))))]);
     const datedImage = beforeReservedNovember6Followup(product).image.src;
-    const currentCardHashNovember3=digest(readFileSync(new URL(`../../public${datedImage}`, import.meta.url))), cardNovember3=cardsNovember3.get(datedImage);
+    const currentCardHashNovember3=digest(cardBeforeDecember3ReserveReview(datedImage)), cardNovember3=cardsNovember3.get(datedImage);
     if(cardNovember3)expect(currentCardHashNovember3,product.id).toBe(cardNovember3.afterSha256);
     const liveCardHash=cardNovember3?.beforeSha256??currentCardHashNovember3, cardNovember1=cardsNovember1.get(datedImage);
     if(cardNovember1)expect(liveCardHash,product.id).toBe(cardNovember1.afterSha256);

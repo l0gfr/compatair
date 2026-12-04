@@ -9,12 +9,8 @@ const product: ToolProfileInput = {
 	"categoryId": "visseuse",
 	"category": "visseuse",
 	"label": "BIAX GAF 509",
-	"demandModel": "fixed-flow",
-	"workingPressureBar": {
-		"min": 6,
-		"typical": 6,
-		"max": 6
-	},
+	"demandModel": "variable-volume",
+	"workingPressureBar": {},
 	"confidence": "B",
 	"image": {
 		"src": "/images/products/biax-gaf-509.webp",
@@ -23,15 +19,17 @@ const product: ToolProfileInput = {
 		"sourceLabel": "Carte technique CompatAir, valeurs déclarées par le fabricant ; pas une photographie du produit"
 	},
 	"editorial": {
-		"overview": "BIAX GAF 509, référence 150619415. Le tableau fabricant publie 300 L/min et une plage d’utilisation de 6 à 6 bar. Vitesse à vide publiée : 900 tr/min. Masse publiée : 630 g.",
+		"overview": "Le GAF 509 code 150 619 415 a une vitesse de 900 tr/min. Les GAF 505 et 513 sont respectivement à 500 et 1 300 tr/min, avec le même débit de tableau. Le choix de vitesse est lié à l’assemblage, avec référence exacte dans la colonne GAF.",
 		"verifiedFacts": [
 			"Le catalogue prescrit un fonctionnement à 6 bar dans la page de cette famille.",
-			"Consommation publiée dans la ligne Luftverbrauch en L/min ; le régime de charge n’est pas détaillé.",
 			"Référence fabricant : 150619415.",
 			"Vitesse à vide publiée : 900 tr/min.",
-			"Masse publiée : 630 g."
+			"Masse publiée : 630 g.",
+			"Consommation annoncée dans la documentation : 300 L/min, régime non indiqué.",
+			"La note indique 6 bar dans la consigne de lubrification."
 		],
 		"limitations": [
+			"Le document ne rattache pas le débit à une pression de mesure appariée.",
 			"Le réglage du couple dépend de l’assemblage et des ressorts prévus par le fabricant.",
 			"L’aspiration des vis et les équipements auxiliaires peuvent demander un dimensionnement séparé."
 		]
@@ -39,16 +37,16 @@ const product: ToolProfileInput = {
 	"specifications": [
 		{
 			"label": "Condition de pression",
-			"value": "Le catalogue prescrit un fonctionnement à 6 bar dans la page de cette famille.",
+			"value": "La note indique 6 bar dans la consigne de lubrification.",
 			"evidenceIds": [
 				"biax-150619415-20260926"
 			]
 		},
 		{
 			"label": "Condition de consommation",
-			"value": "Consommation publiée dans la ligne Luftverbrauch en L/min ; le régime de charge n’est pas détaillé.",
+			"value": "300 L/min, régime non indiqué. Le document ne rattache pas le débit à une pression de mesure appariée.",
 			"evidenceIds": [
-				"biax-150619415-20260926"
+				"review-december3-2026-biax-gaf-509"
 			]
 		},
 		{
@@ -64,6 +62,13 @@ const product: ToolProfileInput = {
 			"evidenceIds": [
 				"biax-150619415-20260926"
 			]
+		},
+		{
+			"label": "Débit documentaire et conditions",
+			"value": "300 L/min, régime non indiqué. Le document ne rattache pas le débit à une pression de mesure appariée.",
+			"evidenceIds": [
+				"review-december3-2026-biax-gaf-509"
+			]
 		}
 	],
 	"evidence": [
@@ -75,6 +80,16 @@ const product: ToolProfileInput = {
 			"retrievedAt": "2026-09-26",
 			"confidence": "A",
 			"notes": "Consommation publiée dans la ligne Luftverbrauch en L/min ; le régime de charge n’est pas détaillé."
+		},
+		{
+			"id": "review-december3-2026-biax-gaf-509",
+			"sourceUrl": "https://biax.de/wp-content/uploads/2025/02/BIAX_Schrauber_DE.pdf#page=8",
+			"sourceLabel": "BIAX GAF 509, document relu le 3 décembre 2026",
+			"sourceType": "manual",
+			"sourceRole": "primary",
+			"retrievedAt": "2026-12-03",
+			"confidence": "B",
+			"notes": "SHA-256 du corps complet 234541dfd789768204963f04e6df723f00c634bb38ced6d544e88ac762382718. BIAX, PDF p. 8. Le GAF 509 code 150 619 415 a une vitesse de 900 tr/min. Les GAF 505 et 513 sont respectivement à 500 et 1 300 tr/min, avec le même débit de tableau. Le choix de vitesse est lié à l’assemblage, avec référence exacte dans la colonne GAF. Débit publié : 300 L/min, régime non indiqué. La note indique 6 bar dans la consigne de lubrification. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
 		}
 	],
 	"fieldSources": {
@@ -82,20 +97,13 @@ const product: ToolProfileInput = {
 			"biax-150619415-20260926"
 		],
 		"workingPressureBar": [
-			"biax-150619415-20260926"
-		],
-		"airflowLpm": [
-			"biax-150619415-20260926"
+			"review-december3-2026-biax-gaf-509"
 		]
 	},
 	"notes": [
 		"Données déclarées par le fabricant ; aucune mesure physique CompatAir."
 	],
-	"airflowLpm": {
-		"min": 300,
-		"typical": 300,
-		"max": 300
-	}
+	"demandExplanation": "Le document ne rattache pas le débit à une pression de mesure appariée."
 };
 
 export default product;

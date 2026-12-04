@@ -23,16 +23,18 @@ const product: ToolProfileInput = {
 		"sourceLabel": "Carte technique CompatAir, valeurs déclarées par le fabricant ; pas une photographie du produit"
 	},
 	"editorial": {
-		"overview": "Cleco 24RAA07AL3, référence 24RAA07AL3. Le tableau fabricant publie 680 L/min et une plage d’utilisation de 6,2 à 6,2 bar. Plage de couple publiée : 5 à 7 Nm. Vitesse à vide publiée : 1770 tr/min.",
+		"overview": "Le 24RAA07AL3 donne 5–7 Nm et 1 770 tr/min. Les 24RAA06AL3 et 24RAA11AL3 donnent respectivement 4–5,5 Nm à 2 200 tr/min et 7–11 Nm à 1 260 tr/min. La plage d’assemblage discrimine les trois lignes malgré une consommation annoncée identique.",
 		"verifiedFacts": [
 			"Performances publiées à 6,2 bar à l’entrée de l’outil, note de la page 75.",
-			"Consommation publiée dans la colonne Air Cons. m³/min, multipliée par 1 000. Le régime de mesure n’est pas précisé dans ce tableau.",
 			"Référence fabricant : 24RAA07AL3.",
 			"Plage de couple publiée : 5 à 7 Nm.",
 			"Vitesse à vide publiée : 1770 tr/min.",
-			"Longueur publiée : 358 mm."
+			"Longueur publiée : 358 mm.",
+			"Consommation annoncée dans la documentation : 0,68 m³/min, régime non indiqué.",
+			"La note des performances indique 6,2 bar à l’entrée de l’outil."
 		],
 		"limitations": [
+			"La colonne de consommation ne qualifie pas le régime permettant de dimensionner le débit.",
 			"Données de catalogue industriel, sans essai physique CompatAir. Disponibilité et révision livrée à confirmer avec le fournisseur.",
 			"Source : catalogue GI-1250-EU, édition archivée du fabricant. Vérifier la référence et la notice de la révision effectivement livrée."
 		]
@@ -40,16 +42,16 @@ const product: ToolProfileInput = {
 	"specifications": [
 		{
 			"label": "Condition de pression",
-			"value": "Performances publiées à 6,2 bar à l’entrée de l’outil, note de la page 75.",
+			"value": "La note des performances indique 6,2 bar à l’entrée de l’outil.",
 			"evidenceIds": [
 				"cleco-24raa07al3-20260926"
 			]
 		},
 		{
 			"label": "Condition de consommation",
-			"value": "Consommation publiée dans la colonne Air Cons. m³/min, multipliée par 1 000. Le régime de mesure n’est pas précisé dans ce tableau.",
+			"value": "0,68 m³/min, régime non indiqué. La colonne de consommation ne qualifie pas le régime permettant de dimensionner le débit.",
 			"evidenceIds": [
-				"cleco-24raa07al3-20260926"
+				"review-december3-2026-cleco-24raa07al3"
 			]
 		},
 		{
@@ -93,6 +95,13 @@ const product: ToolProfileInput = {
 			"evidenceIds": [
 				"cleco-24raa07al3-20260926"
 			]
+		},
+		{
+			"label": "Débit documentaire et conditions",
+			"value": "0,68 m³/min, régime non indiqué. La colonne de consommation ne qualifie pas le régime permettant de dimensionner le débit.",
+			"evidenceIds": [
+				"review-december3-2026-cleco-24raa07al3"
+			]
 		}
 	],
 	"evidence": [
@@ -104,6 +113,16 @@ const product: ToolProfileInput = {
 			"retrievedAt": "2026-09-26",
 			"confidence": "A",
 			"notes": "Consommation publiée dans la colonne Air Cons. m³/min, multipliée par 1 000. Le régime de mesure n’est pas précisé dans ce tableau."
+		},
+		{
+			"id": "review-december3-2026-cleco-24raa07al3",
+			"sourceUrl": "https://www.clecotools.com/sites/clecotools/files/pim_pdfs/ATG_GI-1250-EU_en.pdf#page=75",
+			"sourceLabel": "Cleco 24RAA07AL3, document relu le 3 décembre 2026",
+			"sourceType": "manual",
+			"sourceRole": "primary",
+			"retrievedAt": "2026-12-03",
+			"confidence": "B",
+			"notes": "SHA-256 du corps complet 8668d5e77a6b2469dc9b9012841e65bbfb947234a8087faa6fdd90384b3babac. Cleco, PDF p. 75. Le 24RAA07AL3 donne 5–7 Nm et 1 770 tr/min. Les 24RAA06AL3 et 24RAA11AL3 donnent respectivement 4–5,5 Nm à 2 200 tr/min et 7–11 Nm à 1 260 tr/min. La plage d’assemblage discrimine les trois lignes malgré une consommation annoncée identique. Débit publié : 0,68 m³/min, régime non indiqué. La note des performances indique 6,2 bar à l’entrée de l’outil. La colonne de consommation ne qualifie pas le régime permettant de dimensionner le débit. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
 		}
 	],
 	"fieldSources": {
@@ -115,6 +134,9 @@ const product: ToolProfileInput = {
 		],
 		"airflowLpm": [
 			"cleco-24raa07al3-20260926"
+		],
+		"airflowBasis": [
+			"review-december3-2026-cleco-24raa07al3"
 		]
 	},
 	"notes": [
@@ -124,7 +146,8 @@ const product: ToolProfileInput = {
 		"min": 680,
 		"typical": 680,
 		"max": 680
-	}
+	},
+	"airflowBasis": "unqualified"
 };
 
 export default product;

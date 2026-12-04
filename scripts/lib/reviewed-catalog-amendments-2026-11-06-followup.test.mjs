@@ -1,3 +1,4 @@
+import { beforeDecember3ReserveReview } from '../../tests/fixtures/catalog-before-2026-12-03.mjs';
 import { beforeReservedNovember14TechnicalFollowup } from './reviewed-catalog-amendments-2026-11-14-technical.mjs';
 import { beforeReservedNovember6CopyFollowup } from './reviewed-catalog-amendments-2026-11-06-copy.mjs';
 import { readFileSync } from 'node:fs';
@@ -69,8 +70,8 @@ describe('November6 factual reserve corrections', () => {
   }
  });
  it('updates only the actual scope affected by demand corrections', () => {
-  const before = createCatalogScope(compressors.map(beforeReservedNovember6Followup), tools.map(beforeReservedNovember6Followup));
-  const after = createCatalogScope(compressors.map(beforeReservedNovember14TechnicalFollowup),tools.map(beforeReservedNovember14TechnicalFollowup));
+  const before = createCatalogScope(compressors.map(beforeDecember3ReserveReview).map(beforeReservedNovember6Followup), tools.map(beforeDecember3ReserveReview).map(beforeReservedNovember6Followup));
+  const after = createCatalogScope(compressors.map(beforeDecember3ReserveReview).map(beforeReservedNovember14TechnicalFollowup),tools.map(beforeDecember3ReserveReview).map(beforeReservedNovember14TechnicalFollowup));
   expect(before.fixed_flow_tool_count).toBe(8846); expect(after.fixed_flow_tool_count).toBe(8823);
   expect(after.fixed_verdict_count).toBe(45517857); expect(after.parametric_combination_count).toBe(58110976);
   expect(after.explorable_combination_count).toBe(before.explorable_combination_count);

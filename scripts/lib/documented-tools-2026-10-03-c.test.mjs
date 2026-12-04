@@ -1,3 +1,4 @@
+import { beforeDecember3ReserveReview } from '../../tests/fixtures/catalog-before-2026-12-03.mjs';
 import { beforeReservedNovember16TechnicalFollowup } from './reviewed-catalog-amendments-2026-11-16-technical.mjs';
 import { parseCatalogProductSource } from './catalog-tooling.mjs';
 import {readFileSync} from 'node:fs';
@@ -21,7 +22,7 @@ describe('documented tools, October 3, third batch',()=>{
   for (const x of batch) {
    expect(toolProfileSchema.safeParse(x).success, x.id).toBe(true);
    const text = readFileSync(new URL(`../../src/data/products/tools/${x.slug}.ts`, import.meta.url), 'utf8');
-   expect(toolProfileSchema.parse(beforeReservedNovember16TechnicalFollowup(parseCatalogProductSource('tools', text)))).toEqual(toolProfileSchema.parse(x));
+   expect(toolProfileSchema.parse(beforeReservedNovember16TechnicalFollowup(beforeDecember3ReserveReview(parseCatalogProductSource('tools', text))))).toEqual(toolProfileSchema.parse(x));
   }
  });
  it('preserves dated hashed primary source records',()=>{for(const source of snapshot.sources){expect(new URL(source.url).protocol).toBe('https:');expect(source.sha256).toMatch(/^[a-f0-9]{64}$/);expect(source.bytes).toBeGreaterThan(0);expect(Number.isFinite(Date.parse(source.observedAt))).toBe(true);}});

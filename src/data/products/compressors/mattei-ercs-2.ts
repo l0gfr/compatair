@@ -24,7 +24,7 @@ const product: CompressorInput = {
 		}
 	],
 	"oilType": "oil",
-	"powerKw": 2,
+	"powerKw": 2.2,
 	"confidence": "B",
 	"status": "unknown",
 	"image": {
@@ -75,16 +75,25 @@ const product: CompressorInput = {
 			"evidenceIds": [
 				"october3d-mattei-pdf-03-p6"
 			]
+		},
+		{
+			"label": "Puissance du rang 230 V monophasé",
+			"value": "2,2 kW",
+			"evidenceIds": [
+				"review-december3-2026-mattei-ercs-2"
+			]
 		}
 	],
 	"editorial": {
-		"overview": "Mattei ERCS 2. 240 L/min à 9,5 bar. Groupe Classic sur réservoir 90 L.",
+		"overview": "Mattei Classic p. 14, table 50 Hz. ERCS 2 en alimentation 230 V monophasée et cuve de 90 L donne 2,2 kW et un FAD de 0,24 m³/min à la pression de travail 9,5 bar de la variante 10 bar. Les voisins ERCS 1 et ERCS 3 affichent 0,16 et 0,32 m³/min dans la même colonne. La puissance corrigée permet de choisir le raccordement électrique sans la confondre avec la pression totale ou le régime de service.",
 		"verifiedFacts": [
 			"Air livré rattaché à une pression et aux unités originales du constructeur.",
 			"Cuve de stockage documentée : 90 L.",
-			"Pression maximale de fonctionnement publiée : 10 bar."
+			"Pression maximale de fonctionnement publiée : 10 bar.",
+			"Puissance publiée du rang 230 V monophasé, cuve 90 L : 2,2 kW."
 		],
 		"limitations": [
+			"La brochure distingue pression d’essai FAD et pression maximale. Le cycle de service du groupe n’est pas établi.",
 			"La pression FAD est inférieure de 0,5 bar au maximum de la version ; ces deux valeurs restent distinctes.",
 			"Aucun cycle de service du groupe complet publié dans la brochure retenue.",
 			"La brochure Classic affiche 175 psig face à 13 bar ; le maximum SI explicite est conservé et cette contre-valeur impériale est exclue.",
@@ -123,6 +132,16 @@ const product: CompressorInput = {
 			"retrievedAt": "2026-10-03",
 			"confidence": "B",
 			"notes": "SHA-256 db466718453e214d4ec391d1efb9788f63bc90284ff8146cedb3d41cc46274c2 de la réponse originale. Documentation constructeur ; aucun essai physique CompatAir."
+		},
+		{
+			"id": "review-december3-2026-mattei-ercs-2",
+			"sourceUrl": "https://4609801.fs1.hubspotusercontent-na1.net/hubfs/4609801/MATTEI%20CORPORATE%20NEW%20WEBSITE/CATALOGHI/INGLESE/EN_COMPRESSORI%20LUBRIFICATI/EN_SERIE%20CLASSIC/Classic_Range_EN.pdf#page=14",
+			"sourceLabel": "Mattei ERCS 2, document relu le 3 décembre 2026",
+			"sourceType": "manual",
+			"sourceRole": "primary",
+			"retrievedAt": "2026-12-03",
+			"confidence": "B",
+			"notes": "SHA-256 du corps complet db466718453e214d4ec391d1efb9788f63bc90284ff8146cedb3d41cc46274c2. Mattei Classic p. 14, table 50 Hz. ERCS 2 en alimentation 230 V monophasée et cuve de 90 L donne 2,2 kW et un FAD de 0,24 m³/min à la pression de travail 9,5 bar de la variante 10 bar. Les voisins ERCS 1 et ERCS 3 affichent 0,16 et 0,32 m³/min dans la même colonne. La puissance corrigée permet de choisir le raccordement électrique sans la confondre avec la pression totale ou le régime de service. La brochure distingue pression d’essai FAD et pression maximale. Le cycle de service du groupe n’est pas établi."
 		}
 	],
 	"fieldSources": {
@@ -136,14 +155,14 @@ const product: CompressorInput = {
 			"october3d-mattei-pdf-03-p14"
 		],
 		"powerKw": [
-			"october3d-mattei-pdf-03-p14"
+			"review-december3-2026-mattei-ercs-2"
 		],
 		"oilType": [
 			"october3d-mattei-pdf-03-p3"
 		]
 	},
 	"notes": [
-		"Pression FAD, plage de fonctionnement et pression de soupape restent distinctes. ISO 1217 n’est pas ajoutée à une source qui ne la revendique pas."
+		"La brochure Classic rattache le FAD à ISO 1217, annexe C. Les pressions de mesure sont indiquées sous le tableau."
 	]
 };
 

@@ -9,11 +9,9 @@ const product: ToolProfileInput = {
 	"categoryId": "cle-a-chocs",
 	"category": "cle-a-chocs",
 	"label": "Toku MI-20PG",
-	"demandModel": "fixed-flow",
+	"demandModel": "variable-volume",
 	"workingPressureBar": {
-		"min": 6.3,
-		"typical": 6.3,
-		"max": 6.3
+		"typical": 6.3
 	},
 	"confidence": "B",
 	"image": {
@@ -23,16 +21,18 @@ const product: ToolProfileInput = {
 		"sourceLabel": "Carte technique CompatAir, valeurs déclarées par le fabricant ; pas une photographie du produit"
 	},
 	"editorial": {
-		"overview": "Toku MI-20PG, référence MI-20PG. Le tableau fabricant publie 900 L/min et une plage d’utilisation de 6,3 à 6,3 bar. Vitesse à vide publiée : 5000 tr/min. Masse publiée : 3,9 kg.",
+		"overview": "Le MI-20PG indique 3/4 pouce, 5 000 tr/min, 1 000 Nm et quatre niveaux dans les deux sens. Le MI-20PGL reprend ces données avec le rang de 4 kg contre 3,9 kg. Le RR-24N partage le carré et compte trois niveaux avant. Vérifier la commande par sens et la variante de corps lors du choix.",
 		"verifiedFacts": [
 			"La notice générale du catalogue prescrit 0,63 MPa, soit 6,3 bar mesurés au moteur en fonctionnement.",
-			"Consommation en charge publiée : 15 L/s, convertis en 900 L/min par multiplication par 60.",
 			"Référence fabricant : MI-20PG.",
 			"Vitesse à vide publiée : 5000 tr/min.",
 			"Masse publiée : 3,9 kg.",
-			"Diamètre intérieur de flexible conseillé : 10 mm."
+			"Diamètre intérieur de flexible conseillé : 10 mm.",
+			"Consommation annoncée dans la documentation : 15 L/s en charge selon le tableau.",
+			"Consigne générale de service dynamique : 6,3 bar à l’outil en fonctionnement."
 		],
 		"limitations": [
+			"Le document ne rattache pas le débit à une pression de mesure appariée.",
 			"Les couples indiqués sont des valeurs indicatives, sensibles à l’assemblage et à l’accessoire.",
 			"La pression doit être vérifiée pendant le fonctionnement ; la pression statique du réservoir ne suffit pas."
 		]
@@ -40,16 +40,16 @@ const product: ToolProfileInput = {
 	"specifications": [
 		{
 			"label": "Condition de pression",
-			"value": "La notice générale du catalogue prescrit 0,63 MPa, soit 6,3 bar mesurés au moteur en fonctionnement.",
+			"value": "Consigne générale de service dynamique : 6,3 bar à l’outil en fonctionnement.",
 			"evidenceIds": [
 				"toku-mi-20pg-20260926-workingpressurebar-1"
 			]
 		},
 		{
 			"label": "Condition de consommation",
-			"value": "Consommation en charge publiée : 15 L/s, convertis en 900 L/min par multiplication par 60.",
+			"value": "15 L/s en charge selon le tableau. Le document ne rattache pas le débit à une pression de mesure appariée.",
 			"evidenceIds": [
-				"toku-mi-20pg-20260926"
+				"review-december3-2026-toku-mi-20pg"
 			]
 		},
 		{
@@ -79,6 +79,13 @@ const product: ToolProfileInput = {
 			"evidenceIds": [
 				"toku-mi-20pg-20260926"
 			]
+		},
+		{
+			"label": "Débit documentaire et conditions",
+			"value": "15 L/s en charge selon le tableau. Le document ne rattache pas le débit à une pression de mesure appariée.",
+			"evidenceIds": [
+				"review-december3-2026-toku-mi-20pg"
+			]
 		}
 	],
 	"evidence": [
@@ -99,6 +106,16 @@ const product: ToolProfileInput = {
 			"retrievedAt": "2026-09-26",
 			"confidence": "A",
 			"notes": "Pression de service dynamique, explicitement mesurée au moteur en fonctionnement dans les consignes du catalogue."
+		},
+		{
+			"id": "review-december3-2026-toku-mi-20pg",
+			"sourceUrl": "https://www.rami-yokota.com/media/mpnb45zf/powertools_spread_fr.pdf#page=38",
+			"sourceLabel": "Toku MI-20PG, document relu le 3 décembre 2026",
+			"sourceType": "manual",
+			"sourceRole": "primary",
+			"retrievedAt": "2026-12-03",
+			"confidence": "B",
+			"notes": "SHA-256 du corps complet f22d1a57dc63da65a76cb6ba58b2c7f43dba3dbb28ee9032eca6ab1e1fa99c0e. Toku, PDF p. 38. Le MI-20PG indique 3/4 pouce, 5 000 tr/min, 1 000 Nm et quatre niveaux dans les deux sens. Le MI-20PGL reprend ces données avec le rang de 4 kg contre 3,9 kg. Le RR-24N partage le carré et compte trois niveaux avant. Vérifier la commande par sens et la variante de corps lors du choix. Débit publié : 15 L/s en charge selon le tableau. Consigne générale de service dynamique : 6,3 bar à l’outil en fonctionnement. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
 		}
 	],
 	"fieldSources": {
@@ -107,9 +124,6 @@ const product: ToolProfileInput = {
 		],
 		"workingPressureBar": [
 			"toku-mi-20pg-20260926-workingpressurebar-1"
-		],
-		"airflowLpm": [
-			"toku-mi-20pg-20260926"
 		],
 		"recommendedHose": [
 			"toku-mi-20pg-20260926"
@@ -121,15 +135,11 @@ const product: ToolProfileInput = {
 	"notes": [
 		"Données déclarées par le fabricant ; aucune mesure physique CompatAir."
 	],
-	"airflowLpm": {
-		"min": 900,
-		"typical": 900,
-		"max": 900
-	},
 	"recommendedHose": {
 		"innerDiameterMm": 10
 	},
-	"connectorSize": "PT 3/8\""
+	"connectorSize": "PT 3/8\"",
+	"demandExplanation": "Le document ne rattache pas le débit à une pression de mesure appariée."
 };
 
 export default product;
