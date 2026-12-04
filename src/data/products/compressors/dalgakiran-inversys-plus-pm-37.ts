@@ -20,7 +20,7 @@ const product: CompressorInput = {
 	"fadCurve": [
 		{
 			"pressureBar": 13,
-			"litersPerMinute": 1310
+			"litersPerMinute": 4540
 		}
 	],
 	"powerKw": 37,
@@ -56,10 +56,10 @@ const product: CompressorInput = {
 			]
 		},
 		{
-			"label": "Air livré à 13 bar",
-			"value": "1 310 L/min",
+			"label": "Plage de FAD à 13 bar",
+			"value": "1 310 L/min à 4 540 L/min",
 			"evidenceIds": [
-				"october4-dalgakiran-catalog-p20"
+				"review-december3-2026-dalgakiran-inversys-plus-pm-37"
 			]
 		},
 		{
@@ -71,13 +71,14 @@ const product: CompressorInput = {
 		}
 	],
 	"editorial": {
-		"overview": "Dalgakiran INVERSYS PLUS PM 37. 1 310 L/min déclarés à 13 bar. Base Mounted, stockage d’air externe.",
+		"overview": "Dalgakiran, tableau de capacité p. 20. Le INVERSYS PLUS PM 37 est donné pour 1 310 L/min à 4 540 L/min au rang 13 bar, selon l’essai de FAD déclaré par le catalogue suivant ISO 1217, annexe E. À 13 bar, le PM 30 annonce 1,20 à 3,87 m³/min et le PM 45 n’a pas de valeur dans ce rang. Le maximum documente la capacité au point retenu. Le minimum sert à comparer la modulation. Le cycle de marche du groupe et la tenue continue restent indéterminés.",
 		"verifiedFacts": [
 			"Configuration de pression documentée : 13 bar.",
 			"Montage sans réservoir de stockage intégré explicitement documenté.",
-			"FAD sous pression identifié séparément des valeurs d’aspiration : 1 310 L/min déclarés à 13 bar."
+			"Plage de capacité mesurée au point de 13 bar : 1 310 L/min à 4 540 L/min."
 		],
 		"limitations": [
+			"Le minimum décrit la modulation. Le maximum est le seul point FAD retenu pour cette variante.",
 			"Une seule configuration de pression est retenue par modèle. Les autres lignes de pression ne sont pas assemblées en une courbe mesurée.",
 			"La cuve optionnelle Tank + Dryer est distincte du montage Base Mounted retenu.",
 			"Le FAD retenu est le minimum de la plage VSD à cette pression. Le maximum de la plage n’est pas utilisé comme débit garanti.",
@@ -106,6 +107,16 @@ const product: CompressorInput = {
 			"retrievedAt": "2026-10-04",
 			"confidence": "B",
 			"notes": "SHA-256 aabb3138e3f934f46cf268df131ac7aa179a19ac716715bf2661475fef36438b de la réponse HTTP originale. Données constructeur ; aucun essai physique CompatAir."
+		},
+		{
+			"id": "review-december3-2026-dalgakiran-inversys-plus-pm-37",
+			"sourceUrl": "https://www.dalgakiran.com/Files/compressor-catalogue.pdf#page=20",
+			"sourceLabel": "Dalgakiran INVERSYS PLUS PM 37, document relu le 3 décembre 2026",
+			"sourceType": "manual",
+			"sourceRole": "primary",
+			"retrievedAt": "2026-12-03",
+			"confidence": "B",
+			"notes": "SHA-256 du corps complet aabb3138e3f934f46cf268df131ac7aa179a19ac716715bf2661475fef36438b. Dalgakiran, tableau de capacité p. 20. Le INVERSYS PLUS PM 37 est donné pour 1 310 L/min à 4 540 L/min au rang 13 bar, selon l’essai de FAD déclaré par le catalogue suivant ISO 1217, annexe E. À 13 bar, le PM 30 annonce 1,20 à 3,87 m³/min et le PM 45 n’a pas de valeur dans ce rang. Le maximum documente la capacité au point retenu. Le minimum sert à comparer la modulation. Le cycle de marche du groupe et la tenue continue restent indéterminés."
 		}
 	],
 	"fieldSources": {
@@ -122,7 +133,7 @@ const product: CompressorInput = {
 			"october4-dalgakiran-catalog-p20"
 		],
 		"fadCurve": [
-			"october4-dalgakiran-catalog-p20"
+			"review-december3-2026-dalgakiran-inversys-plus-pm-37"
 		],
 		"powerKw": [
 			"october4-dalgakiran-catalog-p20"

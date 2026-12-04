@@ -9,18 +9,10 @@ const product: ToolProfileInput = {
 	"brand": "Sumake",
 	"model": "ST-AH606H-Q",
 	"mpn": "ST-AH606H-Q",
-	"demandModel": "fixed-flow",
+	"demandModel": "variable-volume",
 	"workingPressureBar": {
-		"min": 6.2,
-		"typical": 6.2,
-		"max": 6.2
+		"typical": 6.2
 	},
-	"airflowLpm": {
-		"min": 480,
-		"typical": 480,
-		"max": 480
-	},
-	"airflowBasis": "unqualified",
 	"confidence": "B",
 	"image": {
 		"src": "/images/products/burineur-sumake-st-ah606h-q.webp",
@@ -39,15 +31,15 @@ const product: ToolProfileInput = {
 		}
 	},
 	"editorial": {
-		"overview": "Sumake ST-AH606H-Q. Consommation publiée, régime non précisé : 480 L/min à 6,2 bar. Consommation dans les unités du tableau : 480 L/min ; 17 cfm. Configuration complète publiée : ST-AH606H-Q.",
+		"overview": "Le ST-AH606H-Q associe un emmanchement hexagonal de 11 mm à une course de 89 mm et 2 500 coups/min. Le ST-AH603H-Q utilise un hexagone de 10 mm. Ce diamètre vérifie la compatibilité des burins.",
 		"verifiedFacts": [
 			"Désignation et configuration documentées à la page PDF 53.",
-			"Consommation dans les unités du tableau : 480 L/min ; 17 cfm.",
 			"Configuration complète publiée : ST-AH606H-Q.",
-			"Régime de consommation : Non précisé par le tableau ; aucun équivalent en charge ou maximal calculé."
+			"Consommation annoncée dans la documentation : 480 L/min et 17 cfm, régime non indiqué.",
+			"Pression d’alimentation recommandée dans le catalogue : 6,2 bar."
 		],
 		"limitations": [
-			"Le régime de consommation n’est pas indiqué. Aucun débit maximal ou en charge n’est inventé ; le verdict reste insufficient_data.",
+			"Le document ne rattache pas le débit à une pression de mesure appariée.",
 			"Caractéristiques déclarées par le fabricant. Aucun essai physique réalisé par CompatAir.",
 			"La disponibilité locale, les raccords, les accessoires et la notice de sécurité de la référence livrée restent à vérifier."
 		]
@@ -87,6 +79,13 @@ const product: ToolProfileInput = {
 			"evidenceIds": [
 				"documented-d-sumake-na-2024-p53"
 			]
+		},
+		{
+			"label": "Débit documentaire et conditions",
+			"value": "480 L/min et 17 cfm, régime non indiqué. Le document ne rattache pas le débit à une pression de mesure appariée.",
+			"evidenceIds": [
+				"review-december3-2026-burineur-sumake-st-ah606h-q"
+			]
 		}
 	],
 	"evidence": [
@@ -99,6 +98,16 @@ const product: ToolProfileInput = {
 			"retrievedAt": "2026-09-30",
 			"confidence": "B",
 			"notes": "SHA-256 9ad8de928d1401a57c1094677b32441ea89915e2248ef4e7950148ac1d955299. Transcription, unités originales et périmètre conservés dans le lot documentaire. Aucun essai physique réalisé."
+		},
+		{
+			"id": "review-december3-2026-burineur-sumake-st-ah606h-q",
+			"sourceUrl": "https://sumakenorthamerica.com/wp-content/uploads/2024/06/2024-Pneumatic-Tools-Catalog.pdf#page=53",
+			"sourceLabel": "Sumake ST-AH606H-Q, document relu le 3 décembre 2026",
+			"sourceType": "manual",
+			"sourceRole": "primary",
+			"retrievedAt": "2026-12-03",
+			"confidence": "B",
+			"notes": "SHA-256 du corps complet 9ad8de928d1401a57c1094677b32441ea89915e2248ef4e7950148ac1d955299. Sumake, PDF p. 53. Le ST-AH606H-Q associe un emmanchement hexagonal de 11 mm à une course de 89 mm et 2 500 coups/min. Le ST-AH603H-Q utilise un hexagone de 10 mm. Ce diamètre vérifie la compatibilité des burins. Débit publié : 480 L/min et 17 cfm, régime non indiqué. Pression d’alimentation recommandée dans le catalogue : 6,2 bar. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
 		}
 	],
 	"fieldSources": {
@@ -107,17 +116,10 @@ const product: ToolProfileInput = {
 		],
 		"workingPressureBar": [
 			"documented-d-sumake-na-2024-p53"
-		],
-		"airflowLpm": [
-			"documented-d-sumake-na-2024-p53"
-		],
-		"airflowBasis": [
-			"documented-d-sumake-na-2024-p53"
 		]
 	},
-	"notes": [
-		"Consommation publiée, régime non précisé : 480 L/min à 6,2 bar."
-	]
+	"notes": [],
+	"demandExplanation": "Le document ne rattache pas le débit à une pression de mesure appariée."
 };
 
 export default product;

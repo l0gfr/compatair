@@ -11,7 +11,7 @@ const product: ToolProfileInput = {
   "mpn": "T-8705R",
   "demandModel": "variable-volume",
   "workingPressureBar": {},
-  "demandExplanation": "La fiche distingue Average Air Cons. et Air Cons. @ Load, mais l’unité et la pression de mesure ne sont pas explicites. Le plafond 90 PSI ne devient pas un point de mesure.",
+  "demandExplanation": "La table indique une consommation moyenne de 8 sans préciser son unité ni la pression de mesure.",
   "confidence": "B",
   "image": {
     "src": "/images/products/detoureuse-taylor-pneumatic-t-8705r-5-hp-router-t-8705r.svg",
@@ -29,20 +29,14 @@ const product: ToolProfileInput = {
     }
   },
   "editorial": {
-    "overview": "Taylor Pneumatic T-8705R .5 HP Router (réf. T-8705R). La fiche distingue Average Air Cons. et Air Cons. @ Load, mais l’unité et la pression de mesure ne sont pas explicites. Le plafond 90 PSI ne devient pas un point de mesure.",
+    "overview": "La T-8705R annonce 0,5 hp à 22 000 tr/min, une pince de 1/4 pouce et une base réglable. La T-9705R annonce 0,9 hp et 18 000 tr/min avec la même taille de pince. La vitesse admissible de la fraise et le besoin sous charge orientent le choix.",
     "verifiedFacts": [
-      "Horsepower : .5 HP.",
-      "RPM : 22,000.",
-      "Weight : 1.85 lbs..",
-      "Length : 7.125\".",
-      "Collet Size : 1/4\".",
-      "Air Pressure : 90 PSI MAX."
+      "La T-8705R annonce 0,5 hp à 22 000 tr/min, une pince de 1/4 pouce et une base réglable.",
+      "La T-9705R annonce 0,9 hp et 18 000 tr/min avec la même taille de pince. La vitesse admissible de la fraise et le besoin sous charge orientent le choix.",
+      "La table indique une consommation moyenne de 8 sans préciser son unité ni la pression de mesure."
     ],
     "limitations": [
-      "La fiche distingue Average Air Cons. et Air Cons. @ Load, mais l’unité et la pression de mesure ne sont pas explicites. Le plafond 90 PSI ne devient pas un point de mesure.",
-      "Les colonnes Average Air Cons. et Air Cons. @ Load sont distinguées dans la fiche, mais l’unité et le point de pression de mesure ne sont pas explicités.",
-      "Air Pressure 90 PSI Max est un plafond de service ; il ne devient pas une pression de mesure par déduction.",
-      "Aucun essai physique ni disponibilité commerciale actuelle n’est revendiqué."
+      "La documentation ne suffit pas à dimensionner le débit à la pression de l’outil."
     ]
   },
   "specifications": [
@@ -89,10 +83,10 @@ const product: ToolProfileInput = {
       ]
     },
     {
-      "label": "Pression dans la source",
-      "value": "Pression associée à la consommation non indiquée.",
+      "label": "Conditions de consommation",
+      "value": "La table indique une consommation moyenne de 8 sans préciser son unité ni la pression de mesure.",
       "evidenceIds": [
-        "october4-tools-taylor-product-178-p1"
+        "review-december3-2026-detoureuse-taylor-pneumatic-t-8705r-5-hp-router-t-8705r"
       ]
     }
   ],
@@ -106,6 +100,16 @@ const product: ToolProfileInput = {
       "retrievedAt": "2026-10-04",
       "confidence": "B",
       "notes": "Déclaration fabricant, réponse primaire SHA-256 42b3475ccef4bdc16c71fe1d2f672dcc94a66a84b2fcd80a434623aeaf7399b8. Aucun essai physique CompatAir."
+    },
+    {
+      "id": "review-december3-2026-detoureuse-taylor-pneumatic-t-8705r-5-hp-router-t-8705r",
+      "sourceUrl": "https://taylorpneumatic.com/products/t-8705r",
+      "sourceLabel": "Taylor Pneumatic T-8705R .5 HP Router, document relu le 3 décembre 2026",
+      "sourceType": "manufacturer",
+      "sourceRole": "primary",
+      "retrievedAt": "2026-12-03",
+      "confidence": "B",
+      "notes": "SHA-256 du corps complet 2d10ba47e008b031c6174fc8450343eca378580905011901899010a293c06aaa. Fiches constructeur Taylor Pneumatic de la référence et de sa voisine. La T-8705R annonce 0,5 hp à 22 000 tr/min, une pince de 1/4 pouce et une base réglable. La T-9705R annonce 0,9 hp et 18 000 tr/min avec la même taille de pince. La vitesse admissible de la fraise et le besoin sous charge orientent le choix. La table indique une consommation moyenne de 8 sans préciser son unité ni la pression de mesure."
     }
   ],
   "fieldSources": {
@@ -116,11 +120,11 @@ const product: ToolProfileInput = {
       "october4-tools-taylor-product-178-p1"
     ],
     "demandExplanation": [
-      "october4-tools-taylor-product-178-p1"
+      "review-december3-2026-detoureuse-taylor-pneumatic-t-8705r-5-hp-router-t-8705r"
     ]
   },
   "notes": [
-    "La fiche distingue Average Air Cons. et Air Cons. @ Load, mais l’unité et la pression de mesure ne sont pas explicites. Le plafond 90 PSI ne devient pas un point de mesure."
+    "La table indique une consommation moyenne de 8 sans préciser son unité ni la pression de mesure."
   ]
 };
 

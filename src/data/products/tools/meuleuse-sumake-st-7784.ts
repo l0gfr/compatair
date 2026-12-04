@@ -9,18 +9,10 @@ const product: ToolProfileInput = {
 	"brand": "Sumake",
 	"model": "ST-7784",
 	"mpn": "ST-7784",
-	"demandModel": "fixed-flow",
+	"demandModel": "variable-volume",
 	"workingPressureBar": {
-		"min": 6.2,
-		"typical": 6.2,
-		"max": 6.2
+		"typical": 6.2
 	},
-	"airflowLpm": {
-		"min": 1130,
-		"typical": 1130,
-		"max": 1130
-	},
-	"airflowBasis": "unqualified",
 	"confidence": "B",
 	"image": {
 		"src": "/images/products/meuleuse-sumake-st-7784.webp",
@@ -39,15 +31,15 @@ const product: ToolProfileInput = {
 		}
 	},
 	"editorial": {
-		"overview": "Sumake ST-7784. Consommation publiée, régime non précisé : 1 130 L/min à 6,2 bar. Consommation dans les unités du tableau : 1130 L/min ; 40 cfm. Configuration complète publiée : ST-7784.",
+		"overview": "Le ST-7784 utilise un disque de 230 mm à 5 900 tr/min. Le ST-77847 utilise 178 mm à 7 000 tr/min. Le ST-7789 retrouve 230 mm à 6 500 tr/min avec une broche M16 × 2,0. Le disque et la broche doivent correspondre à la version.",
 		"verifiedFacts": [
 			"Désignation et configuration documentées à la page PDF 39.",
-			"Consommation dans les unités du tableau : 1130 L/min ; 40 cfm.",
 			"Configuration complète publiée : ST-7784.",
-			"Régime de consommation : Non précisé par le tableau ; aucun équivalent en charge ou maximal calculé."
+			"Consommation annoncée dans la documentation : 1 130 L/min et 40 cfm, régime non indiqué.",
+			"Pression d’alimentation recommandée dans le catalogue : 6,2 bar."
 		],
 		"limitations": [
-			"Le régime de consommation n’est pas indiqué. Aucun débit maximal ou en charge n’est inventé ; le verdict reste insufficient_data.",
+			"Le document ne rattache pas le débit à une pression de mesure appariée.",
 			"Caractéristiques déclarées par le fabricant. Aucun essai physique réalisé par CompatAir.",
 			"La disponibilité locale, les raccords, les accessoires et la notice de sécurité de la référence livrée restent à vérifier."
 		]
@@ -87,6 +79,13 @@ const product: ToolProfileInput = {
 			"evidenceIds": [
 				"documented-d-sumake-na-2024-p39"
 			]
+		},
+		{
+			"label": "Débit documentaire et conditions",
+			"value": "1 130 L/min et 40 cfm, régime non indiqué. Le document ne rattache pas le débit à une pression de mesure appariée.",
+			"evidenceIds": [
+				"review-december3-2026-meuleuse-sumake-st-7784"
+			]
 		}
 	],
 	"evidence": [
@@ -99,6 +98,16 @@ const product: ToolProfileInput = {
 			"retrievedAt": "2026-09-30",
 			"confidence": "B",
 			"notes": "SHA-256 9ad8de928d1401a57c1094677b32441ea89915e2248ef4e7950148ac1d955299. Transcription, unités originales et périmètre conservés dans le lot documentaire. Aucun essai physique réalisé."
+		},
+		{
+			"id": "review-december3-2026-meuleuse-sumake-st-7784",
+			"sourceUrl": "https://sumakenorthamerica.com/wp-content/uploads/2024/06/2024-Pneumatic-Tools-Catalog.pdf#page=39",
+			"sourceLabel": "Sumake ST-7784, document relu le 3 décembre 2026",
+			"sourceType": "manual",
+			"sourceRole": "primary",
+			"retrievedAt": "2026-12-03",
+			"confidence": "B",
+			"notes": "SHA-256 du corps complet 9ad8de928d1401a57c1094677b32441ea89915e2248ef4e7950148ac1d955299. Sumake, PDF p. 39. Le ST-7784 utilise un disque de 230 mm à 5 900 tr/min. Le ST-77847 utilise 178 mm à 7 000 tr/min. Le ST-7789 retrouve 230 mm à 6 500 tr/min avec une broche M16 × 2,0. Le disque et la broche doivent correspondre à la version. Débit publié : 1 130 L/min et 40 cfm, régime non indiqué. Pression d’alimentation recommandée dans le catalogue : 6,2 bar. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
 		}
 	],
 	"fieldSources": {
@@ -107,17 +116,10 @@ const product: ToolProfileInput = {
 		],
 		"workingPressureBar": [
 			"documented-d-sumake-na-2024-p39"
-		],
-		"airflowLpm": [
-			"documented-d-sumake-na-2024-p39"
-		],
-		"airflowBasis": [
-			"documented-d-sumake-na-2024-p39"
 		]
 	},
-	"notes": [
-		"Consommation publiée, régime non précisé : 1 130 L/min à 6,2 bar."
-	]
+	"notes": [],
+	"demandExplanation": "Le document ne rattache pas le débit à une pression de mesure appariée."
 };
 
 export default product;

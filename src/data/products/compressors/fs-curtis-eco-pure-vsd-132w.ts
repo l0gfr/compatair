@@ -29,14 +29,17 @@ const product: CompressorInput = {
   "image": {
     "src": "/images/products/fs-curtis-eco-pure-vsd-132w.svg",
     "alt": "Repères techniques : FS-Curtis ECO-Pure VSD 132W",
-    "sourceUrl": "https://us.fscurtis.com/wp-content/uploads/2026/01/ep-vsd-132w-100psi-cagi-data-sheet.pdf",
+    "sourceUrl": "https://us.fscurtis.com/wp-content/uploads/2026/08/ep-vsd-132w-100psi-cagi-data-sheet.pdf",
     "sourceLabel": "Carte technique CompatAir, données déclarées par le constructeur"
   },
   "editorial": {
-    "overview": "FS-Curtis ECO-Pure VSD 132W. 22 823,376 L/min déclarés à 6,895 bar, maximum de la plage FAD publiée, sans qualification du régime moteur. Configuration constructeur : ECO-Pure VSD 132W.",
+    "overview": "ECO-Pure VSD 132W, compresseur sans huile à deux étages refroidi à eau. À 100 psig, la table de vitesse variable donne 436,2 à 806,0 acfm aux conditions d’entrée, selon ISO 1217, annexe E. Au débit maximal, la puissance électrique du groupe est 149,5 kW. La variante 132A, refroidie à air, affiche les mêmes débits et 153,4 kW à ce point.",
     "verifiedFacts": [
       "Pression de la configuration documentée : 6,895 bar.",
-      "FAD sous pression identifié séparément des valeurs d’aspiration : 22 823,376 L/min déclarés à 6,895 bar, maximum de la plage FAD publiée, sans qualification du régime moteur."
+      "FAD sous pression identifié séparément des valeurs d’aspiration : 22 823,376 L/min déclarés à 6,895 bar, maximum de la plage FAD publiée, sans qualification du régime moteur.",
+      "ECO-Pure VSD 132W, compresseur sans huile à deux étages refroidi à eau.",
+      "À 100 psig, la table de vitesse variable donne 436,2 à 806,0 acfm aux conditions d’entrée, selon ISO 1217, annexe E.",
+      "Au débit maximal, la puissance électrique du groupe est 149,5 kW. La variante 132A, refroidie à air, affiche les mêmes débits et 153,4 kW à ce point."
     ],
     "limitations": [
       "La capacité retenue est le maximum de la table à vitesse variable. Le débit minimal de régulation reste distinct ; la fiche ne démontre aucune performance entre les points publiés.",
@@ -54,14 +57,14 @@ const product: CompressorInput = {
       "label": "Configuration constructeur",
       "value": "ECO-Pure VSD 132W",
       "evidenceIds": [
-        "october7-fsc-ep-vsd-132w-p1"
+        "review-december3-2026-fs-curtis-eco-pure-vsd-132w"
       ]
     },
     {
       "label": "Pression de la configuration retenue",
       "value": "6,895 bar (100 psig publiés)",
       "evidenceIds": [
-        "october7-fsc-ep-vsd-132w-p1",
+        "review-december3-2026-fs-curtis-eco-pure-vsd-132w",
         "october7-nist-conversions-p1"
       ]
     },
@@ -69,14 +72,14 @@ const product: CompressorInput = {
       "label": "Cuve de stockage",
       "value": "Non documentée en litres",
       "evidenceIds": [
-        "october7-fsc-ep-vsd-132w-p1"
+        "review-december3-2026-fs-curtis-eco-pure-vsd-132w"
       ]
     },
     {
       "label": "FAD maximal déclaré à 6,895 bar",
       "value": "22 823,376 L/min (806 cfm publiés)",
       "evidenceIds": [
-        "october7-fsc-ep-vsd-132w-p1",
+        "review-december3-2026-fs-curtis-eco-pure-vsd-132w",
         "october7-nist-conversions-p1"
       ]
     },
@@ -84,14 +87,14 @@ const product: CompressorInput = {
       "label": "Puissance nominale du moteur, unité publiée",
       "value": "4 Drive Motor Nominal Rating 175 hp",
       "evidenceIds": [
-        "october7-fsc-ep-vsd-132w-p1"
+        "review-december3-2026-fs-curtis-eco-pure-vsd-132w"
       ]
     },
     {
       "label": "FAD minimal déclaré à 6,895 bar",
       "value": "12 351,807 L/min ; minimum de régulation, distinct de la capacité maximale",
       "evidenceIds": [
-        "october7-fsc-ep-vsd-132w-p1",
+        "review-december3-2026-fs-curtis-eco-pure-vsd-132w",
         "october7-nist-conversions-p1"
       ]
     },
@@ -99,7 +102,21 @@ const product: CompressorInput = {
       "label": "Fréquence de la configuration retenue",
       "value": "Non documentée",
       "evidenceIds": [
-        "october7-fsc-ep-vsd-132w-p1"
+        "review-december3-2026-fs-curtis-eco-pure-vsd-132w"
+      ]
+    },
+    {
+      "label": "Puissance électrique du groupe à la capacité maximale",
+      "value": "149,5 kW à 806,0 acfm et 100 psig",
+      "evidenceIds": [
+        "review-december3-2026-fs-curtis-eco-pure-vsd-132w"
+      ]
+    },
+    {
+      "label": "Puissance électrique du groupe à débit nul",
+      "value": "80,9 kW",
+      "evidenceIds": [
+        "review-december3-2026-fs-curtis-eco-pure-vsd-132w"
       ]
     }
   ],
@@ -123,25 +140,35 @@ const product: CompressorInput = {
       "retrievedAt": "2026-10-07",
       "confidence": "B",
       "notes": "SHA-256 99092c3ae6a5030fdb6901f601cb87d99c07d62f31a164a4a0b6786847c5cc6c de la réponse HTTP originale. Données déclarées ; aucun essai physique CompatAir."
+    },
+    {
+      "id": "review-december3-2026-fs-curtis-eco-pure-vsd-132w",
+      "sourceUrl": "https://us.fscurtis.com/wp-content/uploads/2026/08/ep-vsd-132w-100psi-cagi-data-sheet.pdf",
+      "sourceLabel": "FS-Curtis ECO-Pure VSD 132W, document relu le 3 décembre 2026",
+      "sourceType": "manual",
+      "sourceRole": "primary",
+      "retrievedAt": "2026-12-03",
+      "confidence": "B",
+      "notes": "SHA-256 du corps complet c0dd8228dae0e4703b6899b8d444094de4c0cedb128e9acd6ac4ca2276743c02. Fiches constructeur au format CAGI, page 1, datées du 28 novembre 2025. Les octets de la fiche du modèle correspondent à la transcription historique. ECO-Pure VSD 132W, compresseur sans huile à deux étages refroidi à eau. À 100 psig, la table de vitesse variable donne 436,2 à 806,0 acfm aux conditions d’entrée, selon ISO 1217, annexe E. Au débit maximal, la puissance électrique du groupe est 149,5 kW. La variante 132A, refroidie à air, affiche les mêmes débits et 153,4 kW à ce point. Le moteur nominal annonce 175 hp. Le débit nul du groupe est mesuré séparément à 80,9 kW. Le choix dépend du refroidissement et de la puissance absorbée. Le taux de marche du groupe et la pression maximale matérielle restent indéterminés."
     }
   ],
   "fieldSources": {
     "model": [
-      "october7-fsc-ep-vsd-132w-p1"
+      "review-december3-2026-fs-curtis-eco-pure-vsd-132w"
     ],
     "maxPressureBar": [
-      "october7-fsc-ep-vsd-132w-p1",
+      "review-december3-2026-fs-curtis-eco-pure-vsd-132w",
       "october7-nist-conversions-p1"
     ],
     "maxPressureBasis": [
-      "october7-fsc-ep-vsd-132w-p1"
+      "review-december3-2026-fs-curtis-eco-pure-vsd-132w"
     ],
     "fadCurve": [
-      "october7-fsc-ep-vsd-132w-p1",
+      "review-december3-2026-fs-curtis-eco-pure-vsd-132w",
       "october7-nist-conversions-p1"
     ],
     "oilType": [
-      "october7-fsc-ep-vsd-132w-p1"
+      "review-december3-2026-fs-curtis-eco-pure-vsd-132w"
     ]
   },
   "notes": [

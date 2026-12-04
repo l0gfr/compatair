@@ -11,7 +11,7 @@ const product: ToolProfileInput = {
   "mpn": "T-1X",
   "demandModel": "variable-volume",
   "workingPressureBar": {},
-  "demandExplanation": "La fiche distingue Average Air Cons. et Air Cons. @ Load, mais l’unité et la pression de mesure ne sont pas explicites. Le plafond 90 PSI ne devient pas un point de mesure.",
+  "demandExplanation": "La table indique 9 en charge sans unité ni pression d’essai. Le plafond de service est 90 psi.",
   "confidence": "B",
   "image": {
     "src": "/images/products/marteau-a-river-taylor-pneumatic-t-1x-401-jiffy-style-shank-rivet-hammer-2850-bpm-t-1x.svg",
@@ -29,20 +29,14 @@ const product: ToolProfileInput = {
     }
   },
   "editorial": {
-    "overview": "Taylor Pneumatic T-1X .401(Jiffy Style) Shank Rivet Hammer 2850 Bpm (réf. T-1X). La fiche distingue Average Air Cons. et Air Cons. @ Load, mais l’unité et la pression de mesure ne sont pas explicites. Le plafond 90 PSI ne devient pas un point de mesure.",
+    "overview": "Le T-1X combine une queue .401 de type Jiffy, 2 850 coups/min et une longueur de 4 pouces pour intervenir dans un espace réduit. Le T-1XS partage les mesures de la table et ajoute une butée de réglage de la course de gâchette. Cette butée distingue les deux versions.",
     "verifiedFacts": [
-      "Shank Diameter : .401(Jiffy Style).",
-      "Bore & Stroke : 9/16\" x 1-7/8\".",
-      "Blows per Minute : 2850.",
-      "Aluminum Rivet Capacity : 1/8\".",
-      "Length : 4\".",
-      "Weight : 2-1/8 lbs.."
+      "Le T-1X combine une queue .401 de type Jiffy, 2 850 coups/min et une longueur de 4 pouces pour intervenir dans un espace réduit.",
+      "Le T-1XS partage les mesures de la table et ajoute une butée de réglage de la course de gâchette. Cette butée distingue les deux versions.",
+      "La table indique 9 en charge sans unité ni pression d’essai. Le plafond de service est 90 psi."
     ],
     "limitations": [
-      "La fiche distingue Average Air Cons. et Air Cons. @ Load, mais l’unité et la pression de mesure ne sont pas explicites. Le plafond 90 PSI ne devient pas un point de mesure.",
-      "Les colonnes Average Air Cons. et Air Cons. @ Load sont distinguées dans la fiche, mais l’unité et le point de pression de mesure ne sont pas explicités.",
-      "Air Pressure 90 PSI Max est un plafond de service ; il ne devient pas une pression de mesure par déduction.",
-      "Aucun essai physique ni disponibilité commerciale actuelle n’est revendiqué."
+      "La documentation ne suffit pas à dimensionner le débit à la pression de l’outil."
     ]
   },
   "specifications": [
@@ -89,10 +83,10 @@ const product: ToolProfileInput = {
       ]
     },
     {
-      "label": "Pression dans la source",
-      "value": "Pression associée à la consommation non indiquée.",
+      "label": "Conditions de consommation",
+      "value": "La table indique 9 en charge sans unité ni pression d’essai. Le plafond de service est 90 psi.",
       "evidenceIds": [
-        "october4-tools-taylor-product-004-p1"
+        "review-december3-2026-marteau-a-river-taylor-pneumatic-t-1x-401-jiffy-style-shank-rivet-hammer-2850-bpm-t-1x"
       ]
     }
   ],
@@ -106,6 +100,16 @@ const product: ToolProfileInput = {
       "retrievedAt": "2026-10-04",
       "confidence": "B",
       "notes": "Déclaration fabricant, réponse primaire SHA-256 7dab6e3b25d255ec4f536b90710bc294ffe65b00df1c717ffa451fc9bed410ac. Aucun essai physique CompatAir."
+    },
+    {
+      "id": "review-december3-2026-marteau-a-river-taylor-pneumatic-t-1x-401-jiffy-style-shank-rivet-hammer-2850-bpm-t-1x",
+      "sourceUrl": "https://taylorpneumatic.com/products/t-1x-401-shank-rivet-hammer-2600-bpm",
+      "sourceLabel": "Taylor Pneumatic T-1X .401(Jiffy Style) Shank Rivet Hammer 2850 Bpm, document relu le 3 décembre 2026",
+      "sourceType": "manufacturer",
+      "sourceRole": "primary",
+      "retrievedAt": "2026-12-03",
+      "confidence": "B",
+      "notes": "SHA-256 du corps complet 1451a909ee77c044f3ad915b36bf2373d4a55108e5757ecbf5edbb8eecbf8522. Fiches constructeur Taylor Pneumatic de la référence et de sa voisine. Le T-1X combine une queue .401 de type Jiffy, 2 850 coups/min et une longueur de 4 pouces pour intervenir dans un espace réduit. Le T-1XS partage les mesures de la table et ajoute une butée de réglage de la course de gâchette. Cette butée distingue les deux versions. La table indique 9 en charge sans unité ni pression d’essai. Le plafond de service est 90 psi."
     }
   ],
   "fieldSources": {
@@ -116,11 +120,11 @@ const product: ToolProfileInput = {
       "october4-tools-taylor-product-004-p1"
     ],
     "demandExplanation": [
-      "october4-tools-taylor-product-004-p1"
+      "review-december3-2026-marteau-a-river-taylor-pneumatic-t-1x-401-jiffy-style-shank-rivet-hammer-2850-bpm-t-1x"
     ]
   },
   "notes": [
-    "La fiche distingue Average Air Cons. et Air Cons. @ Load, mais l’unité et la pression de mesure ne sont pas explicites. Le plafond 90 PSI ne devient pas un point de mesure."
+    "La table indique 9 en charge sans unité ni pression d’essai. Le plafond de service est 90 psi."
   ]
 };
 

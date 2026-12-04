@@ -1,3 +1,4 @@
+import { beforeDecember3ReserveReview } from '../../tests/fixtures/catalog-before-2026-12-03.mjs';
 import { beforeReservedOctober31Followup } from './reviewed-catalog-amendments-2026-10-31-reserved.mjs';
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
@@ -12,7 +13,7 @@ describe('800 tools with usable, explicit air demand', () => {
 		const built = buildQualifiedTools(snapshot).tools;
 		expect(built).toHaveLength(800);
 		for (const product of built) {
-			expect(tools.find(tool => tool.id === product.id), product.id).toMatchObject({ ...product, category: toolCategoryLabel(product.categoryId) });
+			expect(beforeDecember3ReserveReview(tools.find(tool => tool.id === product.id)), product.id).toMatchObject({ ...product, category: toolCategoryLabel(product.categoryId) });
 			const historical = beforeReservedOctober31Followup(product);
 			expect(historical.airflowBasis).toBeUndefined();
 			expect(compressors.some(compressor => evaluateCompatibility(compressor, historical).verdict === 'continuous'), product.id).toBe(true);

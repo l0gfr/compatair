@@ -1,3 +1,4 @@
+import { beforeDecember3ReserveReview } from '../../tests/fixtures/catalog-before-2026-12-03.mjs';
 import { beforeReservedNovember16ReviewsIfApplied } from './reviewed-catalog-amendments-2026-11-16-reviews.mjs';
 import { createCatalogScope } from '../../src/domain/data-governance';
 import { readFileSync } from 'node:fs';
@@ -77,8 +78,8 @@ describe('November 15 scoped technical and editorial followup', () => {
   }
  });
  it('retains current scope arithmetic while projecting historical scope exactly', () => {
-  const previous = createCatalogScope(compressors.map(beforeReservedNovember15TechnicalFollowup), tools.map(beforeReservedNovember15TechnicalFollowup));
-  const current = createCatalogScope(compressors.map(beforeReservedNovember16ReviewsIfApplied), tools.map(beforeReservedNovember16ReviewsIfApplied));
+  const previous = createCatalogScope(compressors.map(beforeDecember3ReserveReview).map(beforeReservedNovember15TechnicalFollowup), tools.map(beforeDecember3ReserveReview).map(beforeReservedNovember15TechnicalFollowup));
+  const current = createCatalogScope(compressors.map(beforeDecember3ReserveReview).map(beforeReservedNovember16ReviewsIfApplied), tools.map(beforeDecember3ReserveReview).map(beforeReservedNovember16ReviewsIfApplied));
   expect(previous.fixed_flow_tool_count).toBe(8823);
   expect(current.fixed_flow_tool_count).toBe(8802);
   expect(current.fixed_verdict_count).toBe(45409518);

@@ -1,3 +1,4 @@
+import { beforeDecember3ReserveReview } from '../../tests/fixtures/catalog-before-2026-12-03.mjs';
 import { parseCatalogProductSource } from './catalog-tooling.mjs';
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
@@ -82,7 +83,7 @@ describe('documented tool references, October 2', () => {
   expect(new Set(batch.map(product => product.id)).size).toBe(batch.length);
   for (const product of batch) {
    const text = readFileSync(new URL(`../../src/data/products/tools/${product.slug}.ts`, import.meta.url), 'utf8');
-   expect(toolProfileSchema.parse(parseCatalogProductSource('tools', text))).toEqual(toolProfileSchema.parse(product));
+   expect(toolProfileSchema.parse(beforeDecember3ReserveReview(parseCatalogProductSource('tools', text)))).toEqual(toolProfileSchema.parse(product));
   }
  });
  it('does not attach a power/speed pressure note to a loaded-consumption measurement', () => {

@@ -1,3 +1,4 @@
+import { beforeDecember3ReserveReview } from '../../tests/fixtures/catalog-before-2026-12-03.mjs';
 import { beforeReservedOctober31Followup } from './reviewed-catalog-amendments-2026-10-31-reserved.mjs';
 import { beforeReservedNovember1Followup } from './reviewed-catalog-amendments-2026-11-01-reserved.mjs';
 import { readFileSync, statSync } from 'node:fs';
@@ -33,8 +34,8 @@ describe('October 8 original compressor documents', () => {
   expect(rawById.size).toBe(rawCompressors.length);
   for (const p of batch) {
    expect(identities.has(identity(`${p.brand} ${p.model}`)), p.id).toBe(false);
-   expect(rawProduct(p.id), p.id).toEqual(p);
-   expect(rawById.get(p.id), p.id).toEqual(p);
+   expect(beforeDecember3ReserveReview(rawProduct(p.id)), p.id).toEqual(p);
+   expect(beforeDecember3ReserveReview(rawById.get(p.id)), p.id).toEqual(p);
    expect(compressorSchema.parse(p).maxPressureBasis).toBe(p.maxPressureBasis);
   }
   expect(batch.some(p => p.model === 'FC229MK103' || p.model === 'FCOL22LS6')).toBe(false);

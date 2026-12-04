@@ -11,7 +11,7 @@ const product: ToolProfileInput = {
   "mpn": "T-#2",
   "demandModel": "variable-volume",
   "workingPressureBar": {},
-  "demandExplanation": "La fiche distingue Average Air Cons. et Air Cons. @ Load, mais l’unité et la pression de mesure ne sont pas explicites. Le plafond 90 PSI ne devient pas un point de mesure.",
+  "demandExplanation": "La table met 25 dans la colonne de consommation en charge. L’unité et la pression d’essai ne sont pas indiquées.",
   "confidence": "B",
   "image": {
     "src": "/images/products/burineur-taylor-pneumatic-t-2-chipping-hammer-t-2.svg",
@@ -24,33 +24,27 @@ const product: ToolProfileInput = {
     "label": "Référence T-#2",
     "distinguishingAttributes": {
       "reference": "T-#2",
-      "Shank Diameter": ".680 or .580 HEX",
+      "Shank Diameter": ".680 ronde pour le T-#2 standard, .580 hexagonale pour le T-#2H.",
       "Bore & Stroke": "1-1/8\" x 2\""
     }
   },
   "editorial": {
-    "overview": "Taylor Pneumatic T-#2 Chipping Hammer (réf. T-#2). La fiche distingue Average Air Cons. et Air Cons. @ Load, mais l’unité et la pression de mesure ne sont pas explicites. Le plafond 90 PSI ne devient pas un point de mesure.",
+    "overview": "Le T-#2 a une course de 2 pouces et 2 150 coups/min. Le T-#3 a une course de 3 pouces et 1 900 coups/min. Le burin .680 rond est la configuration standard T-#2. Le T-#2H utilise une queue .580 hexagonale, qui limite la rotation du burin.",
     "verifiedFacts": [
-      "Shank Diameter : .680 or .580 HEX.",
-      "Bore & Stroke : 1-1/8\" x 2\".",
-      "Blows per Minute : 2150.",
-      "Air Pressure : 90 PSI MAX.",
-      "Length : 15.5\".",
-      "Weight : 14.5 lbs.."
+      "Le T-#2 a une course de 2 pouces et 2 150 coups/min. Le T-#3 a une course de 3 pouces et 1 900 coups/min.",
+      "Le burin .680 rond est la configuration standard T-#2. Le T-#2H utilise une queue .580 hexagonale, qui limite la rotation du burin.",
+      "La table met 25 dans la colonne de consommation en charge. L’unité et la pression d’essai ne sont pas indiquées."
     ],
     "limitations": [
-      "La fiche distingue Average Air Cons. et Air Cons. @ Load, mais l’unité et la pression de mesure ne sont pas explicites. Le plafond 90 PSI ne devient pas un point de mesure.",
-      "Les colonnes Average Air Cons. et Air Cons. @ Load sont distinguées dans la fiche, mais l’unité et le point de pression de mesure ne sont pas explicités.",
-      "Air Pressure 90 PSI Max est un plafond de service ; il ne devient pas une pression de mesure par déduction.",
-      "Aucun essai physique ni disponibilité commerciale actuelle n’est revendiqué."
+      "La documentation ne suffit pas à dimensionner le débit à la pression de l’outil."
     ]
   },
   "specifications": [
     {
-      "label": "Shank Diameter",
-      "value": ".680 or .580 HEX",
+      "label": "Queues de burin selon variante",
+      "value": ".680 ronde pour le T-#2 standard, .580 hexagonale pour le T-#2H.",
       "evidenceIds": [
-        "october4-tools-taylor-product-006-p1"
+        "review-december3-2026-burineur-taylor-pneumatic-t-2-chipping-hammer-t-2"
       ]
     },
     {
@@ -89,10 +83,10 @@ const product: ToolProfileInput = {
       ]
     },
     {
-      "label": "Pression dans la source",
-      "value": "Pression associée à la consommation non indiquée.",
+      "label": "Conditions de consommation",
+      "value": "La table met 25 dans la colonne de consommation en charge. L’unité et la pression d’essai ne sont pas indiquées.",
       "evidenceIds": [
-        "october4-tools-taylor-product-006-p1"
+        "review-december3-2026-burineur-taylor-pneumatic-t-2-chipping-hammer-t-2"
       ]
     }
   ],
@@ -106,6 +100,16 @@ const product: ToolProfileInput = {
       "retrievedAt": "2026-10-04",
       "confidence": "B",
       "notes": "Déclaration fabricant, réponse primaire SHA-256 52e861e916a1321cbcec9dfbaf220c00ebe2a079044b08083dee7ab83400f383. Aucun essai physique CompatAir."
+    },
+    {
+      "id": "review-december3-2026-burineur-taylor-pneumatic-t-2-chipping-hammer-t-2",
+      "sourceUrl": "https://taylorpneumatic.com/products/t-2-chipping-hammer",
+      "sourceLabel": "Taylor Pneumatic T-#2 Chipping Hammer, document relu le 3 décembre 2026",
+      "sourceType": "manufacturer",
+      "sourceRole": "primary",
+      "retrievedAt": "2026-12-03",
+      "confidence": "B",
+      "notes": "SHA-256 du corps complet 641c34f7a6c97a6824e1fe1900b6143361af37caa91ac44577e94e841a2c4160. Fiches constructeur Taylor Pneumatic de la référence et de sa voisine. Le T-#2 a une course de 2 pouces et 2 150 coups/min. Le T-#3 a une course de 3 pouces et 1 900 coups/min. Le burin .680 rond est la configuration standard T-#2. Le T-#2H utilise une queue .580 hexagonale, qui limite la rotation du burin. La table met 25 dans la colonne de consommation en charge. L’unité et la pression d’essai ne sont pas indiquées."
     }
   ],
   "fieldSources": {
@@ -116,11 +120,11 @@ const product: ToolProfileInput = {
       "october4-tools-taylor-product-006-p1"
     ],
     "demandExplanation": [
-      "october4-tools-taylor-product-006-p1"
+      "review-december3-2026-burineur-taylor-pneumatic-t-2-chipping-hammer-t-2"
     ]
   },
   "notes": [
-    "La fiche distingue Average Air Cons. et Air Cons. @ Load, mais l’unité et la pression de mesure ne sont pas explicites. Le plafond 90 PSI ne devient pas un point de mesure."
+    "La table met 25 dans la colonne de consommation en charge. L’unité et la pression d’essai ne sont pas indiquées."
   ]
 };
 

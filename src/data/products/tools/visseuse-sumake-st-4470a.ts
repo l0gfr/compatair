@@ -9,18 +9,10 @@ const product: ToolProfileInput = {
 	"brand": "Sumake",
 	"model": "ST-4470A",
 	"mpn": "ST-4470A",
-	"demandModel": "fixed-flow",
+	"demandModel": "variable-volume",
 	"workingPressureBar": {
-		"min": 6.2,
-		"typical": 6.2,
-		"max": 6.2
+		"typical": 6.2
 	},
-	"airflowLpm": {
-		"min": 270,
-		"typical": 270,
-		"max": 270
-	},
-	"airflowBasis": "unqualified",
 	"confidence": "B",
 	"image": {
 		"src": "/images/products/visseuse-sumake-st-4470a.webp",
@@ -39,15 +31,15 @@ const product: ToolProfileInput = {
 		}
 	},
 	"editorial": {
-		"overview": "Sumake ST-4470A. Consommation publiée, régime non précisé : 270 L/min à 6,2 bar. Consommation dans les unités du tableau : 270 L/min ; 9.5 cfm. Configuration complète publiée : ST-4470A.",
+		"overview": "Le ST-4470A est donné à 8 000 tr/min à vide, 225 mm et 1,1 kg. À embout de 6,35 mm et couple de tableau de 148 Nm identiques, le ST-4469 indique 7 500 tr/min, 230 mm et 1,12 kg. Contrôler l’encombrement et la vitesse propres à la référence.",
 		"verifiedFacts": [
 			"Désignation et configuration documentées à la page PDF 12.",
-			"Consommation dans les unités du tableau : 270 L/min ; 9.5 cfm.",
 			"Configuration complète publiée : ST-4470A.",
-			"Régime de consommation : Non précisé par le tableau ; aucun équivalent en charge ou maximal calculé."
+			"Consommation annoncée dans la documentation : 270 L/min et 9,5 cfm, régime non indiqué.",
+			"Pression d’alimentation recommandée dans le catalogue : 6,2 bar."
 		],
 		"limitations": [
-			"Le régime de consommation n’est pas indiqué. Aucun débit maximal ou en charge n’est inventé ; le verdict reste insufficient_data.",
+			"Le document ne rattache pas le débit à une pression de mesure appariée.",
 			"Caractéristiques déclarées par le fabricant. Aucun essai physique réalisé par CompatAir.",
 			"La disponibilité locale, les raccords, les accessoires et la notice de sécurité de la référence livrée restent à vérifier."
 		]
@@ -87,6 +79,13 @@ const product: ToolProfileInput = {
 			"evidenceIds": [
 				"documented-d-sumake-na-2024-p12"
 			]
+		},
+		{
+			"label": "Débit documentaire et conditions",
+			"value": "270 L/min et 9,5 cfm, régime non indiqué. Le document ne rattache pas le débit à une pression de mesure appariée.",
+			"evidenceIds": [
+				"review-december3-2026-visseuse-sumake-st-4470a"
+			]
 		}
 	],
 	"evidence": [
@@ -99,6 +98,16 @@ const product: ToolProfileInput = {
 			"retrievedAt": "2026-09-30",
 			"confidence": "B",
 			"notes": "SHA-256 9ad8de928d1401a57c1094677b32441ea89915e2248ef4e7950148ac1d955299. Transcription, unités originales et périmètre conservés dans le lot documentaire. Aucun essai physique réalisé."
+		},
+		{
+			"id": "review-december3-2026-visseuse-sumake-st-4470a",
+			"sourceUrl": "https://sumakenorthamerica.com/wp-content/uploads/2024/06/2024-Pneumatic-Tools-Catalog.pdf#page=12",
+			"sourceLabel": "Sumake ST-4470A, document relu le 3 décembre 2026",
+			"sourceType": "manual",
+			"sourceRole": "primary",
+			"retrievedAt": "2026-12-03",
+			"confidence": "B",
+			"notes": "SHA-256 du corps complet 9ad8de928d1401a57c1094677b32441ea89915e2248ef4e7950148ac1d955299. Sumake, PDF p. 12. Le ST-4470A est donné à 8 000 tr/min à vide, 225 mm et 1,1 kg. À embout de 6,35 mm et couple de tableau de 148 Nm identiques, le ST-4469 indique 7 500 tr/min, 230 mm et 1,12 kg. Contrôler l’encombrement et la vitesse propres à la référence. Débit publié : 270 L/min et 9,5 cfm, régime non indiqué. Pression d’alimentation recommandée dans le catalogue : 6,2 bar. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
 		}
 	],
 	"fieldSources": {
@@ -107,17 +116,10 @@ const product: ToolProfileInput = {
 		],
 		"workingPressureBar": [
 			"documented-d-sumake-na-2024-p12"
-		],
-		"airflowLpm": [
-			"documented-d-sumake-na-2024-p12"
-		],
-		"airflowBasis": [
-			"documented-d-sumake-na-2024-p12"
 		]
 	},
-	"notes": [
-		"Consommation publiée, régime non précisé : 270 L/min à 6,2 bar."
-	]
+	"notes": [],
+	"demandExplanation": "Le document ne rattache pas le débit à une pression de mesure appariée."
 };
 
 export default product;

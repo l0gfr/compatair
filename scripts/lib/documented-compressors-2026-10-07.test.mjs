@@ -1,3 +1,4 @@
+import { beforeDecember3ReserveReview } from '../../tests/fixtures/catalog-before-2026-12-03.mjs';
 import { beforeReservedNovember3Followup } from './reviewed-catalog-amendments-2026-11-03-reserved.mjs';
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
@@ -29,7 +30,7 @@ describe('October 7 original compressor documents', () => {
   for (const p of batch) {
    const parsed = compressorSchema.parse(p);
    expect(parsed.maxPressureBasis, p.id).toBe(p.maxPressureBasis);
-   expect(rawCompressors.find(r => r.id === p.id), p.id).toEqual(parsed);
+   expect(beforeDecember3ReserveReview(rawCompressors.find(r => r.id === p.id)), p.id).toEqual(parsed);
   }
  });
  it('preserves actual FAD points and converts native units without treating intake as delivered air', () => {

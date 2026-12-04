@@ -9,11 +9,9 @@ const product: ToolProfileInput = {
 	"categoryId": "visseuse",
 	"category": "visseuse",
 	"label": "Fiam 15C2APA-3I-2CS",
-	"demandModel": "fixed-flow",
+	"demandModel": "variable-volume",
 	"workingPressureBar": {
-		"min": 6.3,
-		"typical": 6.3,
-		"max": 6.3
+		"typical": 6.3
 	},
 	"confidence": "B",
 	"image": {
@@ -23,33 +21,31 @@ const product: ToolProfileInput = {
 		"sourceLabel": "Carte technique CompatAir, valeurs déclarées par le fabricant ; pas une photographie du produit"
 	},
 	"editorial": {
-		"overview": "Fiam 15C2APA-3I-2CS, référence 112507008. Le tableau fabricant publie 360 L/min et une plage d’utilisation de 6,3 à 6,3 bar. Couple de serrage indicatif : 0.6÷2.2 Nm. Vitesse à vide : 2200 tr/min.",
+		"overview": "Code Fiam 112507008, 0,6 à 2,2 Nm et 2 200 tr/min à vide. Le suffixe 2CS identifie le double signal pneumatique pour le contrôle du serrage, absent du 15C2APA3I de code 112514529. La voisine 15C3APA3I-2CS couvre 0,4 à 3,5 Nm à 1 400 tr/min.",
 		"verifiedFacts": [
-			"La brochure associée à cette fiche indique une pression de mesure et d’utilisation recommandée de 6,3 bar (ISO 2787).",
-			"La fiche fabricant publie 6 L/s, soit 360 L/min après conversion × 60. Le régime de charge n’est pas précisé sur la fiche HTML.",
-			"Référence fabricant : 112507008.",
-			"Couple de serrage indicatif : 0.6÷2.2 Nm.",
-			"Vitesse à vide : 2200 tr/min.",
-			"Masse publiée : 0.76 kg."
+			"Code Fiam 112507008, 0,6 à 2,2 Nm et 2 200 tr/min à vide.",
+			"Le suffixe 2CS identifie le double signal pneumatique pour le contrôle du serrage, absent du 15C2APA3I de code 112514529.",
+			"La voisine 15C3APA3I-2CS couvre 0,4 à 3,5 Nm à 1 400 tr/min.",
+			"Consommation du tableau : 6 L/s (360 L/min) à 6,3 bar."
 		],
 		"limitations": [
-			"Le couple éventuel est indicatif : l’assemblage, l’accessoire et la pression dynamique influencent le résultat.",
-			"Consommation déclarée par le fabricant, sans essai indépendant ni garantie d’un maximum à tous les régimes."
+			"Le régime de consommation nécessaire au dimensionnement reste inconnu.",
+			"Le verdict reste insuffisant pour un besoin d’air en charge."
 		]
 	},
 	"specifications": [
 		{
 			"label": "Condition de pression",
-			"value": "La brochure associée à cette fiche indique une pression de mesure et d’utilisation recommandée de 6,3 bar (ISO 2787).",
+			"value": "Pression de référence et de service recommandée : 6,3 bar (ISO 2787).",
 			"evidenceIds": [
-				"fiam-112507008-20260926-workingpressurebar-1"
+				"review-december3-2026-fiam-15c2apa-3i-2cs"
 			]
 		},
 		{
 			"label": "Condition de consommation",
-			"value": "La fiche fabricant publie 6 L/s, soit 360 L/min après conversion × 60. Le régime de charge n’est pas précisé sur la fiche HTML.",
+			"value": "6 L/s (360 L/min) à 6,3 bar, régime non indiqué.",
 			"evidenceIds": [
-				"fiam-112507008-20260926"
+				"review-december3-2026-fiam-15c2apa-3i-2cs"
 			]
 		},
 		{
@@ -113,6 +109,16 @@ const product: ToolProfileInput = {
 			"retrievedAt": "2026-09-26",
 			"confidence": "A",
 			"notes": "Pression de mesure et pression recommandée de la brochure directement liée à cette fiche produit."
+		},
+		{
+			"id": "review-december3-2026-fiam-15c2apa-3i-2cs",
+			"sourceUrl": "https://www.fiamgroup.com/wp-content/uploads/2019/11/en-98.pdf#page=4",
+			"sourceLabel": "Fiam 15C2APA-3I-2CS, document relu le 3 décembre 2026",
+			"sourceType": "manual",
+			"sourceRole": "primary",
+			"retrievedAt": "2026-12-03",
+			"confidence": "B",
+			"notes": "SHA-256 du corps complet 404a87000558613bd03106b8db96d71b2e231cecfa159123e5e6e54a598c834d. Fiam, fiche constructeur et PDF p. 4. Code Fiam 112507008, 0,6 à 2,2 Nm et 2 200 tr/min à vide. Le suffixe 2CS identifie le double signal pneumatique pour le contrôle du serrage, absent du 15C2APA3I de code 112514529. La voisine 15C3APA3I-2CS couvre 0,4 à 3,5 Nm à 1 400 tr/min. Le tableau donne 6 L/s (360 L/min) à la pression de référence 6,3 bar. Le régime de consommation nécessaire au dimensionnement reste inconnu."
 		}
 	],
 	"fieldSources": {
@@ -120,20 +126,17 @@ const product: ToolProfileInput = {
 			"fiam-112507008-20260926"
 		],
 		"workingPressureBar": [
-			"fiam-112507008-20260926-workingpressurebar-1"
+			"review-december3-2026-fiam-15c2apa-3i-2cs"
 		],
-		"airflowLpm": [
-			"fiam-112507008-20260926"
+		"demandExplanation": [
+			"review-december3-2026-fiam-15c2apa-3i-2cs"
 		]
 	},
 	"notes": [
-		"Données déclarées par le fabricant ; aucune mesure physique CompatAir."
+		"Le régime de consommation nécessaire au dimensionnement reste inconnu.",
+		"Caractéristiques déclarées par le fabricant."
 	],
-	"airflowLpm": {
-		"min": 360,
-		"typical": 360,
-		"max": 360
-	}
+	"demandExplanation": "Le régime de consommation nécessaire au dimensionnement reste inconnu."
 };
 
 export default product;

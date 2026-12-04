@@ -9,18 +9,10 @@ const product: ToolProfileInput = {
 	"brand": "Sumake",
 	"model": "ST-TT140",
 	"mpn": "ST-TT140",
-	"demandModel": "fixed-flow",
+	"demandModel": "variable-volume",
 	"workingPressureBar": {
-		"min": 6.2,
-		"typical": 6.2,
-		"max": 6.2
+		"typical": 6.2
 	},
-	"airflowLpm": {
-		"min": 396,
-		"typical": 396,
-		"max": 396
-	},
-	"airflowBasis": "unqualified",
 	"confidence": "B",
 	"image": {
 		"src": "/images/products/taraudeuse-sumake-st-tt140.webp",
@@ -39,15 +31,15 @@ const product: ToolProfileInput = {
 		}
 	},
 	"editorial": {
-		"overview": "Sumake ST-TT140. Consommation publiée, régime non précisé : 396 L/min à 6,2 bar. Consommation dans les unités du tableau : 396 L/min ; 14 cfm. Configuration complète publiée : ST-TT140.",
+		"overview": "Le ST-TT140 couvre M3 à M12 avec attache B16 et 350 tr/min. Le ST-TT130 couvre M3 à M8 avec B12 à la même vitesse. L’attache du mandrin et le diamètre maximal séparent les deux références.",
 		"verifiedFacts": [
 			"Désignation et configuration documentées à la page PDF 27.",
-			"Consommation dans les unités du tableau : 396 L/min ; 14 cfm.",
 			"Configuration complète publiée : ST-TT140.",
-			"Régime de consommation : Non précisé par le tableau ; aucun équivalent en charge ou maximal calculé."
+			"Consommation annoncée dans la documentation : 396 L/min et 14 cfm, régime non indiqué.",
+			"Pression d’alimentation recommandée dans le catalogue : 6,2 bar."
 		],
 		"limitations": [
-			"Le régime de consommation n’est pas indiqué. Aucun débit maximal ou en charge n’est inventé ; le verdict reste insufficient_data.",
+			"Le document ne rattache pas le débit à une pression de mesure appariée.",
 			"Caractéristiques déclarées par le fabricant. Aucun essai physique réalisé par CompatAir.",
 			"La disponibilité locale, les raccords, les accessoires et la notice de sécurité de la référence livrée restent à vérifier."
 		]
@@ -87,6 +79,13 @@ const product: ToolProfileInput = {
 			"evidenceIds": [
 				"documented-d-sumake-na-2024-p27"
 			]
+		},
+		{
+			"label": "Débit documentaire et conditions",
+			"value": "396 L/min et 14 cfm, régime non indiqué. Le document ne rattache pas le débit à une pression de mesure appariée.",
+			"evidenceIds": [
+				"review-december3-2026-taraudeuse-sumake-st-tt140"
+			]
 		}
 	],
 	"evidence": [
@@ -99,6 +98,16 @@ const product: ToolProfileInput = {
 			"retrievedAt": "2026-09-30",
 			"confidence": "B",
 			"notes": "SHA-256 9ad8de928d1401a57c1094677b32441ea89915e2248ef4e7950148ac1d955299. Transcription, unités originales et périmètre conservés dans le lot documentaire. Aucun essai physique réalisé."
+		},
+		{
+			"id": "review-december3-2026-taraudeuse-sumake-st-tt140",
+			"sourceUrl": "https://sumakenorthamerica.com/wp-content/uploads/2024/06/2024-Pneumatic-Tools-Catalog.pdf#page=27",
+			"sourceLabel": "Sumake ST-TT140, document relu le 3 décembre 2026",
+			"sourceType": "manual",
+			"sourceRole": "primary",
+			"retrievedAt": "2026-12-03",
+			"confidence": "B",
+			"notes": "SHA-256 du corps complet 9ad8de928d1401a57c1094677b32441ea89915e2248ef4e7950148ac1d955299. Sumake, PDF p. 27. Le ST-TT140 couvre M3 à M12 avec attache B16 et 350 tr/min. Le ST-TT130 couvre M3 à M8 avec B12 à la même vitesse. L’attache du mandrin et le diamètre maximal séparent les deux références. Débit publié : 396 L/min et 14 cfm, régime non indiqué. Pression d’alimentation recommandée dans le catalogue : 6,2 bar. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
 		}
 	],
 	"fieldSources": {
@@ -107,17 +116,10 @@ const product: ToolProfileInput = {
 		],
 		"workingPressureBar": [
 			"documented-d-sumake-na-2024-p27"
-		],
-		"airflowLpm": [
-			"documented-d-sumake-na-2024-p27"
-		],
-		"airflowBasis": [
-			"documented-d-sumake-na-2024-p27"
 		]
 	},
-	"notes": [
-		"Consommation publiée, régime non précisé : 396 L/min à 6,2 bar."
-	]
+	"notes": [],
+	"demandExplanation": "Le document ne rattache pas le débit à une pression de mesure appariée."
 };
 
 export default product;

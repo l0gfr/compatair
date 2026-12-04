@@ -9,11 +9,9 @@ const product: ToolProfileInput = {
 	"categoryId": "perceuse",
 	"category": "perceuse",
 	"label": "Fiam FO16P",
-	"demandModel": "fixed-flow",
+	"demandModel": "variable-volume",
 	"workingPressureBar": {
-		"min": 6.3,
-		"typical": 6.3,
-		"max": 6.3
+		"typical": 6.3
 	},
 	"confidence": "B",
 	"image": {
@@ -23,33 +21,30 @@ const product: ToolProfileInput = {
 		"sourceLabel": "Carte technique CompatAir, valeurs déclarées par le fabricant ; pas une photographie du produit"
 	},
 	"editorial": {
-		"overview": "Fiam FO16P, référence 127011516. Le tableau fabricant publie 840 L/min et une plage d’utilisation de 6,3 à 6,3 bar. Vitesse à vide : 950 tr/min. Masse publiée : 3.6 kg.",
+		"overview": "Code Fiam 127011516, 950 tr/min à vide, 745 W et 3,6 kg. Sortie conique nº 2, sans mandrin fourni. La FO12P tourne à 2 000 tr/min et la FO20P à 600 tr/min.",
 		"verifiedFacts": [
-			"La brochure associée à cette fiche indique une pression de mesure et d’utilisation recommandée de 6,3 bar (ISO 2787).",
-			"La fiche fabricant publie 14 L/s, soit 840 L/min après conversion × 60. Le régime de charge n’est pas précisé sur la fiche HTML.",
-			"Référence fabricant : 127011516.",
-			"Vitesse à vide : 950 tr/min.",
-			"Masse publiée : 3.6 kg.",
-			"Dimensions publiées : Ø 65 x L 236 x H 360 mm."
+			"Code Fiam 127011516, 950 tr/min à vide, 745 W et 3,6 kg.",
+			"Sortie conique nº 2, sans mandrin fourni. La FO12P tourne à 2 000 tr/min et la FO20P à 600 tr/min.",
+			"Consommation du tableau : 14 L/s (840 L/min) à 6,3 bar."
 		],
 		"limitations": [
-			"Le couple éventuel est indicatif : l’assemblage, l’accessoire et la pression dynamique influencent le résultat.",
-			"Consommation déclarée par le fabricant, sans essai indépendant ni garantie d’un maximum à tous les régimes."
+			"Le régime de consommation nécessaire au dimensionnement reste inconnu.",
+			"Le verdict reste insuffisant pour un besoin d’air en charge."
 		]
 	},
 	"specifications": [
 		{
 			"label": "Condition de pression",
-			"value": "La brochure associée à cette fiche indique une pression de mesure et d’utilisation recommandée de 6,3 bar (ISO 2787).",
+			"value": "Pression de référence et de service recommandée : 6,3 bar (ISO 2787).",
 			"evidenceIds": [
-				"fiam-127011516-20260926-workingpressurebar-1"
+				"review-december3-2026-fiam-fo16p"
 			]
 		},
 		{
 			"label": "Condition de consommation",
-			"value": "La fiche fabricant publie 14 L/s, soit 840 L/min après conversion × 60. Le régime de charge n’est pas précisé sur la fiche HTML.",
+			"value": "14 L/s (840 L/min) à 6,3 bar, régime non indiqué.",
 			"evidenceIds": [
-				"fiam-127011516-20260926"
+				"review-december3-2026-fiam-fo16p"
 			]
 		},
 		{
@@ -106,6 +101,16 @@ const product: ToolProfileInput = {
 			"retrievedAt": "2026-09-26",
 			"confidence": "A",
 			"notes": "Pression de mesure et pression recommandée de la brochure directement liée à cette fiche produit."
+		},
+		{
+			"id": "review-december3-2026-fiam-fo16p",
+			"sourceUrl": "https://www.fiamgroup.com/wp-content/uploads/2019/11/en-34.pdf#page=13",
+			"sourceLabel": "Fiam FO16P, document relu le 3 décembre 2026",
+			"sourceType": "manual",
+			"sourceRole": "primary",
+			"retrievedAt": "2026-12-03",
+			"confidence": "B",
+			"notes": "SHA-256 du corps complet 4bc7b8a199880ed886511848f97c3d61ae9b8a50dbb5f0f0318dddc819dcbf62. Fiam, fiche constructeur et PDF p. 13. Code Fiam 127011516, 950 tr/min à vide, 745 W et 3,6 kg. Sortie conique nº 2, sans mandrin fourni. La FO12P tourne à 2 000 tr/min et la FO20P à 600 tr/min. Le tableau donne 14 L/s (840 L/min) à la pression de référence 6,3 bar. Le régime de consommation nécessaire au dimensionnement reste inconnu."
 		}
 	],
 	"fieldSources": {
@@ -113,20 +118,17 @@ const product: ToolProfileInput = {
 			"fiam-127011516-20260926"
 		],
 		"workingPressureBar": [
-			"fiam-127011516-20260926-workingpressurebar-1"
+			"review-december3-2026-fiam-fo16p"
 		],
-		"airflowLpm": [
-			"fiam-127011516-20260926"
+		"demandExplanation": [
+			"review-december3-2026-fiam-fo16p"
 		]
 	},
 	"notes": [
-		"Données déclarées par le fabricant ; aucune mesure physique CompatAir."
+		"Le régime de consommation nécessaire au dimensionnement reste inconnu.",
+		"Caractéristiques déclarées par le fabricant."
 	],
-	"airflowLpm": {
-		"min": 840,
-		"typical": 840,
-		"max": 840
-	}
+	"demandExplanation": "Le régime de consommation nécessaire au dimensionnement reste inconnu."
 };
 
 export default product;

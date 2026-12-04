@@ -1,3 +1,4 @@
+import { beforeDecember3ReserveReview } from '../../tests/fixtures/catalog-before-2026-12-03.mjs';
 import { beforeReservedNovember6Followup } from './reviewed-catalog-amendments-2026-11-06-followup.mjs';
 import { beforeReservedOctober31Followup } from './reviewed-catalog-amendments-2026-10-31-reserved.mjs';
 import { parseCatalogProductSource } from './catalog-tooling.mjs';
@@ -14,7 +15,7 @@ const byMpn = mpn => batch.tools.find(p => p.mpn === mpn);
 // catalog modules again into an isolated Vitest worker.
 const committedRecord = (kind, slug) => {
  const source = readFileSync(new URL(`../../src/data/products/${kind}/${slug}.ts`, import.meta.url), 'utf8');
- return parseCatalogProductSource(kind, source);
+ return beforeDecember3ReserveReview(parseCatalogProductSource(kind, source));
 };
 describe('reviewed manufacturer tables, October 1 batch B', () => {
  it('validates distinct pressure/equipment configurations and exact tool references', () => {

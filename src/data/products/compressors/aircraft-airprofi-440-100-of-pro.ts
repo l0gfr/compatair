@@ -19,21 +19,17 @@ const product: CompressorInput = {
 		"sourceLabel": "Carte technique CompatAir, valeurs déclarées par le fabricant ; pas une photographie du produit ; fondée sur le relevé fabricant historique conservé par CompatAir"
 	},
 	"editorial": {
-		"overview": "Aircraft AIRPROFI 440/100 OF PRO, référence 2015446 : cuve de 100 L, pression maximale publiée de 10 bar. Aucun débit FAD avec conditions de mesure complètes n’est établi dans les sources retenues ; la compatibilité pneumatique reste indéterminée. Capacité de remplissage approximative : 270 l/min. Condition de remplissage publiée : à 6 bar de pression de travail.",
+		"overview": "Notice originale Aircraft p. 9, article 2015446. Le rang donne 100 L, 400 V et environ 270 L/min de remplissage à 6 bar. La puissance en sortie est 1,7 kW pour 2,2 kW absorbés. Le 440/90 V partage le débit de tableau avec une cuve de 90 L et une implantation verticale. Les deux puissances et les volumes aident à choisir le raccordement. La capacité de remplissage ne documente toujours pas un point FAD applicable au moteur.",
 		"verifiedFacts": [
-			"Débit FAD exploitable pour un verdict : non établi dans les sources retenues.",
-			"Compresseur à pistons. Puissance moteur publiée : 1,7 kW.",
-			"Débit aspiré : 440 L/min, distinct du débit restitué.",
-			"Alimentation publiée : 400 V.",
-			"Capacité de remplissage approximative : 270 l/min.",
-			"Condition de remplissage publiée : à 6 bar de pression de travail.",
-			"Nombre de cylindres : 4."
+			"Puissance en sortie 1,7 kW et puissance absorbée 2,2 kW selon la table du manuel.",
+			"Cuve 100 L. Masse 91 kg et dimensions 1260 × 490 × 970 mm dans cette édition.",
+			"Débit aspiré approximatif 440 L/min. Capacité de remplissage à 6 bar : environ 270 L/min.",
+			"Alimentation 400 V à 50 Hz. La notice déclare un régime S3 avec 60 % dans son tableau."
 		],
 		"limitations": [
-			"Une valeur de débit sans pression de mesure associée ne permet pas de construire une courbe FAD. Aucun point n’est estimé.",
-			"Le taux de marche continu n’est pas établi dans cette fiche. La disponibilité commerciale reste à confirmer.",
-			"La capacité de remplissage et sa pression éventuelle ne sont pas assimilées à un débit FAD certifié. Demander les conditions d’essai et le débit utile à la pression de l’outil.",
-			"Écarts entre documents fabricant : Puissance (kW, qualification à confirmer) : relevé de fiche du 27/09/2026 = 1,7 ; AIRCRAFT Hauptkatalog 2026/27 = 2,2."
+			"La table de remplissage n’établit pas le FAD de calcul et le verdict reste insufficient_data.",
+			"Les chiffres du manuel s’appliquent à l’article et à l’édition indiqués. Des différences sont conservées dans la transcription historique.",
+			"Confirmer l’encombrement et le régime sur la plaque de la machine livrée."
 		]
 	},
 	"specifications": [
@@ -93,6 +89,27 @@ const product: CompressorInput = {
 				"aircraft-2015446-20260927",
 				"aircraft-2015446-documentation-20261023"
 			]
+		},
+		{
+			"label": "Puissances en sortie et absorbée selon le manuel",
+			"value": "1,7 kW et 2,2 kW",
+			"evidenceIds": [
+				"review-december3-2026-aircraft-airprofi-440-100-of-pro"
+			]
+		},
+		{
+			"label": "Remplissage à 6 bar selon le manuel",
+			"value": "Environ 270 L/min",
+			"evidenceIds": [
+				"review-december3-2026-aircraft-airprofi-440-100-of-pro"
+			]
+		},
+		{
+			"label": "Encombrement et masse dans le manuel",
+			"value": "1260 × 490 × 970 mm et 91 kg",
+			"evidenceIds": [
+				"review-december3-2026-aircraft-airprofi-440-100-of-pro"
+			]
 		}
 	],
 	"evidence": [
@@ -115,32 +132,42 @@ const product: CompressorInput = {
 			"retrievedAt": "2026-10-23",
 			"confidence": "A",
 			"notes": "Document fabricant consulté le 23/10/2026. Diffusion : OXOMI, portail public MROSE, fournisseur Stürmer 702076. Empreinte PDF SHA-256 : e9b55e6ee7b50814dbe841f5e09c407f38557fa89a4cc33309974bb77a1ddf25. Identité exacte vérifiée. Périmètre et écarts consignés dans le registre de revue du 23/10/2026 ; les caractéristiques de la fiche web de septembre gardent leur preuve historique distincte."
+		},
+		{
+			"id": "review-december3-2026-aircraft-airprofi-440-100-of-pro",
+			"sourceUrl": "https://www.mystuermer.com/MeDaPro/Rohdaten/Dokumente/Betriebsanleitung_de/AC_BA_AIRPROFI_220_440_OF-PRO_DE.pdf#page=9",
+			"sourceLabel": "Aircraft AIRPROFI 440/100 OF PRO, document relu le 3 décembre 2026",
+			"sourceType": "manual",
+			"sourceRole": "primary",
+			"retrievedAt": "2026-12-03",
+			"confidence": "B",
+			"notes": "SHA-256 du corps complet 29ec41c29eebd4bdaafc0116731531fa1dca4287e9df2c5627c8dbeb05dd9a4b. Notice originale Aircraft p. 9, article 2015446. Le rang donne 100 L, 400 V et environ 270 L/min de remplissage à 6 bar. La puissance en sortie est 1,7 kW pour 2,2 kW absorbés. Le 440/90 V partage le débit de tableau avec une cuve de 90 L et une implantation verticale. Les deux puissances et les volumes aident à choisir le raccordement. La capacité de remplissage ne documente toujours pas un point FAD applicable au moteur."
 		}
 	],
 	"fieldSources": {
 		"mpn": [
-			"aircraft-2015446-20260927"
+			"review-december3-2026-aircraft-airprofi-440-100-of-pro"
 		],
 		"tankLiters": [
-			"aircraft-2015446-20260927"
+			"review-december3-2026-aircraft-airprofi-440-100-of-pro"
 		],
 		"maxPressureBar": [
-			"aircraft-2015446-20260927"
+			"review-december3-2026-aircraft-airprofi-440-100-of-pro"
 		],
 		"fadCurve": [
-			"aircraft-2015446-20260927"
+			"review-december3-2026-aircraft-airprofi-440-100-of-pro"
 		],
 		"oilType": [
-			"aircraft-2015446-20260927"
+			"review-december3-2026-aircraft-airprofi-440-100-of-pro"
 		],
 		"intakeFlowLpm": [
-			"aircraft-2015446-20260927"
+			"review-december3-2026-aircraft-airprofi-440-100-of-pro"
 		],
 		"powerKw": [
-			"aircraft-2015446-20260927"
+			"review-december3-2026-aircraft-airprofi-440-100-of-pro"
 		],
 		"voltage": [
-			"aircraft-2015446-20260927"
+			"review-december3-2026-aircraft-airprofi-440-100-of-pro"
 		]
 	},
 	"notes": [

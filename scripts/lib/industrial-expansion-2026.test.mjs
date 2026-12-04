@@ -1,3 +1,4 @@
+import { beforeDecember3ReserveReview } from '../../tests/fixtures/catalog-before-2026-12-03.mjs';
 import { beforeReservedOctober31Followup } from './reviewed-catalog-amendments-2026-10-31-reserved.mjs';
 import { beforeOctober25Review } from './reviewed-catalog-test-projection.mjs';
 import { readFile } from 'node:fs/promises';
@@ -17,8 +18,8 @@ describe('reviewed expansion of 200 compressors and 500 tools', () => {
   expect(compressors).toHaveLength(5159); expect(tools).toHaveLength(20087);
   const identified = [...compressors, ...tools].filter(p => p.mpn).map(p => `${p.brand.toLowerCase()}|${p.mpn.toLowerCase()}`);
   expect(new Set(identified).size).toBe(identified.length);
-  for (const p of batch.compressors) expect(compressors.find(c => c.id === p.id), p.mpn).toEqual(compressorSchema.parse(p));
-  for (const p of batch.tools) expect(tools.find(t => t.id === p.id), p.mpn).toEqual({ ...toolProfileSchema.parse(p), category: toolCategoryLabel(p.categoryId) });
+  for (const p of batch.compressors) expect(beforeDecember3ReserveReview(compressors.find(c => c.id === p.id)), p.mpn).toEqual(compressorSchema.parse(p));
+  for (const p of batch.tools) expect(beforeDecember3ReserveReview(tools.find(t => t.id === p.id)), p.mpn).toEqual({ ...toolProfileSchema.parse(p), category: toolCategoryLabel(p.categoryId) });
  });
  it('keeps current FIAC identity, exact electrical variants and single-pressure FAD', () => {
   expect(batch.compressors.find(p => p.mpn === '4152026070')).toMatchObject({model:'AX 703BD 8 400/50 CE', powerKw:5.6, tankLiters:0, fadCurve:[{pressureBar:8,litersPerMinute:880}]});

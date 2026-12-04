@@ -9,11 +9,9 @@ const product: ToolProfileInput = {
 	"categoryId": "ponceuse-orbitale",
 	"category": "ponceuse-orbitale",
 	"label": "RUPES RA75A",
-	"demandModel": "fixed-flow",
+	"demandModel": "variable-volume",
 	"workingPressureBar": {
-		"min": 6.2,
-		"typical": 6.2,
-		"max": 6.2
+		"typical": 6.2
 	},
 	"confidence": "B",
 	"image": {
@@ -23,16 +21,17 @@ const product: ToolProfileInput = {
 		"sourceLabel": "Carte technique CompatAir, valeurs déclarées par le fabricant ; pas une photographie du produit"
 	},
 	"editorial": {
-		"overview": "RUPES RA75A, référence RA75A. Le tableau fabricant publie 380 L/min et une plage d’utilisation de 6,2 à 6,2 bar. Diamètre d’orbite : 3 mm. Diamètre de plateau : 75 mm.",
+		"overview": "Le RA75A travaille avec un plateau 75 mm à trois trous, une orbite de 3 mm et une aspiration centralisée. Le RA75 de même diamètre n’a pas les trois trous ni le raccord d’aspiration. Le RA150A passe à 150 mm et 5 mm d’orbite. La version A détermine l’équipement d’aspiration.",
 		"verifiedFacts": [
-			"Pression de service de 6,2 bar / 90 PSIG indiquée dans le même tableau.",
-			"Consommation maximale explicitement publiée dans le tableau « Air consumption max », en L/min.",
 			"Référence fabricant : RA75A.",
 			"Diamètre d’orbite : 3 mm.",
 			"Diamètre de plateau : 75 mm.",
-			"Masse publiée : 0,68 kg."
+			"Masse publiée : 0,68 kg.",
+			"Consommation annoncée dans la documentation : 380 L/min au maximum.",
+			"La table indique 6,2 bar dans la ligne de pression de travail."
 		],
 		"limitations": [
+			"Le document ne rattache pas le débit à une pression de mesure appariée.",
 			"Le débit concerne l’outil. L’aspiration externe et les autres consommateurs de l’atelier doivent être examinés séparément.",
 			"Les variantes d’orbite et de plateau ne sont pas interchangeables pour un même objectif de finition."
 		]
@@ -40,16 +39,16 @@ const product: ToolProfileInput = {
 	"specifications": [
 		{
 			"label": "Condition de pression",
-			"value": "Pression de service de 6,2 bar / 90 PSIG indiquée dans le même tableau.",
+			"value": "La table indique 6,2 bar dans la ligne de pression de travail.",
 			"evidenceIds": [
 				"rupes-ra75a-20260926"
 			]
 		},
 		{
 			"label": "Condition de consommation",
-			"value": "Consommation maximale explicitement publiée dans le tableau « Air consumption max », en L/min.",
+			"value": "380 L/min au maximum. Le document ne rattache pas le débit à une pression de mesure appariée.",
 			"evidenceIds": [
-				"rupes-ra75a-20260926"
+				"review-december3-2026-rupes-ra75a"
 			]
 		},
 		{
@@ -79,6 +78,13 @@ const product: ToolProfileInput = {
 			"evidenceIds": [
 				"rupes-ra75a-20260926"
 			]
+		},
+		{
+			"label": "Débit documentaire et conditions",
+			"value": "380 L/min au maximum. Le document ne rattache pas le débit à une pression de mesure appariée.",
+			"evidenceIds": [
+				"review-december3-2026-rupes-ra75a"
+			]
 		}
 	],
 	"evidence": [
@@ -90,6 +96,16 @@ const product: ToolProfileInput = {
 			"retrievedAt": "2026-09-26",
 			"confidence": "A",
 			"notes": "Consommation maximale explicitement publiée dans le tableau « Air consumption max », en L/min."
+		},
+		{
+			"id": "review-december3-2026-rupes-ra75a",
+			"sourceUrl": "https://www.rupes.com/catalogue/2026/RUPES_Catalogue-2026_EN.pdf#page=62",
+			"sourceLabel": "RUPES RA75A, document relu le 3 décembre 2026",
+			"sourceType": "manual",
+			"sourceRole": "primary",
+			"retrievedAt": "2026-12-03",
+			"confidence": "B",
+			"notes": "SHA-256 du corps complet 018272fb053802b4e419d3f70bb75a46a02a62aec2a0404862ded7c21b443a63. RUPES, PDF p. 62. Le RA75A travaille avec un plateau 75 mm à trois trous, une orbite de 3 mm et une aspiration centralisée. Le RA75 de même diamètre n’a pas les trois trous ni le raccord d’aspiration. Le RA150A passe à 150 mm et 5 mm d’orbite. La version A détermine l’équipement d’aspiration. Débit publié : 380 L/min au maximum. La table indique 6,2 bar dans la ligne de pression de travail. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
 		}
 	],
 	"fieldSources": {
@@ -98,19 +114,12 @@ const product: ToolProfileInput = {
 		],
 		"workingPressureBar": [
 			"rupes-ra75a-20260926"
-		],
-		"airflowLpm": [
-			"rupes-ra75a-20260926"
 		]
 	},
 	"notes": [
 		"Données déclarées par le fabricant ; aucune mesure physique CompatAir."
 	],
-	"airflowLpm": {
-		"min": 380,
-		"typical": 380,
-		"max": 380
-	}
+	"demandExplanation": "Le document ne rattache pas le débit à une pression de mesure appariée."
 };
 
 export default product;

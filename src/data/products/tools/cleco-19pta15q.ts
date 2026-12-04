@@ -23,16 +23,18 @@ const product: ToolProfileInput = {
 		"sourceLabel": "Carte technique CompatAir, valeurs déclarées par le fabricant ; pas une photographie du produit"
 	},
 	"editorial": {
-		"overview": "Cleco 19PTA15Q, référence 19PTA15Q. Le tableau fabricant publie 310 L/min et une plage d’utilisation de 6,2 à 6,2 bar. Plage de couple publiée : 5.1 à 14.7 Nm. Vitesse à vide publiée : 260 tr/min.",
+		"overview": "Le 19PTA15Q est la version pistolet à sortie directe de 5,1–14,7 Nm et 260 tr/min. Le 19PTA09Q donne 1,7–8,9 Nm et 470 tr/min. Le 19TTA15Q partage le réglage de couple avec une autre sortie. La cadence, le couple et la sortie guident le choix.",
 		"verifiedFacts": [
 			"Performances publiées à 6,2 bar à l’entrée de l’outil, note de la page 69.",
-			"Consommation générale publiée de 310 L/min pour la série 19 ; le catalogue ne la qualifie pas de maximum ou de moyenne.",
 			"Référence fabricant : 19PTA15Q.",
 			"Plage de couple publiée : 5.1 à 14.7 Nm.",
 			"Vitesse à vide publiée : 260 tr/min.",
-			"Série et commande : 19P ; gâchette."
+			"Série et commande : 19P ; gâchette.",
+			"Consommation annoncée dans la documentation : 310 L/min, consommation généralement annoncée.",
+			"La note des performances indique 6,2 bar à l’entrée de l’outil."
 		],
 		"limitations": [
+			"La colonne de consommation ne qualifie pas le régime permettant de dimensionner le débit.",
 			"Données de catalogue industriel, sans essai physique CompatAir. Disponibilité et révision livrée à confirmer avec le fournisseur.",
 			"Source : catalogue GI-1250-EU, édition archivée du fabricant. Vérifier la référence et la notice de la révision effectivement livrée."
 		]
@@ -40,16 +42,16 @@ const product: ToolProfileInput = {
 	"specifications": [
 		{
 			"label": "Condition de pression",
-			"value": "Performances publiées à 6,2 bar à l’entrée de l’outil, note de la page 69.",
+			"value": "La note des performances indique 6,2 bar à l’entrée de l’outil.",
 			"evidenceIds": [
 				"cleco-19pta15q-20260926"
 			]
 		},
 		{
 			"label": "Condition de consommation",
-			"value": "Consommation générale publiée de 310 L/min pour la série 19 ; le catalogue ne la qualifie pas de maximum ou de moyenne.",
+			"value": "310 L/min, consommation généralement annoncée. La colonne de consommation ne qualifie pas le régime permettant de dimensionner le débit.",
 			"evidenceIds": [
-				"cleco-19pta15q-20260926"
+				"review-december3-2026-cleco-19pta15q"
 			]
 		},
 		{
@@ -93,6 +95,13 @@ const product: ToolProfileInput = {
 			"evidenceIds": [
 				"cleco-19pta15q-20260926"
 			]
+		},
+		{
+			"label": "Débit documentaire et conditions",
+			"value": "310 L/min, consommation généralement annoncée. La colonne de consommation ne qualifie pas le régime permettant de dimensionner le débit.",
+			"evidenceIds": [
+				"review-december3-2026-cleco-19pta15q"
+			]
 		}
 	],
 	"evidence": [
@@ -104,6 +113,16 @@ const product: ToolProfileInput = {
 			"retrievedAt": "2026-09-26",
 			"confidence": "A",
 			"notes": "Consommation générale publiée de 310 L/min pour la série 19 ; le catalogue ne la qualifie pas de maximum ou de moyenne."
+		},
+		{
+			"id": "review-december3-2026-cleco-19pta15q",
+			"sourceUrl": "https://www.clecotools.com/sites/clecotools/files/pim_pdfs/ATG_GI-1250-EU_en.pdf#page=69",
+			"sourceLabel": "Cleco 19PTA15Q, document relu le 3 décembre 2026",
+			"sourceType": "manual",
+			"sourceRole": "primary",
+			"retrievedAt": "2026-12-03",
+			"confidence": "B",
+			"notes": "SHA-256 du corps complet 8668d5e77a6b2469dc9b9012841e65bbfb947234a8087faa6fdd90384b3babac. Cleco, PDF p. 69. Le 19PTA15Q est la version pistolet à sortie directe de 5,1–14,7 Nm et 260 tr/min. Le 19PTA09Q donne 1,7–8,9 Nm et 470 tr/min. Le 19TTA15Q partage le réglage de couple avec une autre sortie. La cadence, le couple et la sortie guident le choix. Débit publié : 310 L/min, consommation généralement annoncée. La note des performances indique 6,2 bar à l’entrée de l’outil. La colonne de consommation ne qualifie pas le régime permettant de dimensionner le débit. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
 		}
 	],
 	"fieldSources": {
@@ -115,6 +134,9 @@ const product: ToolProfileInput = {
 		],
 		"airflowLpm": [
 			"cleco-19pta15q-20260926"
+		],
+		"airflowBasis": [
+			"review-december3-2026-cleco-19pta15q"
 		]
 	},
 	"notes": [
@@ -124,7 +146,8 @@ const product: ToolProfileInput = {
 		"min": 310,
 		"typical": 310,
 		"max": 310
-	}
+	},
+	"airflowBasis": "unqualified"
 };
 
 export default product;

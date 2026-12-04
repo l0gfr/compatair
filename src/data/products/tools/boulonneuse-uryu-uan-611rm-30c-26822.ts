@@ -9,18 +9,10 @@ const product: ToolProfileInput = {
 	"brand": "URYU",
 	"model": "UAN-611RM-30C",
 	"mpn": "26822",
-	"demandModel": "fixed-flow",
+	"demandModel": "variable-volume",
 	"workingPressureBar": {
-		"min": 6,
-		"typical": 6,
-		"max": 6
+		"typical": 6
 	},
-	"airflowLpm": {
-		"min": 600,
-		"typical": 600,
-		"max": 600
-	},
-	"airflowBasis": "average",
 	"confidence": "B",
 	"image": {
 		"src": "/images/products/boulonneuse-uryu-uan-611rm-30c-26822.webp",
@@ -37,14 +29,15 @@ const product: ToolProfileInput = {
 		}
 	},
 	"editorial": {
-		"overview": "URYU UAN-611RM-30C, code 26822. Le tableau publie une consommation moyenne de 0,6 m³/min, soit 600 L/min. Pression de référence retenue : 6 bar.",
+		"overview": "Le code 26822 du UAN-611RM-30C indique 270 tr/min et une plage indicative de 13 à 25 Nm. Le 40C code 26832 affiche 400 tr/min et 10 à 18 Nm pour la même longueur de 409 mm. La vitesse et le couple séparent deux références d’encombrement égal.",
 		"verifiedFacts": [
 			"Référence complète imprimée : 26822, page PDF 1.",
-			"Consommation moyenne publiée : 600 L/min après conversion de l’unité originale.",
-			"SPECIFICATIONS                                        Recommended Air Pressure : 0.6MPa (85psi)\nSPECIFICATIONS                                        Recommended Air Pressure : 0.6MPa (85psi)"
+			"SPECIFICATIONS                                        Recommended Air Pressure : 0.6MPa (85psi)\nSPECIFICATIONS                                        Recommended Air Pressure : 0.6MPa (85psi)",
+			"Consommation annoncée dans la documentation : 0,60 m³/min en moyenne.",
+			"Pression d’alimentation recommandée : 0,6 MPa."
 		],
 		"limitations": [
-			"Une moyenne ne permet pas de conclure sur le débit continu ou la pointe : le moteur conserve insufficient_data tant que le régime de consommation n’est pas documenté.",
+			"Le document ne rattache pas le débit à une pression de mesure appariée.",
 			"La disponibilité actuelle, les accessoires inclus et les conditions de sécurité doivent être confirmés sur la notice de cette référence."
 		]
 	},
@@ -72,9 +65,16 @@ const product: ToolProfileInput = {
 		},
 		{
 			"label": "Pression recommandée dans le tableau",
-			"value": "0.6 MPa",
+			"value": "Pression d’alimentation recommandée : 0,6 MPa.",
 			"evidenceIds": [
 				"documented-20260930-uryu-p37"
+			]
+		},
+		{
+			"label": "Débit documentaire et conditions",
+			"value": "0,60 m³/min en moyenne. Le document ne rattache pas le débit à une pression de mesure appariée.",
+			"evidenceIds": [
+				"review-december3-2026-boulonneuse-uryu-uan-611rm-30c-26822"
 			]
 		}
 	],
@@ -88,26 +88,31 @@ const product: ToolProfileInput = {
 			"retrievedAt": "2026-09-30",
 			"confidence": "B",
 			"notes": "Document constructeur consulté le 2026-09-30. SHA-256 89b37c84865085c98aa0bfaa6639cfbe9e7634d09c3657d12e05e9a8cef17a7b. La transcription et les pages PDF sont versionnées dans le lot documentaire. Le lieu d’hébergement ne constitue pas une validation indépendante."
+		},
+		{
+			"id": "review-december3-2026-boulonneuse-uryu-uan-611rm-30c-26822",
+			"sourceUrl": "https://www.uryu.co.jp/wordpress/wp-content/themes/uryu-new/assets/pdf/product/en/2020/P37.pdf",
+			"sourceLabel": "URYU UAN-611RM-30C, document relu le 3 décembre 2026",
+			"sourceType": "manual",
+			"sourceRole": "primary",
+			"retrievedAt": "2026-12-03",
+			"confidence": "B",
+			"notes": "SHA-256 du corps complet 89b37c84865085c98aa0bfaa6639cfbe9e7634d09c3657d12e05e9a8cef17a7b. URYU, PDF p. 1. Le code 26822 du UAN-611RM-30C indique 270 tr/min et une plage indicative de 13 à 25 Nm. Le 40C code 26832 affiche 400 tr/min et 10 à 18 Nm pour la même longueur de 409 mm. La vitesse et le couple séparent deux références d’encombrement égal. Débit publié : 0,60 m³/min en moyenne. Pression d’alimentation recommandée : 0,6 MPa. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
 		}
 	],
 	"fieldSources": {
 		"mpn": [
 			"documented-20260930-uryu-p37"
 		],
-		"airflowLpm": [
-			"documented-20260930-uryu-p37"
-		],
 		"workingPressureBar": [
-			"documented-20260930-uryu-p37"
-		],
-		"airflowBasis": [
 			"documented-20260930-uryu-p37"
 		]
 	},
 	"notes": [
 		"consommation moyenne ; aucune conversion en consommation en charge n’est effectuée.",
 		"Pression publiée en MPa : 0.6."
-	]
+	],
+	"demandExplanation": "Le document ne rattache pas le débit à une pression de mesure appariée."
 };
 
 export default product;

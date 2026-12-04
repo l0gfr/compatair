@@ -11,7 +11,7 @@ const product: ToolProfileInput = {
   "mpn": "T-7702",
   "demandModel": "variable-volume",
   "workingPressureBar": {},
-  "demandExplanation": "La fiche distingue Average Air Cons. et Air Cons. @ Load, mais l’unité et la pression de mesure ne sont pas explicites. Le plafond 90 PSI ne devient pas un point de mesure.",
+  "demandExplanation": "La fiche donne 5 cfm en charge et un plafond de service de 90 psi. La pression de mesure du débit reste inconnue.",
   "confidence": "B",
   "image": {
     "src": "/images/products/scie-taylor-pneumatic-t-7702-reciprocating-mini-saw-t-7702.svg",
@@ -29,20 +29,14 @@ const product: ToolProfileInput = {
     }
   },
   "editorial": {
-    "overview": "Taylor Pneumatic T-7702 Reciprocating Mini Saw (réf. T-7702). La fiche distingue Average Air Cons. et Air Cons. @ Load, mais l’unité et la pression de mesure ne sont pas explicites. Le plafond 90 PSI ne devient pas un point de mesure.",
+    "overview": "La mini-scie T-7702 a une course de 1/4 pouce et 10 000 courses/min. Sa table indique 5 cfm en charge. La T-9702 partage le débit de tableau mais a une course de 7/16 pouce et une cadence annoncée de 5 000. La course et l’encombrement orientent le choix de travail.",
     "verifiedFacts": [
-      "Strokes per Min. : 10,000.",
-      "Stroke Length : 1/4\".",
-      "CFM @ Load : 5.",
-      "Weight : 1-3/8 lbs..",
-      "Length : 7-1/8\".",
-      "Air Pressure : 90 PSI MAX."
+      "La mini-scie T-7702 a une course de 1/4 pouce et 10 000 courses/min. Sa table indique 5 cfm en charge.",
+      "La T-9702 partage le débit de tableau mais a une course de 7/16 pouce et une cadence annoncée de 5 000. La course et l’encombrement orientent le choix de travail.",
+      "La fiche donne 5 cfm en charge et un plafond de service de 90 psi. La pression de mesure du débit reste inconnue."
     ],
     "limitations": [
-      "La fiche distingue Average Air Cons. et Air Cons. @ Load, mais l’unité et la pression de mesure ne sont pas explicites. Le plafond 90 PSI ne devient pas un point de mesure.",
-      "Les colonnes Average Air Cons. et Air Cons. @ Load sont distinguées dans la fiche, mais l’unité et le point de pression de mesure ne sont pas explicités.",
-      "Air Pressure 90 PSI Max est un plafond de service ; il ne devient pas une pression de mesure par déduction.",
-      "Aucun essai physique ni disponibilité commerciale actuelle n’est revendiqué."
+      "La documentation ne suffit pas à dimensionner le débit à la pression de l’outil."
     ]
   },
   "specifications": [
@@ -89,10 +83,10 @@ const product: ToolProfileInput = {
       ]
     },
     {
-      "label": "Pression dans la source",
-      "value": "Pression associée à la consommation non indiquée.",
+      "label": "Conditions de consommation",
+      "value": "La fiche donne 5 cfm en charge et un plafond de service de 90 psi. La pression de mesure du débit reste inconnue.",
       "evidenceIds": [
-        "october4-tools-taylor-product-103-p1"
+        "review-december3-2026-scie-taylor-pneumatic-t-7702-reciprocating-mini-saw-t-7702"
       ]
     }
   ],
@@ -106,6 +100,16 @@ const product: ToolProfileInput = {
       "retrievedAt": "2026-10-04",
       "confidence": "B",
       "notes": "Déclaration fabricant, réponse primaire SHA-256 88907746081264ddf318e8903524f050cc82e14fb446347fe496e1608ac1ff93. Aucun essai physique CompatAir."
+    },
+    {
+      "id": "review-december3-2026-scie-taylor-pneumatic-t-7702-reciprocating-mini-saw-t-7702",
+      "sourceUrl": "https://taylorpneumatic.com/products/t-7702-reciprocating-mini-saw",
+      "sourceLabel": "Taylor Pneumatic T-7702 Reciprocating Mini Saw, document relu le 3 décembre 2026",
+      "sourceType": "manufacturer",
+      "sourceRole": "primary",
+      "retrievedAt": "2026-12-03",
+      "confidence": "B",
+      "notes": "SHA-256 du corps complet f5c55510be5b51789327b1d8a229400b831527b06995b711110539e3e1fb79b7. Fiches constructeur Taylor Pneumatic de la référence et de sa voisine. La mini-scie T-7702 a une course de 1/4 pouce et 10 000 courses/min. Sa table indique 5 cfm en charge. La T-9702 partage le débit de tableau mais a une course de 7/16 pouce et une cadence annoncée de 5 000. La course et l’encombrement orientent le choix de travail. La fiche donne 5 cfm en charge et un plafond de service de 90 psi. La pression de mesure du débit reste inconnue."
     }
   ],
   "fieldSources": {
@@ -116,11 +120,11 @@ const product: ToolProfileInput = {
       "october4-tools-taylor-product-103-p1"
     ],
     "demandExplanation": [
-      "october4-tools-taylor-product-103-p1"
+      "review-december3-2026-scie-taylor-pneumatic-t-7702-reciprocating-mini-saw-t-7702"
     ]
   },
   "notes": [
-    "La fiche distingue Average Air Cons. et Air Cons. @ Load, mais l’unité et la pression de mesure ne sont pas explicites. Le plafond 90 PSI ne devient pas un point de mesure."
+    "La fiche donne 5 cfm en charge et un plafond de service de 90 psi. La pression de mesure du débit reste inconnue."
   ]
 };
 

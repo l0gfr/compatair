@@ -1,3 +1,4 @@
+import { beforeDecember3ReserveReview } from '../../tests/fixtures/catalog-before-2026-12-03.mjs';
 import { reviewedDesoutterSource } from './desoutter-source-repair-fixture.mjs';
 import {readFileSync} from 'node:fs';
 import {describe,it,expect} from 'vitest';
@@ -17,8 +18,8 @@ describe('reviewed documentary expansion D',()=>{
   expect(batch.tools.filter(x=>x.brand==='Fuji').every(x=>x.evidence.every(e=>e.retrievedAt==='2026-09-25'))).toBe(true);
  });
  it('reconstructs the exact imported records from the versioned source transcriptions',()=>{
-  for(const p of batch.compressors)expect(compressors.find(x=>x.id===p.id),p.id).toEqual(compressorSchema.parse(p));
-  for(const p of batch.tools)expect(tools.find(x=>x.id===p.id),p.id).toEqual(toolProfileSchema.parse({...reviewedDesoutterSource(p),category:toolCategoryLabel(p.categoryId)}));
+  for(const p of batch.compressors)expect(beforeDecember3ReserveReview(compressors.find(x=>x.id===p.id)),p.id).toEqual(compressorSchema.parse(p));
+  for(const p of batch.tools)expect(beforeDecember3ReserveReview(tools.find(x=>x.id===p.id)),p.id).toEqual(toolProfileSchema.parse({...reviewedDesoutterSource(p),category:toolCategoryLabel(p.categoryId)}));
  });
  it('keeps measurement pressure apart from operating range, cooling variants and VSD minima',()=>{
   expect(batch.compressors.find(x=>x.mpn==='300001').fadCurve).toEqual([{pressureBar:10,litersPerMinute:270}]);

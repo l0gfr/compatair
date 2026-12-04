@@ -16,12 +16,7 @@ const product: CompressorInput = {
 	},
 	"tankLiters": 387,
 	"maxPressureBar": 14,
-	"fadCurve": [
-		{
-			"pressureBar": 14,
-			"litersPerMinute": 1050
-		}
-	],
+	"fadCurve": [],
 	"intakeFlowLpm": 1545,
 	"powerKw": 11,
 	"oilType": "oil-free",
@@ -56,10 +51,10 @@ const product: CompressorInput = {
 			]
 		},
 		{
-			"label": "Air livré à 14 bar",
-			"value": "1 050 L/min",
+			"label": "FAD documentaire hors calcul",
+			"value": "1 050 L/min, pression d’essai non indiquée.",
 			"evidenceIds": [
-				"october4-lupamat-current-catalog-p22"
+				"review-december3-2026-lupamat-lpyi-110-14-kd"
 			]
 		},
 		{
@@ -78,17 +73,14 @@ const product: CompressorInput = {
 		}
 	],
 	"editorial": {
-		"overview": "Lupamat LPYI 110/14 KD. 1 050 L/min déclarés à 14 bar. Receiver Mounted Cabinet Type.",
+		"overview": "La variante KD combine caisson et cuve de 387 L dans la rubrique Receiver Mounted Cabinet Type. Les modèles K, KD et D de 11 kW à 14 bar se distinguent par leur montage. Le D utilise une cuve de 387 L avec une autre implantation.",
 		"verifiedFacts": [
-			"Configuration de pression documentée : 14 bar.",
-			"Cuve de stockage documentée : 387 L.",
-			"FAD sous pression identifié séparément des valeurs d’aspiration : 1 050 L/min déclarés à 14 bar."
+			"La variante KD combine caisson et cuve de 387 L dans la rubrique Receiver Mounted Cabinet Type.",
+			"Les modèles K, KD et D de 11 kW à 14 bar se distinguent par leur montage. Le D utilise une cuve de 387 L avec une autre implantation.",
+			"La table sépare 1 545 L/min de déplacement et 1 050 L/min de FAD. Elle donne 14 bar comme pression maximale."
 		],
 		"limitations": [
-			"Le FAD est déclaré dans le tableau à côté de la pression de fonctionnement. Aucune norme ISO ni méthode d’essai supplémentaire n’est ajoutée.",
-			"Une seule version de pression par puissance et montage est retenue.",
-			"Aucune interpolation de FAD, aucun essai physique CompatAir ; disponibilité et raccordement local à confirmer.",
-			"Cycle de service non documenté : une compatibilité continue ne peut pas être conclue à partir de ce seul profil."
+			"La table n’indique pas de pression d’essai pour le FAD de 1 050 L/min. Le taux de marche du groupe reste indéterminé."
 		]
 	},
 	"evidence": [
@@ -101,6 +93,16 @@ const product: CompressorInput = {
 			"retrievedAt": "2026-10-04",
 			"confidence": "B",
 			"notes": "SHA-256 3330cc258da3e7cf4f293c5af0da2ae3ced11d881237b550687f50e1f01fd978 de la réponse HTTP originale. Données constructeur ; aucun essai physique CompatAir."
+		},
+		{
+			"id": "review-december3-2026-lupamat-lpyi-110-14-kd",
+			"sourceUrl": "https://lupamat.com/pdf/Lupamat-EN-Katalog.pdf#page=22",
+			"sourceLabel": "Lupamat LPYI 110/14 KD, document relu le 3 décembre 2026",
+			"sourceType": "manual",
+			"sourceRole": "primary",
+			"retrievedAt": "2026-12-03",
+			"confidence": "B",
+			"notes": "SHA-256 du corps complet 3330cc258da3e7cf4f293c5af0da2ae3ced11d881237b550687f50e1f01fd978. Catalogue Lupamat, page PDF 22, tableau de droite. La variante KD combine caisson et cuve de 387 L dans la rubrique Receiver Mounted Cabinet Type. Les modèles K, KD et D de 11 kW à 14 bar se distinguent par leur montage. Le D utilise une cuve de 387 L avec une autre implantation. La table sépare 1 545 L/min de déplacement et 1 050 L/min de FAD. Elle donne 14 bar comme pression maximale. La table n’indique pas de pression d’essai pour le FAD de 1 050 L/min. Le taux de marche du groupe reste indéterminé."
 		}
 	],
 	"fieldSources": {
@@ -114,7 +116,7 @@ const product: CompressorInput = {
 			"october4-lupamat-current-catalog-p22"
 		],
 		"fadCurve": [
-			"october4-lupamat-current-catalog-p22"
+			"review-december3-2026-lupamat-lpyi-110-14-kd"
 		],
 		"intakeFlowLpm": [
 			"october4-lupamat-current-catalog-p22"
@@ -127,8 +129,7 @@ const product: CompressorInput = {
 		]
 	},
 	"notes": [
-		"Portée de la source : FAD-pressure-qualified.",
-		"Originaux archivés en privé avec date, HTTP, URL finale, octets et SHA-256 ; seules les pages et cellules nécessaires sont versionnées."
+		"La table n’indique pas de pression d’essai pour le FAD de 1 050 L/min. Le taux de marche du groupe reste indéterminé."
 	]
 };
 

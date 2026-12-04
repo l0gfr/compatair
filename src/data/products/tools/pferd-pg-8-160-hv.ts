@@ -9,11 +9,9 @@ const product: ToolProfileInput = {
 	"categoryId": "meuleuse",
 	"category": "meuleuse",
 	"label": "PFERD PG 8/160 HV",
-	"demandModel": "fixed-flow",
+	"demandModel": "variable-volume",
 	"workingPressureBar": {
-		"min": 6.3,
-		"typical": 6.3,
-		"max": 6.3
+		"typical": 6.3
 	},
 	"confidence": "B",
 	"image": {
@@ -23,34 +21,31 @@ const product: ToolProfileInput = {
 		"sourceLabel": "Carte technique CompatAir, valeurs déclarées par le fabricant ; pas une photographie du produit"
 	},
 	"editorial": {
-		"overview": "PFERD PG 8/160 HV, référence 80107041. Le dimensionnement utilise 850 L/min à 6,3 bar, selon les régimes publiés par le fabricant. Longueur : 184 mm. Pince de serrage Ø comprise [mm] : 6 mm. Poids net de la machine : 0.95 kg.",
+		"overview": "Article PFERD 80107041, 600 W, 16 000 tr/min et pince de 6 mm fournie. La PG 8/100 HV a la même puissance mais tourne à 10 000 tr/min. Vérifier la vitesse admise par l’outil monté.",
 		"verifiedFacts": [
-			"Pression de service publiée sur cette fiche : 6.3 bar. Aucune autre pression de fonctionnement n’est déduite.",
-			"Consommation sous charge : 0.85 m³/min ; à vide : 0.34 m³/min. La valeur la plus élevée est retenue pour le dimensionnement : 850 L/min (m³/min × 1 000).",
-			"Référence fabricant : 80107041.",
-			"Longueur : 184 mm.",
-			"Pince de serrage Ø comprise [mm] : 6 mm.",
-			"Poids net de la machine : 0.95 kg."
+			"Article PFERD 80107041, 600 W, 16 000 tr/min et pince de 6 mm fournie.",
+			"La PG 8/100 HV a la même puissance mais tourne à 10 000 tr/min. Vérifier la vitesse admise par l’outil monté.",
+			"Débits du tableau : 0,85 m³/min sous charge et 0,34 m³/min à vide.",
+			"Pression de service recommandée : 6,3 bar."
 		],
 		"limitations": [
-			"Caractéristiques déclarées par le constructeur ; aucune mesure physique réalisée par CompatAir.",
-			"La présence au catalogue fabricant ne prouve ni le stock d’un distributeur, ni un volume de ventes.",
-			"La valeur la plus élevée à vide ou en charge couvre les deux régimes documentés ; aucune moyenne de cycle n’est substituée à ces valeurs."
+			"La fiche ne donne pas la pression de mesure associée à ces valeurs.",
+			"Les deux valeurs documentent les régimes sans fournir un point de calcul à la pression de service."
 		]
 	},
 	"specifications": [
 		{
 			"label": "Condition de pression",
-			"value": "Pression de service publiée sur cette fiche : 6.3 bar. Aucune autre pression de fonctionnement n’est déduite.",
+			"value": "Pression de service recommandée : 6,3 bar. La fiche ne donne pas la pression de mesure associée à ces valeurs.",
 			"evidenceIds": [
-				"pferd-80107041-20260927"
+				"review-december3-2026-pferd-pg-8-160-hv"
 			]
 		},
 		{
 			"label": "Condition de consommation",
-			"value": "Consommation sous charge : 0.85 m³/min ; à vide : 0.34 m³/min. La valeur la plus élevée est retenue pour le dimensionnement : 850 L/min (m³/min × 1 000).",
+			"value": "0,85 m³/min sous charge et 0,34 m³/min à vide. Pression d’essai absente du tableau.",
 			"evidenceIds": [
-				"pferd-80107041-20260927"
+				"review-december3-2026-pferd-pg-8-160-hv"
 			]
 		},
 		{
@@ -112,6 +107,16 @@ const product: ToolProfileInput = {
 			"retrievedAt": "2026-09-27",
 			"confidence": "A",
 			"notes": "Consommation sous charge : 0.85 m³/min ; à vide : 0.34 m³/min. La valeur la plus élevée est retenue pour le dimensionnement : 850 L/min (m³/min × 1 000)."
+		},
+		{
+			"id": "review-december3-2026-pferd-pg-8-160-hv",
+			"sourceUrl": "https://fr.pferd.com/fr/meuleuse-droite-pneumatique-pg-8160",
+			"sourceLabel": "PFERD PG 8/160 HV, document relu le 3 décembre 2026",
+			"sourceType": "manufacturer",
+			"sourceRole": "primary",
+			"retrievedAt": "2026-12-03",
+			"confidence": "B",
+			"notes": "SHA-256 du corps complet fdf302d1721b2d625706b5fdbcb8b6871b6df59d8afec5fc54af6a64797660a5. Fiches PFERD de la référence et de sa voisine. Article PFERD 80107041, 600 W, 16 000 tr/min et pince de 6 mm fournie. La PG 8/100 HV a la même puissance mais tourne à 10 000 tr/min. Vérifier la vitesse admise par l’outil monté. Débits distincts : 0,85 m³/min sous charge et 0,34 m³/min à vide. Pression de service recommandée : 6,3 bar. La fiche ne donne pas la pression de mesure associée à ces valeurs."
 		}
 	],
 	"fieldSources": {
@@ -119,20 +124,17 @@ const product: ToolProfileInput = {
 			"pferd-80107041-20260927"
 		],
 		"workingPressureBar": [
-			"pferd-80107041-20260927"
+			"review-december3-2026-pferd-pg-8-160-hv"
 		],
-		"airflowLpm": [
-			"pferd-80107041-20260927"
+		"demandExplanation": [
+			"review-december3-2026-pferd-pg-8-160-hv"
 		]
 	},
 	"notes": [
-		"Données déclarées par le fabricant ; aucune mesure physique CompatAir."
+		"La fiche ne donne pas la pression de mesure associée à ces valeurs.",
+		"Caractéristiques déclarées par le fabricant."
 	],
-	"airflowLpm": {
-		"min": 850,
-		"typical": 850,
-		"max": 850
-	}
+	"demandExplanation": "La fiche ne donne pas la pression de mesure associée à ces valeurs."
 };
 
 export default product;

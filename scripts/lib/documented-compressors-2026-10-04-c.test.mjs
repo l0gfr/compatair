@@ -1,3 +1,4 @@
+import { beforeDecember3ReserveReview } from '../../tests/fixtures/catalog-before-2026-12-03.mjs';
 import { beforeReservedNovember3Followup } from './reviewed-catalog-amendments-2026-11-03-reserved.mjs';
 import { beforeReservedNovember15TechnicalFollowup } from './reviewed-catalog-amendments-2026-11-15-technical.mjs';
 import { beforeReservedOctober31Followup } from './reviewed-catalog-amendments-2026-10-31-reserved.mjs';
@@ -24,7 +25,7 @@ describe('documented compressor lot C, original manufacturer data', () => {
   const identities = new Set(old.map(p => identity(`${p.brand} ${p.model}`)));
   expect(new Set(snapshot.compressors.map(p => p.normalizedIdentity)).size).toBe(420);
   for (const row of snapshot.compressors) expect(identities.has(row.normalizedIdentity), row.id).toBe(false);
-  for (const p of batch) { expect(compressorSchema.safeParse(p).success, p.id).toBe(true); expect(rawCompressors.find(r => r.id === p.id), p.id).toEqual(p); }
+  for (const p of batch) { expect(compressorSchema.safeParse(p).success, p.id).toBe(true); expect(beforeDecember3ReserveReview(rawCompressors.find(r => r.id === p.id)), p.id).toEqual(p); }
   expect(identity('OSC 18.5')).toBe(identity('OSC 18,5'));
   expect(identity('OSC 18.5')).not.toBe(identity('OSC 185'));
  });

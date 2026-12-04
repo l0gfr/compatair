@@ -1,3 +1,4 @@
+import { beforeDecember3ReserveReview } from '../../tests/fixtures/catalog-before-2026-12-03.mjs';
 import { readFile } from 'node:fs/promises';
 import { describe, expect, it } from 'vitest';
 import { buildTechnicalExpansion } from './technical-expansion-2026.mjs';
@@ -12,8 +13,8 @@ const batch = buildTechnicalExpansion(c, t);
 describe('reviewed technical expansion of 2000 manufacturer references', () => {
  it('reconstructs the complete batch with unique identities and field evidence', () => {
   expect(batch.compressors).toHaveLength(500); expect(batch.tools).toHaveLength(1500);
-  for (const p of batch.compressors) expect(compressors.find(x => x.id === p.id), p.id).toEqual(compressorSchema.parse(p));
-  for (const p of batch.tools) expect(tools.find(x => x.id === p.id), p.id).toEqual({ ...toolProfileSchema.parse(p), category: toolCategoryLabel(p.categoryId) });
+  for (const p of batch.compressors) expect(beforeDecember3ReserveReview(compressors.find(x => x.id === p.id)), p.id).toEqual(compressorSchema.parse(p));
+  for (const p of batch.tools) expect(beforeDecember3ReserveReview(tools.find(x => x.id === p.id)), p.id).toEqual({ ...toolProfileSchema.parse(p), category: toolCategoryLabel(p.categoryId) });
  });
  it('keeps unqualified flow out of the FAD curve and refuses a conclusive verdict', () => {
   const p = batch.compressors.find(x => x.brand === 'Airpress');

@@ -24,7 +24,6 @@ const product: CompressorInput = {
 			"litersPerMinute": 1560
 		}
 	],
-	"dutyCycle": 1,
 	"oilType": "oil",
 	"powerKw": 11,
 	"weightKg": 357,
@@ -68,16 +67,16 @@ const product: CompressorInput = {
 		}
 	],
 	"editorial": {
-		"overview": "RENNER RSD-PRO 11.0, article 310508. Cuve publiée : 500 L. Cette référence correspond à la version 10 bar ; son débit est 1 560 L/min à cette pression.",
+		"overview": "RENNER, catalogue 2026 p. 26, rang 310508. Groupe RSD-PRO 11,0 avec réservoir 500 L et 1,56 m³/min pour la version 10 bar. Le 310507 documente 1,61 m³/min pour 7,5 bar. Les codes voisins ne fournissent pas d’autres points de la courbe de cette version.",
 		"verifiedFacts": [
 			"Puissance moteur publiée : 11 kW ; poids de cette configuration : 357 kg.",
 			"Débit restitué documenté : 1 560 L/min à 10 bar.",
-			"La documentation de la série prévoit le fonctionnement continu, sous ses conditions d’installation et d’entretien."
+			"Version et conditions de débit identifiées dans la table constructeur."
 		],
 		"limitations": [
+			"Le taux de marche du groupe n’est pas quantifié par le document retenu. Le calcul ne suppose pas de service continu.",
 			"La disponibilité commerciale actuelle n’a pas été confirmée.",
-			"Les débits des autres versions de pression ne sont pas ajoutés à la courbe de cet article.",
-			"Le service continu documenté ne dispense pas du contrôle du refroidissement, du traitement d’air et des pertes du réseau."
+			"Les débits des autres versions de pression ne sont pas ajoutés à la courbe de cet article."
 		]
 	},
 	"evidence": [
@@ -100,6 +99,16 @@ const product: CompressorInput = {
 			"retrievedAt": "2026-09-30",
 			"confidence": "B",
 			"notes": "Document constructeur consulté le 2026-09-30. SHA-256 9c0fb8f947202b1d1f0a04ceef4d26ed8863e8b6cbfe9d1f1451bf603a1f0ae8. La transcription et les pages PDF sont versionnées dans le lot documentaire. Le lieu d’hébergement ne constitue pas une validation indépendante."
+		},
+		{
+			"id": "review-december3-2026-renner-rsd-pro-11-0-310508",
+			"sourceUrl": "https://www.renner-kompressoren.de/fileadmin/DATA/Medien/Newsletter/Deutsch/03_2026/RENNER_-_Produktkatalog_-_2026_-_DE_3.pdf",
+			"sourceLabel": "RENNER RSD-PRO 11.0, document relu le 3 décembre 2026",
+			"sourceType": "manual",
+			"sourceRole": "primary",
+			"retrievedAt": "2026-12-03",
+			"confidence": "B",
+			"notes": "SHA-256 du corps complet 35bd2421c2cc333bc6a0d6cd20c09bbf6b3c2af621021cb6cd2a254d23e74f8a. RENNER, catalogue 2026 p. 26, rang 310508. Groupe RSD-PRO 11,0 avec réservoir 500 L et 1,56 m³/min pour la version 10 bar. Le 310507 documente 1,61 m³/min pour 7,5 bar. Les codes voisins ne fournissent pas d’autres points de la courbe de cette version. Le taux de marche du groupe n’est pas quantifié par le document retenu. Le calcul ne suppose pas de service continu."
 		}
 	],
 	"fieldSources": {
@@ -123,9 +132,6 @@ const product: CompressorInput = {
 		],
 		"weightKg": [
 			"documented-20260930-renner-2026"
-		],
-		"dutyCycle": [
-			"documented-20260930-renner-belt-hbg"
 		]
 	},
 	"notes": [

@@ -1,3 +1,4 @@
+import { beforeDecember3ReserveReview } from '../../tests/fixtures/catalog-before-2026-12-03.mjs';
 import { beforeReservedNovember6Followup } from './reviewed-catalog-amendments-2026-11-06-followup.mjs';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -31,7 +32,7 @@ describe('documented expansion, October 1', () => {
   }
  });
  it('keeps the published catalog identical to the reviewed import, including missing fields', () => {
-  const actual = new Map([...publishedCompressors, ...publishedTools].map(p => [p.id, p]));
+  const actual = new Map([...publishedCompressors, ...publishedTools].map(beforeDecember3ReserveReview).map(p => [p.id, p]));
   for (const p of batch.compressors) assert.deepStrictEqual(actual.get(p.id), compressorSchema.parse(p), p.id);
   for (const p of batch.tools) assert.deepStrictEqual(actual.get(p.id), { ...toolProfileSchema.parse(p), category: toolCategoryLabel(p.categoryId) }, p.id);
  });

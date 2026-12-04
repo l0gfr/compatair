@@ -9,18 +9,10 @@ const product: ToolProfileInput = {
 	"brand": "Sumake",
 	"model": "ST-55883",
 	"mpn": "ST-55883",
-	"demandModel": "fixed-flow",
+	"demandModel": "variable-volume",
 	"workingPressureBar": {
-		"min": 6.2,
-		"typical": 6.2,
-		"max": 6.2
+		"typical": 6.2
 	},
-	"airflowLpm": {
-		"min": 708,
-		"typical": 708,
-		"max": 708
-	},
-	"airflowBasis": "unqualified",
 	"confidence": "B",
 	"image": {
 		"src": "/images/products/cle-a-chocs-sumake-st-55883.webp",
@@ -39,15 +31,15 @@ const product: ToolProfileInput = {
 		}
 	},
 	"editorial": {
-		"overview": "Sumake ST-55883. Consommation publiée, régime non précisé : 708 L/min à 6,2 bar. Consommation dans les unités du tableau : 708 L/min ; 25 cfm. Configuration complète publiée : ST-55883.",
+		"overview": "Le ST-55883 a un carré de 1 pouce dans la configuration standard. Le ST-55883-8 ajoute une enclume allongée de 8 pouces et le ST-55886 passe au carré de 1½ pouce. Choisir la référence en fonction du dégagement et des douilles.",
 		"verifiedFacts": [
 			"Désignation et configuration documentées à la page PDF 7.",
-			"Consommation dans les unités du tableau : 708 L/min ; 25 cfm.",
 			"Configuration complète publiée : ST-55883.",
-			"Régime de consommation : Non précisé par le tableau ; aucun équivalent en charge ou maximal calculé."
+			"Consommation annoncée dans la documentation : 708 L/min et 25 cfm, régime non indiqué.",
+			"Pression d’alimentation recommandée dans le catalogue : 6,2 bar."
 		],
 		"limitations": [
-			"Le régime de consommation n’est pas indiqué. Aucun débit maximal ou en charge n’est inventé ; le verdict reste insufficient_data.",
+			"Le document ne rattache pas le débit à une pression de mesure appariée.",
 			"Caractéristiques déclarées par le fabricant. Aucun essai physique réalisé par CompatAir.",
 			"La disponibilité locale, les raccords, les accessoires et la notice de sécurité de la référence livrée restent à vérifier."
 		]
@@ -87,6 +79,13 @@ const product: ToolProfileInput = {
 			"evidenceIds": [
 				"documented-d-sumake-na-2024-p7"
 			]
+		},
+		{
+			"label": "Débit documentaire et conditions",
+			"value": "708 L/min et 25 cfm, régime non indiqué. Le document ne rattache pas le débit à une pression de mesure appariée.",
+			"evidenceIds": [
+				"review-december3-2026-cle-a-chocs-sumake-st-55883"
+			]
 		}
 	],
 	"evidence": [
@@ -99,6 +98,16 @@ const product: ToolProfileInput = {
 			"retrievedAt": "2026-09-30",
 			"confidence": "B",
 			"notes": "SHA-256 9ad8de928d1401a57c1094677b32441ea89915e2248ef4e7950148ac1d955299. Transcription, unités originales et périmètre conservés dans le lot documentaire. Aucun essai physique réalisé."
+		},
+		{
+			"id": "review-december3-2026-cle-a-chocs-sumake-st-55883",
+			"sourceUrl": "https://sumakenorthamerica.com/wp-content/uploads/2024/06/2024-Pneumatic-Tools-Catalog.pdf#page=7",
+			"sourceLabel": "Sumake ST-55883, document relu le 3 décembre 2026",
+			"sourceType": "manual",
+			"sourceRole": "primary",
+			"retrievedAt": "2026-12-03",
+			"confidence": "B",
+			"notes": "SHA-256 du corps complet 9ad8de928d1401a57c1094677b32441ea89915e2248ef4e7950148ac1d955299. Sumake, PDF p. 7. Le ST-55883 a un carré de 1 pouce dans la configuration standard. Le ST-55883-8 ajoute une enclume allongée de 8 pouces et le ST-55886 passe au carré de 1½ pouce. Choisir la référence en fonction du dégagement et des douilles. Débit publié : 708 L/min et 25 cfm, régime non indiqué. Pression d’alimentation recommandée dans le catalogue : 6,2 bar. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
 		}
 	],
 	"fieldSources": {
@@ -107,17 +116,10 @@ const product: ToolProfileInput = {
 		],
 		"workingPressureBar": [
 			"documented-d-sumake-na-2024-p7"
-		],
-		"airflowLpm": [
-			"documented-d-sumake-na-2024-p7"
-		],
-		"airflowBasis": [
-			"documented-d-sumake-na-2024-p7"
 		]
 	},
-	"notes": [
-		"Consommation publiée, régime non précisé : 708 L/min à 6,2 bar."
-	]
+	"notes": [],
+	"demandExplanation": "Le document ne rattache pas le débit à une pression de mesure appariée."
 };
 
 export default product;

@@ -1,3 +1,4 @@
+import { beforeDecember3ReserveReview } from '../../tests/fixtures/catalog-before-2026-12-03.mjs';
 import { beforeReservedNovember6Followup } from './reviewed-catalog-amendments-2026-11-06-followup.mjs';
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
@@ -86,8 +87,8 @@ describe('November3 reserved candidate factual followup', () => {
   }
  });
  it('explains the exact current scope delta without rewriting historical totals', () => {
-  const previous = createCatalogScope(compressors.map(beforeReservedNovember3Followup), tools.map(beforeReservedNovember3Followup));
-  const current = createCatalogScope(compressors.map(beforeReservedNovember6Followup), tools.map(beforeReservedNovember6Followup));
+  const previous = createCatalogScope(compressors.map(beforeDecember3ReserveReview).map(beforeReservedNovember3Followup), tools.map(beforeDecember3ReserveReview).map(beforeReservedNovember3Followup));
+  const current = createCatalogScope(compressors.map(beforeDecember3ReserveReview).map(beforeReservedNovember6Followup), tools.map(beforeDecember3ReserveReview).map(beforeReservedNovember6Followup));
   expect(previous.fixed_flow_tool_count).toBe(8869); expect(previous.fixed_verdict_count).toBe(45755171); expect(previous.parametric_combination_count).toBe(57873662);
   expect(current.fixed_flow_tool_count).toBe(8846); expect(current.fixed_verdict_count).toBe(45636514); expect(current.parametric_combination_count).toBe(57992319);
   expect(previous.fixed_flow_tool_count - current.fixed_flow_tool_count).toBe(23);

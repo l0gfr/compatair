@@ -9,18 +9,10 @@ const product: ToolProfileInput = {
 	"brand": "URYU",
 	"model": "BRH-5UD",
 	"mpn": "70952",
-	"demandModel": "fixed-flow",
+	"demandModel": "variable-volume",
 	"workingPressureBar": {
-		"min": 6,
-		"typical": 6,
-		"max": 6
+		"typical": 6
 	},
-	"airflowLpm": {
-		"min": 370,
-		"typical": 370,
-		"max": 370
-	},
-	"airflowBasis": "average",
 	"confidence": "B",
 	"image": {
 		"src": "/images/products/marteau-a-river-uryu-brh-5ud-70952.webp",
@@ -37,14 +29,15 @@ const product: ToolProfileInput = {
 		}
 	},
 	"editorial": {
-		"overview": "URYU BRH-5UD, code 70952. Le tableau publie une consommation moyenne de 0,37 m³/min, soit 370 L/min. Pression de référence retenue : 6 bar.",
+		"overview": "Le 70952 appartient à la colonne H du BRH-5UD, frappe à 1 800 coups/min et mesure 211 mm. Le 70892 est le BRH-1UD H à 2 800 coups/min et 143 mm. Vérifier la variante H et l’accès en bout de pièce.",
 		"verifiedFacts": [
 			"Référence complète imprimée : 70952, page PDF 1.",
-			"Consommation moyenne publiée : 370 L/min après conversion de l’unité originale.",
-			"SPECIFICATIONS                                       Recommended Air Pressure : 0.6MPa (85psi)\nSPECIFICATIONS                                       Recommended Air Pressure : 0.6MPa (85psi)"
+			"SPECIFICATIONS                                       Recommended Air Pressure : 0.6MPa (85psi)\nSPECIFICATIONS                                       Recommended Air Pressure : 0.6MPa (85psi)",
+			"Consommation annoncée dans la documentation : 0,37 m³/min en moyenne.",
+			"Pression d’alimentation recommandée : 0,6 MPa."
 		],
 		"limitations": [
-			"Une moyenne ne permet pas de conclure sur le débit continu ou la pointe : le moteur conserve insufficient_data tant que le régime de consommation n’est pas documenté.",
+			"Le document ne rattache pas le débit à une pression de mesure appariée.",
 			"La disponibilité actuelle, les accessoires inclus et les conditions de sécurité doivent être confirmés sur la notice de cette référence."
 		]
 	},
@@ -72,9 +65,16 @@ const product: ToolProfileInput = {
 		},
 		{
 			"label": "Pression recommandée dans le tableau",
-			"value": "0.6 MPa",
+			"value": "Pression d’alimentation recommandée : 0,6 MPa.",
 			"evidenceIds": [
 				"documented-20260930-uryu-p70-71"
+			]
+		},
+		{
+			"label": "Débit documentaire et conditions",
+			"value": "0,37 m³/min en moyenne. Le document ne rattache pas le débit à une pression de mesure appariée.",
+			"evidenceIds": [
+				"review-december3-2026-marteau-a-river-uryu-brh-5ud-70952"
 			]
 		}
 	],
@@ -88,26 +88,31 @@ const product: ToolProfileInput = {
 			"retrievedAt": "2026-09-30",
 			"confidence": "B",
 			"notes": "Document constructeur consulté le 2026-09-30. SHA-256 51a1fe7622e1fe09d10ce44fc0fdbe4bc87c11f14d72836a26e18c2a733d7884. La transcription et les pages PDF sont versionnées dans le lot documentaire. Le lieu d’hébergement ne constitue pas une validation indépendante."
+		},
+		{
+			"id": "review-december3-2026-marteau-a-river-uryu-brh-5ud-70952",
+			"sourceUrl": "https://www.uryu.co.jp/wordpress/wp-content/themes/uryu-new/assets/pdf/product/en/2020/P70_71.pdf",
+			"sourceLabel": "URYU BRH-5UD, document relu le 3 décembre 2026",
+			"sourceType": "manual",
+			"sourceRole": "primary",
+			"retrievedAt": "2026-12-03",
+			"confidence": "B",
+			"notes": "SHA-256 du corps complet 51a1fe7622e1fe09d10ce44fc0fdbe4bc87c11f14d72836a26e18c2a733d7884. URYU, PDF p. 1. Le 70952 appartient à la colonne H du BRH-5UD, frappe à 1 800 coups/min et mesure 211 mm. Le 70892 est le BRH-1UD H à 2 800 coups/min et 143 mm. Vérifier la variante H et l’accès en bout de pièce. Débit publié : 0,37 m³/min en moyenne. Pression d’alimentation recommandée : 0,6 MPa. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
 		}
 	],
 	"fieldSources": {
 		"mpn": [
 			"documented-20260930-uryu-p70-71"
 		],
-		"airflowLpm": [
-			"documented-20260930-uryu-p70-71"
-		],
 		"workingPressureBar": [
-			"documented-20260930-uryu-p70-71"
-		],
-		"airflowBasis": [
 			"documented-20260930-uryu-p70-71"
 		]
 	},
 	"notes": [
 		"consommation moyenne ; aucune conversion en consommation en charge n’est effectuée.",
 		"Pression publiée en MPa : 0.6."
-	]
+	],
+	"demandExplanation": "Le document ne rattache pas le débit à une pression de mesure appariée."
 };
 
 export default product;

@@ -9,12 +9,8 @@ const product: ToolProfileInput = {
 	"categoryId": "ponceuse-orbitale",
 	"category": "ponceuse-orbitale",
 	"label": "Mirka ROS 525CV",
-	"demandModel": "fixed-flow",
-	"workingPressureBar": {
-		"min": 6.2,
-		"typical": 6.2,
-		"max": 6.2
-	},
+	"demandModel": "variable-volume",
+	"workingPressureBar": {},
 	"confidence": "B",
 	"image": {
 		"src": "/images/products/mirka-ros-525cv.webp",
@@ -23,16 +19,17 @@ const product: ToolProfileInput = {
 		"sourceLabel": "Carte technique CompatAir, valeurs déclarées par le fabricant ; pas une photographie du produit"
 	},
 	"editorial": {
-		"overview": "Mirka ROS 525CV, référence 8992725111. Consommation publiée : 481 L/min. Valeur SI du fabricant, sans conversion depuis une unité arrondie. Pression de travail publiée : 6,2 bar. Aucun intervalle de fonctionnement supplémentaire n’est extrapolé. Puissance publiée : 209 W. Vitesse de rotation : 12000 tr/min.",
+		"overview": "Le Mirka ROS 525CV, code 8992725111, possède un plateau centralisé de 125 mm et une orbite de 2,5 mm. Le ROS 550CV conserve 125 mm et passe à 5 mm d’orbite. L’orbite guide le choix de finition entre deux plateaux de même diamètre.",
 		"verifiedFacts": [
-			"Pression de travail publiée : 6,2 bar. Aucun intervalle de fonctionnement supplémentaire n’est extrapolé.",
-			"Consommation publiée : 481 L/min. Valeur SI du fabricant, sans conversion depuis une unité arrondie.",
 			"Référence fabricant : 8992725111.",
 			"Puissance publiée : 209 W.",
 			"Vitesse de rotation : 12000 tr/min.",
-			"Diamètre de plateau publié : 125 mm."
+			"Diamètre de plateau publié : 125 mm.",
+			"Consommation annoncée dans la documentation : 481 L/min publiés sans pression de mesure associée.",
+			"La pression d’essai du débit reste à confirmer."
 		],
 		"limitations": [
+			"Le document ne rattache pas le débit à une pression de mesure appariée.",
 			"Le besoin réel dépend de la charge, du cycle et des pertes de pression dans le flexible. Aucune mesure physique CompatAir.",
 			"Catalogue 2022/2023 : vérifier la disponibilité actuelle et la référence de plateau avant commande."
 		]
@@ -40,16 +37,16 @@ const product: ToolProfileInput = {
 	"specifications": [
 		{
 			"label": "Condition de pression",
-			"value": "Pression de travail publiée : 6,2 bar. Aucun intervalle de fonctionnement supplémentaire n’est extrapolé.",
+			"value": "La pression d’essai du débit reste à confirmer.",
 			"evidenceIds": [
 				"mirka-8992725111-20260927"
 			]
 		},
 		{
 			"label": "Condition de consommation",
-			"value": "Consommation publiée : 481 L/min. Valeur SI du fabricant, sans conversion depuis une unité arrondie.",
+			"value": "481 L/min publiés sans pression de mesure associée. Le document ne rattache pas le débit à une pression de mesure appariée.",
 			"evidenceIds": [
-				"mirka-8992725111-20260927"
+				"review-december3-2026-mirka-ros-525cv"
 			]
 		},
 		{
@@ -86,6 +83,13 @@ const product: ToolProfileInput = {
 			"evidenceIds": [
 				"mirka-8992725111-20260927"
 			]
+		},
+		{
+			"label": "Débit documentaire et conditions",
+			"value": "481 L/min publiés sans pression de mesure associée. Le document ne rattache pas le débit à une pression de mesure appariée.",
+			"evidenceIds": [
+				"review-december3-2026-mirka-ros-525cv"
+			]
 		}
 	],
 	"evidence": [
@@ -97,6 +101,16 @@ const product: ToolProfileInput = {
 			"retrievedAt": "2026-09-27",
 			"confidence": "A",
 			"notes": "Consommation publiée : 481 L/min. Valeur SI du fabricant, sans conversion depuis une unité arrondie."
+		},
+		{
+			"id": "review-december3-2026-mirka-ros-525cv",
+			"sourceUrl": "https://cms.mirka.com/globalassets/msc/pdf/mirka-product-catalog-2022-low-res.pdf#page=110",
+			"sourceLabel": "Mirka ROS 525CV, document relu le 3 décembre 2026",
+			"sourceType": "manual",
+			"sourceRole": "primary",
+			"retrievedAt": "2026-12-03",
+			"confidence": "B",
+			"notes": "SHA-256 du corps complet 2ced0651411b4d8c2cd50ec1e250c15d9fda73d452ffd72b2a9cbe8910647fc2. Mirka, PDF p. 110. Le Mirka ROS 525CV, code 8992725111, possède un plateau centralisé de 125 mm et une orbite de 2,5 mm. Le ROS 550CV conserve 125 mm et passe à 5 mm d’orbite. L’orbite guide le choix de finition entre deux plateaux de même diamètre. Débit publié : 481 L/min publiés sans pression de mesure associée. La pression d’essai du débit reste à confirmer. Le document ne rattache pas le débit à une pression de mesure appariée. La donnée publiée reste documentaire et le moteur renvoie insufficient_data faute de conditions de mesure suffisantes."
 		}
 	],
 	"fieldSources": {
@@ -104,20 +118,13 @@ const product: ToolProfileInput = {
 			"mirka-8992725111-20260927"
 		],
 		"workingPressureBar": [
-			"mirka-8992725111-20260927"
-		],
-		"airflowLpm": [
-			"mirka-8992725111-20260927"
+			"review-december3-2026-mirka-ros-525cv"
 		]
 	},
 	"notes": [
 		"Données déclarées par le fabricant ; aucune mesure physique CompatAir."
 	],
-	"airflowLpm": {
-		"min": 481,
-		"typical": 481,
-		"max": 481
-	}
+	"demandExplanation": "Le document ne rattache pas le débit à une pression de mesure appariée."
 };
 
 export default product;

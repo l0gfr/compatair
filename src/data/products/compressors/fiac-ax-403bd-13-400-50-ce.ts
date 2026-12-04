@@ -8,12 +8,7 @@ const product: CompressorInput = {
 	"mpn": "4152026396",
 	"tankLiters": 0,
 	"maxPressureBar": 13,
-	"fadCurve": [
-		{
-			"pressureBar": 13,
-			"litersPerMinute": 3436
-		}
-	],
+	"fadCurve": [],
 	"oilType": "oil",
 	"confidence": "A",
 	"status": "unknown",
@@ -24,15 +19,15 @@ const product: CompressorInput = {
 		"sourceLabel": "Carte technique CompatAir, valeurs déclarées par le fabricant ; pas une photographie du produit"
 	},
 	"editorial": {
-		"overview": "FIAC AX 403BD 13 400/50 CE, référence 4152026396 : configuration sans cuve intégrée, pression maximale publiée de 13 bar. Le point documenté le plus élevé en pression fournit 3 436 L/min à 13 bar. Sans cuve intégrée. Version de base ; sécheur non intégré.",
+		"overview": "La fiche FIAC 4152026396 annonce un FAD de 3 436 L/min et une pression maximale de 13 bar dans des champs distincts. La 4152026395 documente 3 900 L/min et 10 bar. Le modèle sans montage de sécheur documenté se distingue de la référence DRY. Aucun point de calcul commun n’est dérivé de ces plafonds.",
 		"verifiedFacts": [
-			"Débit restitué publié : 3 436 L/min à 13 bar.",
+			"Débit restitué déclaré : 3 436 L/min. Pression d’essai non indiquée.",
 			"Compresseur rotatif à vis lubrifié à vitesse fixe. Puissance moteur publiée : 30 kW.",
 			"Masse nette publiée : 470 kg.",
 			"Alimentation publiée : 400 V, 50 Hz, triphasée."
 		],
 		"limitations": [
-			"Un seul point de débit restitué est documenté. Aucune mesure aux autres pressions n’est inventée.",
+			"La fiche ne donne pas la pression d’essai du débit restitué. Le débit déclaré reste visible dans la documentation et le verdict reste insufficient_data.",
 			"Le taux de marche continu n’est pas établi dans cette fiche. La disponibilité commerciale reste à confirmer.",
 			"La référence commande prime sur le nom commercial : le catalogue utilise AIRBLOK et la fiche en ligne le code AX.",
 			"Les puissances arrondies peuvent différer entre le catalogue PDF et la fiche actuelle. Les valeurs de cette fiche proviennent exclusivement de la fiche individuelle consultée."
@@ -41,9 +36,9 @@ const product: CompressorInput = {
 	"specifications": [
 		{
 			"label": "Conditions du débit",
-			"value": "La fiche individuelle 4152026396 publie un FAD de 3436 L/min pour cette version de 13 bar. Débit restitué fabricant, pas débit aspiré.",
+			"value": "3 436 L/min. Pression d’essai non indiquée.",
 			"evidenceIds": [
-				"fiac-4152026396-20260926"
+				"review-december3-2026-fiac-ax-403bd-13-400-50-ce"
 			]
 		},
 		{
@@ -79,6 +74,16 @@ const product: CompressorInput = {
 			"retrievedAt": "2026-09-26",
 			"confidence": "A",
 			"notes": "Mode lubrifié documenté par les huiles prévues pour cette famille."
+		},
+		{
+			"id": "review-december3-2026-fiac-ax-403bd-13-400-50-ce",
+			"sourceUrl": "https://shop.fiac.it/en-IT/products/4152026396/ax-403bd-13-40050-ce",
+			"sourceLabel": "FIAC AX 403BD 13 400/50 CE, document relu le 3 décembre 2026",
+			"sourceType": "manufacturer",
+			"sourceRole": "primary",
+			"retrievedAt": "2026-12-03",
+			"confidence": "B",
+			"notes": "SHA-256 du corps complet 191b0186edf20f443bd4843d58675eeaac983df4060251831fd41c5c4a72dd68. La fiche FIAC 4152026396 annonce un FAD de 3 436 L/min et une pression maximale de 13 bar dans des champs distincts. La 4152026395 documente 3 900 L/min et 10 bar. Le modèle sans montage de sécheur documenté se distingue de la référence DRY. Aucun point de calcul commun n’est dérivé de ces plafonds. La fiche ne donne pas la pression d’essai du débit restitué. Le débit déclaré reste visible dans la documentation et le verdict reste insufficient_data."
 		}
 	],
 	"fieldSources": {
@@ -92,7 +97,7 @@ const product: CompressorInput = {
 			"fiac-4152026396-20260926"
 		],
 		"fadCurve": [
-			"fiac-4152026396-20260926"
+			"review-december3-2026-fiac-ax-403bd-13-400-50-ce"
 		],
 		"oilType": [
 			"fiac-4152026396-20260926-oiltype-1"
