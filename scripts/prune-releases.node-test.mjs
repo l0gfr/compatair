@@ -8,6 +8,12 @@ import { fileURLToPath } from 'node:url';
 import { activeRelease, checkDeployment, planRetention, pruneReleases, recordPrevious, withReleaseLock } from './prune-releases.mjs';
 
 const helper = fileURLToPath(new URL('./prune-releases.mjs', import.meta.url));
+test('code-only retention preserves shared deployment data', () => {
+	const script = fileURLToPath(new URL('./retain-code-release.test.py', import.meta.url));
+	const result = spawnSync('python3', [script], { encoding: 'utf8' });
+	assert.equal(result.status, 0, result.error?.message ?? result.stderr);
+});
+
 const temporary = [];
 const sha = value => value.toString(16).padStart(40, '0');
 const state = (current, previous) => `${JSON.stringify({ current: sha(current), previous: sha(previous) })}\n`;

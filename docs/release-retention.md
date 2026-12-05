@@ -23,6 +23,15 @@ cohérents. Si l'enregistrement ou la purge échoue après le commit, la version
 saine reste active et une erreur est signalée pour intervention. Un marqueur
 ancien lié à une autre version courante interdit toute purge ultérieure.
 
+Après la vérification HTTPS du SHA et la fin du garde de rollback, le compte
+`compatair-deploy` archive les modules MCP et les scripts d’exploitation, les
+scripts et feuilles de style Astro, et le code des widgets dans
+`~/compatair-code-versions/` (`0700`). Ce dossier conserve les trois derniers
+SHA distincts, dans l’ordre des déploiements vérifiés. Les archives privées
+contiennent uniquement ces fichiers de code. Le rollback continue d’utiliser
+les releases complètes, avec leur catalogue SQLite. Si la rétention du code
+échoue, le workflow signale l’erreur et poursuit sa vérification publique.
+
 ## Premier nettoyage d'un serveur existant
 
 Les anciennes versions du workflow ne prennent pas ce verrou. Suspendre leurs
@@ -74,6 +83,7 @@ l'état du serveur ; la commande effective revalide l'inventaire sous verrou.
 
 ```sh
 node --test scripts/prune-releases.node-test.mjs
+python3 scripts/retain-code-release.test.py
 bash -n scripts/deploy-remote.sh scripts/rollback-remote.sh
 ```
 

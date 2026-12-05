@@ -249,3 +249,8 @@ if [[ "$deployment_profile" == production && "$activation_committed" == true && 
 		echo "Release activated; rollback marker was not recorded, retention skipped" >&2
 	fi
 fi
+if [[ "$deployment_profile" == production && "$activation_committed" == true ]]; then
+	if ! /usr/bin/python3 -I "$script_dir/deploy/retain-code-release.py" "$release_id"; then
+		echo "::warning::The verified release remains active; CompatAir code retention failed" >&2
+	fi
+fi
