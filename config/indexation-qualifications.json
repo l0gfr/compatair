@@ -150506,6 +150506,96 @@
           "sha256": "5bc1a213be2ee767083f6664317a51056e961bcb7ab389ef50c59f2736ecf97b"
         }
       ]
+    },
+    {
+      "path": "/compresseurs/abac-spinn-11-8-400-50-tm270/",
+      "contentHash": "0c27ccd1beaecb399fe2ac968ca66ab134c70a0ab07f9ac05280b16454ec47f7",
+      "neighbors": [
+        "/compresseurs/abac-spinn-11-8-400-50-tm270-sa/",
+        "/compresseurs/abac-spinn-11-8-400-50-tm500/"
+      ],
+      "contextHash": "f325294e7c32cd81b6591a4243c559213f72d26b6df3fe14cfe742d1aaee3166",
+      "rulesHash": "62cbb4d1b550629d4c08dbf9e483710ae36757177437cb52ccb81eeb903fa24c",
+      "sourceReleaseSha": "bb2350b60357b0b7ae44938362e2b6b3419cf5ca",
+      "reviewedAt": "2026-12-05T07:28:56.013Z",
+      "note": "Fiche ABAC p. 1 réf. 4152022628 relue avec le rang exact 4152022665 et la brochure SPINN, tableau 11 kW p. 5. Les deux fiches donnent 1 620 L/min de FAD à la pression maximale de travail de 8 bar, 270 L de cuve, 400 V / 50 Hz et 1 543 × 720 × 1 337 mm. La masse déclarée de 255 kg contre 270 kg pour la voisine à même encombrement change la charge à manutentionner. La référence 4152022630 sur 500 L est aussi plus longue et plus haute. La désignation SA ne suffit pas à attribuer un accessoire. Aucun cycle de charge chiffré ni débit à une autre pression n’est attesté. 11,2 kW se rapporte au moteur dans la fiche exacte. La brochure libelle la classe 11 kW. FAD, pression et absence de cycle concordent dans les deux moteurs.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.abacaircompressors.com/content/dam/brands/ABAC/products/screw-compressors/spinn/leaflet1/nl/07%20ABAC_SPINN_5.5X-15_NL_Juli25.pdf.coredownload.pdf#page=5",
+          "sha256": "e54167fc8791134ee87da6a2d5b65f0a3355e12233c71bcbc2d06d3bbf533419"
+        },
+        {
+          "url": "https://www.atlascopco.com/content/dam/brands/ABAC/pim_screw-compressors_salesleafltes/Salesleaflets_4152022628_en-GB_Abac.pdf#page=1",
+          "sha256": "600dfbafaa872c33f9a6da934375c6563594b36adda1e661d564252424b98e89"
+        },
+        {
+          "url": "https://www.atlascopco.com/content/dam/brands/ABAC/pim_screw-compressors_salesleafltes/Salesleaflets_4152022665_en-GB_Abac.pdf#page=1",
+          "sha256": "5464f5ee18e1c58567a82c99cb2164cf4bf558d1e34108cbcc99ae73cd39e247"
+        }
+      ]
+    },
+    {
+      "path": "/compresseurs/abac-spinn-11-8-400-50-tm270-sa/",
+      "contentHash": "c86a823e669e2ebf315847ce8c814dc8762aae95a7edc1ced04ebd05c70544f4",
+      "neighbors": [
+        "/compresseurs/abac-spinn-11-8-400-50-tm270/",
+        "/compresseurs/abac-spinn-11-8-400-50-tm500/"
+      ],
+      "contextHash": "40c5a6e910346fec66360f10b92bbb18e288ad5a9908032c546b0e173c21049a",
+      "rulesHash": "62cbb4d1b550629d4c08dbf9e483710ae36757177437cb52ccb81eeb903fa24c",
+      "sourceReleaseSha": "bb2350b60357b0b7ae44938362e2b6b3419cf5ca",
+      "reviewedAt": "2026-12-05T07:28:56.013Z",
+      "note": "Fiche ABAC p. 1 réf. 4152022665 relue avec le rang exact 4152022628 et la brochure SPINN, tableau 11 kW p. 5. Les deux fiches donnent 1 620 L/min de FAD à la pression maximale de travail de 8 bar, 270 L de cuve, 400 V / 50 Hz et 1 543 × 720 × 1 337 mm. La masse déclarée de 270 kg contre 255 kg pour la voisine à même encombrement change la charge à manutentionner. La référence 4152022630 sur 500 L est aussi plus longue et plus haute. La désignation SA ne suffit pas à attribuer un accessoire. Aucun cycle de charge chiffré ni débit à une autre pression n’est attesté. 11,2 kW se rapporte au moteur dans la fiche exacte. La brochure libelle la classe 11 kW. FAD, pression et absence de cycle concordent dans les deux moteurs.",
+      "sourceDocuments": [
+        {
+          "url": "https://www.abacaircompressors.com/content/dam/brands/ABAC/products/screw-compressors/spinn/leaflet1/nl/07%20ABAC_SPINN_5.5X-15_NL_Juli25.pdf.coredownload.pdf#page=5",
+          "sha256": "e54167fc8791134ee87da6a2d5b65f0a3355e12233c71bcbc2d06d3bbf533419"
+        },
+        {
+          "url": "https://www.atlascopco.com/content/dam/brands/ABAC/pim_screw-compressors_salesleafltes/Salesleaflets_4152022628_en-GB_Abac.pdf#page=1",
+          "sha256": "600dfbafaa872c33f9a6da934375c6563594b36adda1e661d564252424b98e89"
+        },
+        {
+          "url": "https://www.atlascopco.com/content/dam/brands/ABAC/pim_screw-compressors_salesleafltes/Salesleaflets_4152022665_en-GB_Abac.pdf#page=1",
+          "sha256": "5464f5ee18e1c58567a82c99cb2164cf4bf558d1e34108cbcc99ae73cd39e247"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/ingersoll-rand-61h150g4/",
+      "contentHash": "6de9ed5d9e8a2ae8ff7a59c2086a79d51ed0a7592efdaf8e5e1e663c1a876a67",
+      "neighbors": [
+        "/outils-pneumatiques/ingersoll-rand-61h120g4/"
+      ],
+      "contextHash": "fdffb7bcfd6625697cb5c4e3f91d51a39c7abd8a41f06b887fa37970f246a16f",
+      "rulesHash": "62cbb4d1b550629d4c08dbf9e483710ae36757177437cb52ccb81eeb903fa24c",
+      "sourceReleaseSha": "bb2350b60357b0b7ae44938362e2b6b3419cf5ca",
+      "reviewedAt": "2026-12-05T07:28:56.013Z",
+      "note": "Notice originale Ingersoll Rand 16576126, édition 1, p. 2–3, relue pour la version 61H150G4 sans suffixe EU. Le 61H150G4 donne 15 000 tr/min à vide et une pince de 1/4 pouce, contre 12 000 tr/min et pince identique pour le 61H120G4. La vitesse admissible de l’accessoire distingue le choix. Flexible de 1/2 pouce (13 mm) et entrée 3/8 NPT dans le tableau commun. Le régime et la pression d’essai du débit historique de 40 CFM restent inconnus. Le calcul natif et runtime retourne insufficient_data.",
+      "sourceDocuments": [
+        {
+          "url": "https://irtechpubs.com/ir_pdfs/Tools/Finishing%20-%20Surface%20Prep/Die%20Grinders/16576126_ed1.pdf#page=3",
+          "sha256": "1eb9a3d9ec0b959e5a358ab0b3d325df40bfcf3b8dcefd9d2e607dbfc108b48a"
+        }
+      ]
+    },
+    {
+      "path": "/outils-pneumatiques/ingersoll-rand-88s45w109/",
+      "contentHash": "77b66d7c1015c1c2ceba6c9ca04145eea30eabf751897a8d0ca6db25fb7a0a61",
+      "neighbors": [
+        "/outils-pneumatiques/ingersoll-rand-88s60w107/"
+      ],
+      "contextHash": "5200638a14b86021daeaf1957e388897b8670b3f1c410549c7230a743974cb48",
+      "rulesHash": "62cbb4d1b550629d4c08dbf9e483710ae36757177437cb52ccb81eeb903fa24c",
+      "sourceReleaseSha": "bb2350b60357b0b7ae44938362e2b6b3419cf5ca",
+      "reviewedAt": "2026-12-05T07:28:56.013Z",
+      "note": "Notice originale Ingersoll Rand 80152879, édition 2, p. 2–3, relue sur le rang 88S45W109 sans suffixe EU. Plateau 9 pouces à 4 500 tr/min à vide et broche 5/8–11. La 88S60W107 associe 7 pouces à 6 000 tr/min. Le choix du plateau et de sa vitesse admissible diffère. 74,6 dB(A) de pression acoustique aux conditions ISO 15744 de la notice. Le régime et la pression d’essai du débit historique de 50 CFM restent inconnus. Le moteur natif et le runtime retournent insufficient_data.",
+      "sourceDocuments": [
+        {
+          "url": "https://azure-na-assets.contentstack.com/v3/assets/bltd89674ca5491ef9a/blte6dbd5c79ad00054/680ba1b6653efd0c03719fe6/80152879ed2b.pdf#page=3",
+          "sha256": "8aa1bced4dccf40d184e2a2db59cb875efcbb4f93d2c9c6846e78a651067389b"
+        }
+      ]
     }
   ]
 }

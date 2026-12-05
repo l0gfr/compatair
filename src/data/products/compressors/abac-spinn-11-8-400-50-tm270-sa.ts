@@ -18,51 +18,83 @@ const product: CompressorInput = {
 	"confidence": "A",
 	"status": "unknown",
 	"image": {
-		"src": "/images/products/abac-spinn-11-8-400-50-tm270-sa.webp",
+		"src": "/images/products/abac-spinn-11-8-400-50-tm270-sa.svg",
 		"alt": "Repères techniques ABAC SPINN 11 8 400/50 TM270 SA, référence 4152022665",
-		"sourceUrl": "https://shop.abacaircompressors.com/en-INT/products/4152054944/spinn22-8-40050k-e-ce",
+		"sourceUrl": "https://www.atlascopco.com/content/dam/brands/ABAC/pim_screw-compressors_salesleafltes/Salesleaflets_4152022665_en-GB_Abac.pdf#page=1",
 		"sourceLabel": "Carte technique CompatAir, valeurs déclarées par le fabricant ; pas une photographie du produit"
 	},
 	"editorial": {
-		"overview": "ABAC SPINN 11 8 400/50 TM270 SA, référence 4152022665 : cuve de 270 L, pression maximale publiée de 8 bar. Le point documenté le plus élevé en pression fournit 1 620 L/min à 8 bar. Version sur cuve.",
+		"overview": "SPINN 11 TM270 SA, réf. 4152022665. Le tableau ABAC donne 1 620 L/min de débit restitué à 8 bar avec une cuve de 270 L. La masse déclarée est de 270 kg, contre 255 kg pour la réf. 4152022628 de même encombrement. Cette différence compte pour la manutention et l’implantation.",
 		"verifiedFacts": [
-			"Débit restitué publié : 1 620 L/min à 8 bar.",
-			"Compresseur rotatif à vis lubrifié, famille SPINN. Puissance moteur publiée : 11,2 kW.",
-			"Masse nette publiée : 270 kg.",
-			"Alimentation publiée : 400 V, 50 Hz, triphasée.",
-			"Fonctionnement continu déclaré par le constructeur pour cette gamme ; taux de marche normalisé à 100 %."
+			"FAD déclaré : 1 620 L/min à la pression maximale de travail de 8 bar.",
+			"Cuve de 270 L et encombrement de 1 543 × 720 × 1 337 mm (L × l × H).",
+			"Alimentation de la fiche : 400 V / 50 Hz. Puissance de moteur publiée : 11,2 kW."
 		],
 		"limitations": [
-			"Un seul point de débit restitué est documenté. Aucune mesure aux autres pressions n’est inventée.",
-			"Le fonctionnement continu est une déclaration de gamme ; respecter les conditions de la notice. La disponibilité commerciale reste à confirmer.",
-			"Version électrique exacte à vérifier à la commande ; une alimentation 230 V peut être triphasée.",
-			"Le débit publié appartient à cette référence et à sa version de pression. Il ne définit pas une courbe complète."
+			"Les autres pressions restent sans débit caractérisé. Le cycle de service sous charge de cette référence reste à documenter.",
+			"La puissance publiée concerne le moteur. La puissance absorbée du groupe reste à confirmer.",
+			"Le contenu d’équipement associé au suffixe SA reste à confirmer à la commande."
 		]
 	},
 	"specifications": [
 		{
-			"label": "Conditions du débit",
+			"label": "Débit FAD à la pression maximale de travail",
+			"value": "1 620 L/min à 8 bar",
+			"evidenceIds": [
+				"review-december5-2026-abac-4152022665"
+			]
+		},
+		{
+			"label": "Volume de cuve",
+			"value": "270 L",
+			"evidenceIds": [
+				"review-december5-2026-abac-4152022665"
+			]
+		},
+		{
+			"label": "Dimensions (L × l × H)",
+			"value": "1 543 × 720 × 1 337 mm",
+			"evidenceIds": [
+				"review-december5-2026-abac-4152022665"
+			]
+		},
+		{
+			"label": "Masse déclarée",
+			"value": "270 kg",
+			"evidenceIds": [
+				"review-december5-2026-abac-4152022665"
+			]
+		},
+		{
+			"label": "Puissance du moteur publiée",
+			"value": "11,2 kW",
+			"evidenceIds": [
+				"review-december5-2026-abac-4152022665"
+			]
+		},
+		{
+			"label": "Conditions du débit (relevé historique)",
 			"value": "FAD capacity (l/min) : 1620 ; Max Working Pressure (bar) : 8, dans le tableau fabricant de la variante 4152022665. Valeur restituée, pas aspirée.",
 			"evidenceIds": [
 				"abac-4152022665-20260926"
 			]
 		},
 		{
-			"label": "Équipement",
+			"label": "Équipement (relevé historique)",
 			"value": "Version sur cuve.",
 			"evidenceIds": [
 				"abac-4152022665-20260926"
 			]
 		},
 		{
-			"label": "Dimensions publiées",
+			"label": "Dimensions publiées (relevé historique)",
 			"value": "1543 × 720 × 1337 mm (L × l × H)",
 			"evidenceIds": [
 				"abac-4152022665-20260926"
 			]
 		},
 		{
-			"label": "Taux de marche constructeur",
+			"label": "Taux de marche constructeur (relevé historique)",
 			"value": "100 %, fonctionnement continu déclaré pour la gamme. Respecter les conditions de la notice de la référence.",
 			"evidenceIds": [
 				"abac-spinn-11-8-400-50-tm270-sa-continuous-duty-20260927"
@@ -87,38 +119,42 @@ const product: CompressorInput = {
 			"retrievedAt": "2026-09-27",
 			"confidence": "A",
 			"notes": "Déclaration de la gamme ABAC à vis ; uniquement les références SPINN, FORMULA et GENESIS revues individuellement dans ce lot."
+		},
+		{
+			"id": "review-december5-2026-abac-4152022665",
+			"sourceUrl": "https://www.atlascopco.com/content/dam/brands/ABAC/pim_screw-compressors_salesleafltes/Salesleaflets_4152022665_en-GB_Abac.pdf#page=1",
+			"sourceLabel": "ABAC, fiche SPINN TM270 SA 4152022665, tableau de la référence p. 1",
+			"sourceType": "manufacturer",
+			"sourceRole": "primary",
+			"retrievedAt": "2026-12-05",
+			"confidence": "A",
+			"notes": "Colonne FAD à pression maximale : 1 620 L/min à 8 bar, cuve 270 L, 400 V / 50 Hz ; masse déclarée 270 kg. Corps complet SHA-256 5464f5ee18e1c58567a82c99cb2164cf4bf558d1e34108cbcc99ae73cd39e247."
 		}
 	],
 	"fieldSources": {
 		"mpn": [
-			"abac-4152022665-20260926"
+			"review-december5-2026-abac-4152022665"
 		],
 		"tankLiters": [
-			"abac-4152022665-20260926"
+			"review-december5-2026-abac-4152022665"
 		],
 		"maxPressureBar": [
-			"abac-4152022665-20260926"
+			"review-december5-2026-abac-4152022665"
 		],
 		"fadCurve": [
-			"abac-4152022665-20260926"
-		],
-		"oilType": [
-			"abac-4152022665-20260926"
+			"review-december5-2026-abac-4152022665"
 		],
 		"powerKw": [
-			"abac-4152022665-20260926"
+			"review-december5-2026-abac-4152022665"
 		],
 		"weightKg": [
-			"abac-4152022665-20260926"
+			"review-december5-2026-abac-4152022665"
 		],
 		"voltage": [
-			"abac-4152022665-20260926"
+			"review-december5-2026-abac-4152022665"
 		],
-		"phase": [
-			"abac-4152022665-20260926"
-		],
-		"dutyCycle": [
-			"abac-spinn-11-8-400-50-tm270-sa-continuous-duty-20260927"
+		"oilType": [
+			"review-december5-2026-abac-4152022665"
 		]
 	},
 	"notes": [
@@ -126,9 +162,7 @@ const product: CompressorInput = {
 	],
 	"powerKw": 11.2,
 	"weightKg": 270,
-	"voltage": "400 V, 50 Hz",
-	"phase": "three-phase",
-	"dutyCycle": 1
+	"voltage": "400 V, 50 Hz"
 };
 
 export default product;

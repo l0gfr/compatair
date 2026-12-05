@@ -1,0 +1,1123 @@
+{
+  "schemaVersion": 1,
+  "reviewedOnParisDay": "2026-12-05",
+  "sourceReleaseSha": "bb2350b60357b0b7ae44938362e2b6b3419cf5ca",
+  "rows": [
+    {
+      "path": "/compresseurs/abac-spinn-11-8-400-50-tm270/",
+      "kind": "compressors",
+      "id": "abac-spinn-11-8-400-50-tm270",
+      "mode": "remove-cycle",
+      "fields": [
+        "image",
+        "editorial",
+        "specifications",
+        "evidence",
+        "fieldSources",
+        "dutyCycle"
+      ],
+      "indentation": "\t",
+      "blankLineBeforeExport": true,
+      "before": {
+        "image": {
+          "src": "/images/products/abac-spinn-11-8-400-50-tm270.webp",
+          "alt": "Repères techniques ABAC SPINN 11 8 400/50 TM270, référence 4152022628",
+          "sourceUrl": "https://shop.abacaircompressors.com/en-INT/products/4152054944/spinn22-8-40050k-e-ce",
+          "sourceLabel": "Carte technique CompatAir, valeurs déclarées par le fabricant ; pas une photographie du produit"
+        },
+        "editorial": {
+          "overview": "ABAC SPINN 11 8 400/50 TM270, référence 4152022628 : cuve de 270 L, pression maximale publiée de 8 bar. Le point documenté le plus élevé en pression fournit 1 620 L/min à 8 bar. Version sur cuve.",
+          "verifiedFacts": [
+            "Débit restitué publié : 1 620 L/min à 8 bar.",
+            "Compresseur rotatif à vis lubrifié, famille SPINN. Puissance moteur publiée : 11,2 kW.",
+            "Masse nette publiée : 255 kg.",
+            "Alimentation publiée : 400 V, 50 Hz, triphasée.",
+            "Fonctionnement continu déclaré par le constructeur pour cette gamme ; taux de marche normalisé à 100 %."
+          ],
+          "limitations": [
+            "Un seul point de débit restitué est documenté. Aucune mesure aux autres pressions n’est inventée.",
+            "Le fonctionnement continu est une déclaration de gamme ; respecter les conditions de la notice. La disponibilité commerciale reste à confirmer.",
+            "Version électrique exacte à vérifier à la commande ; une alimentation 230 V peut être triphasée.",
+            "Le débit publié appartient à cette référence et à sa version de pression. Il ne définit pas une courbe complète."
+          ]
+        },
+        "specifications": [
+          {
+            "label": "Conditions du débit",
+            "value": "FAD capacity (l/min) : 1620 ; Max Working Pressure (bar) : 8, dans le tableau fabricant de la variante 4152022628. Valeur restituée, pas aspirée.",
+            "evidenceIds": [
+              "abac-4152022628-20260926"
+            ]
+          },
+          {
+            "label": "Équipement",
+            "value": "Version sur cuve.",
+            "evidenceIds": [
+              "abac-4152022628-20260926"
+            ]
+          },
+          {
+            "label": "Dimensions publiées",
+            "value": "1543 × 720 × 1337 mm (L × l × H)",
+            "evidenceIds": [
+              "abac-4152022628-20260926"
+            ]
+          },
+          {
+            "label": "Taux de marche constructeur",
+            "value": "100 %, fonctionnement continu déclaré pour la gamme. Respecter les conditions de la notice de la référence.",
+            "evidenceIds": [
+              "abac-spinn-11-8-400-50-tm270-continuous-duty-20260927"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "abac-4152022628-20260926",
+            "sourceUrl": "https://shop.abacaircompressors.com/en-INT/products/4152054944/spinn22-8-40050k-e-ce",
+            "sourceLabel": "ABAC, tableau officiel des variantes SPINN, réf. 4152022628",
+            "sourceType": "manufacturer",
+            "retrievedAt": "2026-09-26",
+            "confidence": "A",
+            "notes": "FAD capacity (l/min) : 1620 ; Max Working Pressure (bar) : 8, dans le tableau fabricant de la variante 4152022628. Valeur restituée, pas aspirée."
+          },
+          {
+            "id": "abac-spinn-11-8-400-50-tm270-continuous-duty-20260927",
+            "sourceUrl": "https://www.abacaircompressors.com/en-international/products/screw-compressors",
+            "sourceLabel": "ABAC, gamme de compresseurs à vis SPINN, FORMULA et GENESIS",
+            "sourceType": "manufacturer",
+            "retrievedAt": "2026-09-27",
+            "confidence": "A",
+            "notes": "Déclaration de la gamme ABAC à vis ; uniquement les références SPINN, FORMULA et GENESIS revues individuellement dans ce lot."
+          }
+        ],
+        "fieldSources": {
+          "mpn": [
+            "abac-4152022628-20260926"
+          ],
+          "tankLiters": [
+            "abac-4152022628-20260926"
+          ],
+          "maxPressureBar": [
+            "abac-4152022628-20260926"
+          ],
+          "fadCurve": [
+            "abac-4152022628-20260926"
+          ],
+          "oilType": [
+            "abac-4152022628-20260926"
+          ],
+          "powerKw": [
+            "abac-4152022628-20260926"
+          ],
+          "weightKg": [
+            "abac-4152022628-20260926"
+          ],
+          "voltage": [
+            "abac-4152022628-20260926"
+          ],
+          "phase": [
+            "abac-4152022628-20260926"
+          ],
+          "dutyCycle": [
+            "abac-spinn-11-8-400-50-tm270-continuous-duty-20260927"
+          ]
+        },
+        "dutyCycle": 1
+      },
+      "after": {
+        "image": {
+          "src": "/images/products/abac-spinn-11-8-400-50-tm270.svg",
+          "alt": "Repères techniques ABAC SPINN 11 8 400/50 TM270, référence 4152022628",
+          "sourceUrl": "https://www.atlascopco.com/content/dam/brands/ABAC/pim_screw-compressors_salesleafltes/Salesleaflets_4152022628_en-GB_Abac.pdf#page=1",
+          "sourceLabel": "Carte technique CompatAir, valeurs déclarées par le fabricant ; pas une photographie du produit"
+        },
+        "editorial": {
+          "overview": "SPINN 11 TM270 CE, réf. 4152022628. Le tableau ABAC donne 1 620 L/min de débit restitué à 8 bar avec une cuve de 270 L. La masse déclarée est de 255 kg, contre 270 kg pour la réf. 4152022665 de même encombrement. Cette différence compte pour la manutention et l’implantation.",
+          "verifiedFacts": [
+            "FAD déclaré : 1 620 L/min à la pression maximale de travail de 8 bar.",
+            "Cuve de 270 L et encombrement de 1 543 × 720 × 1 337 mm (L × l × H).",
+            "Alimentation de la fiche : 400 V / 50 Hz. Puissance de moteur publiée : 11,2 kW."
+          ],
+          "limitations": [
+            "Les autres pressions restent sans débit caractérisé. Le cycle de service sous charge de cette référence reste à documenter.",
+            "La puissance publiée concerne le moteur. La puissance absorbée du groupe reste à confirmer.",
+            "Le contenu d’équipement associé au suffixe SA reste à confirmer à la commande."
+          ]
+        },
+        "specifications": [
+          {
+            "label": "Débit FAD à la pression maximale de travail",
+            "value": "1 620 L/min à 8 bar",
+            "evidenceIds": [
+              "review-december5-2026-abac-4152022628"
+            ]
+          },
+          {
+            "label": "Volume de cuve",
+            "value": "270 L",
+            "evidenceIds": [
+              "review-december5-2026-abac-4152022628"
+            ]
+          },
+          {
+            "label": "Dimensions (L × l × H)",
+            "value": "1 543 × 720 × 1 337 mm",
+            "evidenceIds": [
+              "review-december5-2026-abac-4152022628"
+            ]
+          },
+          {
+            "label": "Masse déclarée",
+            "value": "255 kg",
+            "evidenceIds": [
+              "review-december5-2026-abac-4152022628"
+            ]
+          },
+          {
+            "label": "Puissance du moteur publiée",
+            "value": "11,2 kW",
+            "evidenceIds": [
+              "review-december5-2026-abac-4152022628"
+            ]
+          },
+          {
+            "label": "Conditions du débit (relevé historique)",
+            "value": "FAD capacity (l/min) : 1620 ; Max Working Pressure (bar) : 8, dans le tableau fabricant de la variante 4152022628. Valeur restituée, pas aspirée.",
+            "evidenceIds": [
+              "abac-4152022628-20260926"
+            ]
+          },
+          {
+            "label": "Équipement (relevé historique)",
+            "value": "Version sur cuve.",
+            "evidenceIds": [
+              "abac-4152022628-20260926"
+            ]
+          },
+          {
+            "label": "Dimensions publiées (relevé historique)",
+            "value": "1543 × 720 × 1337 mm (L × l × H)",
+            "evidenceIds": [
+              "abac-4152022628-20260926"
+            ]
+          },
+          {
+            "label": "Taux de marche constructeur (relevé historique)",
+            "value": "100 %, fonctionnement continu déclaré pour la gamme. Respecter les conditions de la notice de la référence.",
+            "evidenceIds": [
+              "abac-spinn-11-8-400-50-tm270-continuous-duty-20260927"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "abac-4152022628-20260926",
+            "sourceUrl": "https://shop.abacaircompressors.com/en-INT/products/4152054944/spinn22-8-40050k-e-ce",
+            "sourceLabel": "ABAC, tableau officiel des variantes SPINN, réf. 4152022628",
+            "sourceType": "manufacturer",
+            "retrievedAt": "2026-09-26",
+            "confidence": "A",
+            "notes": "FAD capacity (l/min) : 1620 ; Max Working Pressure (bar) : 8, dans le tableau fabricant de la variante 4152022628. Valeur restituée, pas aspirée."
+          },
+          {
+            "id": "abac-spinn-11-8-400-50-tm270-continuous-duty-20260927",
+            "sourceUrl": "https://www.abacaircompressors.com/en-international/products/screw-compressors",
+            "sourceLabel": "ABAC, gamme de compresseurs à vis SPINN, FORMULA et GENESIS",
+            "sourceType": "manufacturer",
+            "retrievedAt": "2026-09-27",
+            "confidence": "A",
+            "notes": "Déclaration de la gamme ABAC à vis ; uniquement les références SPINN, FORMULA et GENESIS revues individuellement dans ce lot."
+          },
+          {
+            "id": "review-december5-2026-abac-4152022628",
+            "sourceUrl": "https://www.atlascopco.com/content/dam/brands/ABAC/pim_screw-compressors_salesleafltes/Salesleaflets_4152022628_en-GB_Abac.pdf#page=1",
+            "sourceLabel": "ABAC, fiche SPINN TM270 CE 4152022628, tableau de la référence p. 1",
+            "sourceType": "manufacturer",
+            "sourceRole": "primary",
+            "retrievedAt": "2026-12-05",
+            "confidence": "A",
+            "notes": "Colonne FAD à pression maximale : 1 620 L/min à 8 bar, cuve 270 L, 400 V / 50 Hz ; masse déclarée 255 kg. Corps complet SHA-256 600dfbafaa872c33f9a6da934375c6563594b36adda1e661d564252424b98e89."
+          },
+          {
+            "id": "review-december5-2026-abac-4152022628-catalogue",
+            "sourceUrl": "https://www.abacaircompressors.com/content/dam/brands/ABAC/products/screw-compressors/spinn/leaflet1/nl/07%20ABAC_SPINN_5.5X-15_NL_Juli25.pdf.coredownload.pdf#page=5",
+            "sourceLabel": "ABAC, brochure SPINN 5.5X–15, tableau 11 kW et conditions du FAD p. 5",
+            "sourceType": "manufacturer",
+            "sourceRole": "primary",
+            "retrievedAt": "2026-12-05",
+            "confidence": "A",
+            "notes": "Rang 4152022628 : alimentation 400/3/50, compresseur de la série à vis à injection d’huile. FAD selon ISO 1217, annexe C. Corps complet SHA-256 e54167fc8791134ee87da6a2d5b65f0a3355e12233c71bcbc2d06d3bbf533419."
+          }
+        ],
+        "fieldSources": {
+          "mpn": [
+            "review-december5-2026-abac-4152022628"
+          ],
+          "tankLiters": [
+            "review-december5-2026-abac-4152022628"
+          ],
+          "maxPressureBar": [
+            "review-december5-2026-abac-4152022628"
+          ],
+          "fadCurve": [
+            "review-december5-2026-abac-4152022628"
+          ],
+          "powerKw": [
+            "review-december5-2026-abac-4152022628"
+          ],
+          "weightKg": [
+            "review-december5-2026-abac-4152022628"
+          ],
+          "voltage": [
+            "review-december5-2026-abac-4152022628"
+          ],
+          "phase": [
+            "review-december5-2026-abac-4152022628-catalogue"
+          ],
+          "oilType": [
+            "review-december5-2026-abac-4152022628-catalogue"
+          ]
+        }
+      },
+      "beforeFileSha256": "f11c658b91ac2de012fe4a1a006d33438383ef3cf33c84eedfb765189d3aaa9c",
+      "afterFileSha256": "ccfc59f6973f01202848e67587601d20e860208e82b27501561a1f52f2baf13b",
+      "sources": [
+        {
+          "url": "https://www.atlascopco.com/content/dam/brands/ABAC/pim_screw-compressors_salesleafltes/Salesleaflets_4152022628_en-GB_Abac.pdf#page=1",
+          "sha256": "600dfbafaa872c33f9a6da934375c6563594b36adda1e661d564252424b98e89"
+        },
+        {
+          "url": "https://www.atlascopco.com/content/dam/brands/ABAC/pim_screw-compressors_salesleafltes/Salesleaflets_4152022665_en-GB_Abac.pdf#page=1",
+          "sha256": "5464f5ee18e1c58567a82c99cb2164cf4bf558d1e34108cbcc99ae73cd39e247"
+        },
+        {
+          "url": "https://www.abacaircompressors.com/content/dam/brands/ABAC/products/screw-compressors/spinn/leaflet1/nl/07%20ABAC_SPINN_5.5X-15_NL_Juli25.pdf.coredownload.pdf#page=5",
+          "sha256": "e54167fc8791134ee87da6a2d5b65f0a3355e12233c71bcbc2d06d3bbf533419"
+        }
+      ],
+      "neighbors": [
+        "/compresseurs/abac-spinn-11-8-400-50-tm270-sa/",
+        "/compresseurs/abac-spinn-11-8-400-50-tm500/"
+      ],
+      "note": "Fiche ABAC p. 1 réf. 4152022628 relue avec le rang exact 4152022665 et la brochure SPINN, tableau 11 kW p. 5. Les deux fiches donnent 1 620 L/min de FAD à la pression maximale de travail de 8 bar, 270 L de cuve, 400 V / 50 Hz et 1 543 × 720 × 1 337 mm. La masse déclarée de 255 kg contre 270 kg pour la voisine à même encombrement change la charge à manutentionner. La référence 4152022630 sur 500 L est aussi plus longue et plus haute. La désignation SA ne suffit pas à attribuer un accessoire. Aucun cycle de charge chiffré ni débit à une autre pression n’est attesté. 11,2 kW se rapporte au moteur dans la fiche exacte. La brochure libelle la classe 11 kW. FAD, pression et absence de cycle concordent dans les deux moteurs."
+    },
+    {
+      "path": "/compresseurs/abac-spinn-11-8-400-50-tm270-sa/",
+      "kind": "compressors",
+      "id": "abac-spinn-11-8-400-50-tm270-sa",
+      "mode": "remove-cycle",
+      "fields": [
+        "image",
+        "editorial",
+        "specifications",
+        "evidence",
+        "fieldSources",
+        "phase",
+        "dutyCycle"
+      ],
+      "indentation": "\t",
+      "blankLineBeforeExport": true,
+      "before": {
+        "image": {
+          "src": "/images/products/abac-spinn-11-8-400-50-tm270-sa.webp",
+          "alt": "Repères techniques ABAC SPINN 11 8 400/50 TM270 SA, référence 4152022665",
+          "sourceUrl": "https://shop.abacaircompressors.com/en-INT/products/4152054944/spinn22-8-40050k-e-ce",
+          "sourceLabel": "Carte technique CompatAir, valeurs déclarées par le fabricant ; pas une photographie du produit"
+        },
+        "editorial": {
+          "overview": "ABAC SPINN 11 8 400/50 TM270 SA, référence 4152022665 : cuve de 270 L, pression maximale publiée de 8 bar. Le point documenté le plus élevé en pression fournit 1 620 L/min à 8 bar. Version sur cuve.",
+          "verifiedFacts": [
+            "Débit restitué publié : 1 620 L/min à 8 bar.",
+            "Compresseur rotatif à vis lubrifié, famille SPINN. Puissance moteur publiée : 11,2 kW.",
+            "Masse nette publiée : 270 kg.",
+            "Alimentation publiée : 400 V, 50 Hz, triphasée.",
+            "Fonctionnement continu déclaré par le constructeur pour cette gamme ; taux de marche normalisé à 100 %."
+          ],
+          "limitations": [
+            "Un seul point de débit restitué est documenté. Aucune mesure aux autres pressions n’est inventée.",
+            "Le fonctionnement continu est une déclaration de gamme ; respecter les conditions de la notice. La disponibilité commerciale reste à confirmer.",
+            "Version électrique exacte à vérifier à la commande ; une alimentation 230 V peut être triphasée.",
+            "Le débit publié appartient à cette référence et à sa version de pression. Il ne définit pas une courbe complète."
+          ]
+        },
+        "specifications": [
+          {
+            "label": "Conditions du débit",
+            "value": "FAD capacity (l/min) : 1620 ; Max Working Pressure (bar) : 8, dans le tableau fabricant de la variante 4152022665. Valeur restituée, pas aspirée.",
+            "evidenceIds": [
+              "abac-4152022665-20260926"
+            ]
+          },
+          {
+            "label": "Équipement",
+            "value": "Version sur cuve.",
+            "evidenceIds": [
+              "abac-4152022665-20260926"
+            ]
+          },
+          {
+            "label": "Dimensions publiées",
+            "value": "1543 × 720 × 1337 mm (L × l × H)",
+            "evidenceIds": [
+              "abac-4152022665-20260926"
+            ]
+          },
+          {
+            "label": "Taux de marche constructeur",
+            "value": "100 %, fonctionnement continu déclaré pour la gamme. Respecter les conditions de la notice de la référence.",
+            "evidenceIds": [
+              "abac-spinn-11-8-400-50-tm270-sa-continuous-duty-20260927"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "abac-4152022665-20260926",
+            "sourceUrl": "https://shop.abacaircompressors.com/en-INT/products/4152054944/spinn22-8-40050k-e-ce",
+            "sourceLabel": "ABAC, tableau officiel des variantes SPINN, réf. 4152022665",
+            "sourceType": "manufacturer",
+            "retrievedAt": "2026-09-26",
+            "confidence": "A",
+            "notes": "FAD capacity (l/min) : 1620 ; Max Working Pressure (bar) : 8, dans le tableau fabricant de la variante 4152022665. Valeur restituée, pas aspirée."
+          },
+          {
+            "id": "abac-spinn-11-8-400-50-tm270-sa-continuous-duty-20260927",
+            "sourceUrl": "https://www.abacaircompressors.com/en-international/products/screw-compressors",
+            "sourceLabel": "ABAC, gamme de compresseurs à vis SPINN, FORMULA et GENESIS",
+            "sourceType": "manufacturer",
+            "retrievedAt": "2026-09-27",
+            "confidence": "A",
+            "notes": "Déclaration de la gamme ABAC à vis ; uniquement les références SPINN, FORMULA et GENESIS revues individuellement dans ce lot."
+          }
+        ],
+        "fieldSources": {
+          "mpn": [
+            "abac-4152022665-20260926"
+          ],
+          "tankLiters": [
+            "abac-4152022665-20260926"
+          ],
+          "maxPressureBar": [
+            "abac-4152022665-20260926"
+          ],
+          "fadCurve": [
+            "abac-4152022665-20260926"
+          ],
+          "oilType": [
+            "abac-4152022665-20260926"
+          ],
+          "powerKw": [
+            "abac-4152022665-20260926"
+          ],
+          "weightKg": [
+            "abac-4152022665-20260926"
+          ],
+          "voltage": [
+            "abac-4152022665-20260926"
+          ],
+          "phase": [
+            "abac-4152022665-20260926"
+          ],
+          "dutyCycle": [
+            "abac-spinn-11-8-400-50-tm270-sa-continuous-duty-20260927"
+          ]
+        },
+        "phase": "three-phase",
+        "dutyCycle": 1
+      },
+      "after": {
+        "image": {
+          "src": "/images/products/abac-spinn-11-8-400-50-tm270-sa.svg",
+          "alt": "Repères techniques ABAC SPINN 11 8 400/50 TM270 SA, référence 4152022665",
+          "sourceUrl": "https://www.atlascopco.com/content/dam/brands/ABAC/pim_screw-compressors_salesleafltes/Salesleaflets_4152022665_en-GB_Abac.pdf#page=1",
+          "sourceLabel": "Carte technique CompatAir, valeurs déclarées par le fabricant ; pas une photographie du produit"
+        },
+        "editorial": {
+          "overview": "SPINN 11 TM270 SA, réf. 4152022665. Le tableau ABAC donne 1 620 L/min de débit restitué à 8 bar avec une cuve de 270 L. La masse déclarée est de 270 kg, contre 255 kg pour la réf. 4152022628 de même encombrement. Cette différence compte pour la manutention et l’implantation.",
+          "verifiedFacts": [
+            "FAD déclaré : 1 620 L/min à la pression maximale de travail de 8 bar.",
+            "Cuve de 270 L et encombrement de 1 543 × 720 × 1 337 mm (L × l × H).",
+            "Alimentation de la fiche : 400 V / 50 Hz. Puissance de moteur publiée : 11,2 kW."
+          ],
+          "limitations": [
+            "Les autres pressions restent sans débit caractérisé. Le cycle de service sous charge de cette référence reste à documenter.",
+            "La puissance publiée concerne le moteur. La puissance absorbée du groupe reste à confirmer.",
+            "Le contenu d’équipement associé au suffixe SA reste à confirmer à la commande."
+          ]
+        },
+        "specifications": [
+          {
+            "label": "Débit FAD à la pression maximale de travail",
+            "value": "1 620 L/min à 8 bar",
+            "evidenceIds": [
+              "review-december5-2026-abac-4152022665"
+            ]
+          },
+          {
+            "label": "Volume de cuve",
+            "value": "270 L",
+            "evidenceIds": [
+              "review-december5-2026-abac-4152022665"
+            ]
+          },
+          {
+            "label": "Dimensions (L × l × H)",
+            "value": "1 543 × 720 × 1 337 mm",
+            "evidenceIds": [
+              "review-december5-2026-abac-4152022665"
+            ]
+          },
+          {
+            "label": "Masse déclarée",
+            "value": "270 kg",
+            "evidenceIds": [
+              "review-december5-2026-abac-4152022665"
+            ]
+          },
+          {
+            "label": "Puissance du moteur publiée",
+            "value": "11,2 kW",
+            "evidenceIds": [
+              "review-december5-2026-abac-4152022665"
+            ]
+          },
+          {
+            "label": "Conditions du débit (relevé historique)",
+            "value": "FAD capacity (l/min) : 1620 ; Max Working Pressure (bar) : 8, dans le tableau fabricant de la variante 4152022665. Valeur restituée, pas aspirée.",
+            "evidenceIds": [
+              "abac-4152022665-20260926"
+            ]
+          },
+          {
+            "label": "Équipement (relevé historique)",
+            "value": "Version sur cuve.",
+            "evidenceIds": [
+              "abac-4152022665-20260926"
+            ]
+          },
+          {
+            "label": "Dimensions publiées (relevé historique)",
+            "value": "1543 × 720 × 1337 mm (L × l × H)",
+            "evidenceIds": [
+              "abac-4152022665-20260926"
+            ]
+          },
+          {
+            "label": "Taux de marche constructeur (relevé historique)",
+            "value": "100 %, fonctionnement continu déclaré pour la gamme. Respecter les conditions de la notice de la référence.",
+            "evidenceIds": [
+              "abac-spinn-11-8-400-50-tm270-sa-continuous-duty-20260927"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "abac-4152022665-20260926",
+            "sourceUrl": "https://shop.abacaircompressors.com/en-INT/products/4152054944/spinn22-8-40050k-e-ce",
+            "sourceLabel": "ABAC, tableau officiel des variantes SPINN, réf. 4152022665",
+            "sourceType": "manufacturer",
+            "retrievedAt": "2026-09-26",
+            "confidence": "A",
+            "notes": "FAD capacity (l/min) : 1620 ; Max Working Pressure (bar) : 8, dans le tableau fabricant de la variante 4152022665. Valeur restituée, pas aspirée."
+          },
+          {
+            "id": "abac-spinn-11-8-400-50-tm270-sa-continuous-duty-20260927",
+            "sourceUrl": "https://www.abacaircompressors.com/en-international/products/screw-compressors",
+            "sourceLabel": "ABAC, gamme de compresseurs à vis SPINN, FORMULA et GENESIS",
+            "sourceType": "manufacturer",
+            "retrievedAt": "2026-09-27",
+            "confidence": "A",
+            "notes": "Déclaration de la gamme ABAC à vis ; uniquement les références SPINN, FORMULA et GENESIS revues individuellement dans ce lot."
+          },
+          {
+            "id": "review-december5-2026-abac-4152022665",
+            "sourceUrl": "https://www.atlascopco.com/content/dam/brands/ABAC/pim_screw-compressors_salesleafltes/Salesleaflets_4152022665_en-GB_Abac.pdf#page=1",
+            "sourceLabel": "ABAC, fiche SPINN TM270 SA 4152022665, tableau de la référence p. 1",
+            "sourceType": "manufacturer",
+            "sourceRole": "primary",
+            "retrievedAt": "2026-12-05",
+            "confidence": "A",
+            "notes": "Colonne FAD à pression maximale : 1 620 L/min à 8 bar, cuve 270 L, 400 V / 50 Hz ; masse déclarée 270 kg. Corps complet SHA-256 5464f5ee18e1c58567a82c99cb2164cf4bf558d1e34108cbcc99ae73cd39e247."
+          }
+        ],
+        "fieldSources": {
+          "mpn": [
+            "review-december5-2026-abac-4152022665"
+          ],
+          "tankLiters": [
+            "review-december5-2026-abac-4152022665"
+          ],
+          "maxPressureBar": [
+            "review-december5-2026-abac-4152022665"
+          ],
+          "fadCurve": [
+            "review-december5-2026-abac-4152022665"
+          ],
+          "powerKw": [
+            "review-december5-2026-abac-4152022665"
+          ],
+          "weightKg": [
+            "review-december5-2026-abac-4152022665"
+          ],
+          "voltage": [
+            "review-december5-2026-abac-4152022665"
+          ],
+          "oilType": [
+            "review-december5-2026-abac-4152022665"
+          ]
+        }
+      },
+      "beforeFileSha256": "fc0aa452bd003a4fddd011a6d8f1a6c4e539ec1c0768606926789beabd326a9b",
+      "afterFileSha256": "e2cbc366eb19f2efbe5586e35232a4d8455a644b43dcf716174bcd3d6f4b990c",
+      "sources": [
+        {
+          "url": "https://www.atlascopco.com/content/dam/brands/ABAC/pim_screw-compressors_salesleafltes/Salesleaflets_4152022665_en-GB_Abac.pdf#page=1",
+          "sha256": "5464f5ee18e1c58567a82c99cb2164cf4bf558d1e34108cbcc99ae73cd39e247"
+        },
+        {
+          "url": "https://www.atlascopco.com/content/dam/brands/ABAC/pim_screw-compressors_salesleafltes/Salesleaflets_4152022628_en-GB_Abac.pdf#page=1",
+          "sha256": "600dfbafaa872c33f9a6da934375c6563594b36adda1e661d564252424b98e89"
+        },
+        {
+          "url": "https://www.abacaircompressors.com/content/dam/brands/ABAC/products/screw-compressors/spinn/leaflet1/nl/07%20ABAC_SPINN_5.5X-15_NL_Juli25.pdf.coredownload.pdf#page=5",
+          "sha256": "e54167fc8791134ee87da6a2d5b65f0a3355e12233c71bcbc2d06d3bbf533419"
+        }
+      ],
+      "neighbors": [
+        "/compresseurs/abac-spinn-11-8-400-50-tm270/",
+        "/compresseurs/abac-spinn-11-8-400-50-tm500/"
+      ],
+      "note": "Fiche ABAC p. 1 réf. 4152022665 relue avec le rang exact 4152022628 et la brochure SPINN, tableau 11 kW p. 5. Les deux fiches donnent 1 620 L/min de FAD à la pression maximale de travail de 8 bar, 270 L de cuve, 400 V / 50 Hz et 1 543 × 720 × 1 337 mm. La masse déclarée de 270 kg contre 255 kg pour la voisine à même encombrement change la charge à manutentionner. La référence 4152022630 sur 500 L est aussi plus longue et plus haute. La désignation SA ne suffit pas à attribuer un accessoire. Aucun cycle de charge chiffré ni débit à une autre pression n’est attesté. 11,2 kW se rapporte au moteur dans la fiche exacte. La brochure libelle la classe 11 kW. FAD, pression et absence de cycle concordent dans les deux moteurs."
+    },
+    {
+      "path": "/outils-pneumatiques/ingersoll-rand-61h150g4/",
+      "kind": "tools",
+      "id": "ingersoll-rand-61h150g4",
+      "mode": "remove-dimensioning-flow",
+      "fields": [
+        "demandModel",
+        "workingPressureBar",
+        "image",
+        "editorial",
+        "specifications",
+        "evidence",
+        "fieldSources",
+        "airflowLpm",
+        "demandExplanation"
+      ],
+      "indentation": "\t",
+      "blankLineBeforeExport": true,
+      "before": {
+        "demandModel": "fixed-flow",
+        "workingPressureBar": {
+          "min": 6.2,
+          "typical": 6.2,
+          "max": 6.2
+        },
+        "image": {
+          "src": "/images/products/ingersoll-rand-61h150g4.webp",
+          "alt": "Repères techniques Ingersoll Rand 61H150G4, référence 61H150G4",
+          "sourceUrl": "https://powertools.ingersollrand.com/en-gb/asset-library/#page=13",
+          "sourceLabel": "Carte technique CompatAir, valeurs déclarées par le fabricant ; pas une photographie du produit"
+        },
+        "editorial": {
+          "overview": "Ingersoll Rand 61H150G4, référence 61H150G4. Le tableau fabricant publie 1 132,674 L/min et une plage d’utilisation de 6,2 à 6,2 bar. Puissance publiée : 1.33 hp. Vitesse à vide : 15000 tr/min.",
+          "verifiedFacts": [
+            "Le fabricant donne les performances à 90 psi, avec l’équivalence publiée de 6,2 bar dans les consignes du même catalogue.",
+            "Valeur de la colonne CFM : 40. Conversion en L/min par le facteur 28,316846592 ; arrondi à 0,001 L/min.",
+            "Référence fabricant : 61H150G4.",
+            "Puissance publiée : 1.33 hp.",
+            "Vitesse à vide : 15000 tr/min.",
+            "Échappement : Latéral."
+          ],
+          "limitations": [
+            "Le catalogue est conservé dans la bibliothèque du fabricant ; la disponibilité commerciale du modèle doit être confirmée.",
+            "Les valeurs sont déclarées par le fabricant. Les débits en CFM ne sont pas des mesures indépendantes CompatAir."
+          ]
+        },
+        "specifications": [
+          {
+            "label": "Condition de pression",
+            "value": "Le fabricant donne les performances à 90 psi, avec l’équivalence publiée de 6,2 bar dans les consignes du même catalogue.",
+            "evidenceIds": [
+              "ingersoll-rand-61h150g4-20260926-workingpressurebar-1"
+            ]
+          },
+          {
+            "label": "Condition de consommation",
+            "value": "Valeur de la colonne CFM : 40. Conversion en L/min par le facteur 28,316846592 ; arrondi à 0,001 L/min.",
+            "evidenceIds": [
+              "ingersoll-rand-61h150g4-20260926"
+            ]
+          },
+          {
+            "label": "Puissance publiée",
+            "value": "1.33 hp",
+            "evidenceIds": [
+              "ingersoll-rand-61h150g4-20260926"
+            ]
+          },
+          {
+            "label": "Vitesse à vide",
+            "value": "15000 tr/min",
+            "evidenceIds": [
+              "ingersoll-rand-61h150g4-20260926"
+            ]
+          },
+          {
+            "label": "Échappement",
+            "value": "Latéral",
+            "evidenceIds": [
+              "ingersoll-rand-61h150g4-20260926"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "ingersoll-rand-61h150g4-20260926",
+            "sourceUrl": "https://powertools.ingersollrand.com/en-gb/asset-library/#page=13",
+            "sourceLabel": "Ingersoll Rand, IR Industrial Air Surface Preparation Tool Catalog.pdf, bibliothèque officielle, p. 13, réf. 61H150G4",
+            "sourceType": "manufacturer",
+            "retrievedAt": "2026-09-26",
+            "confidence": "A",
+            "notes": "Valeur de la colonne CFM : 40. Conversion en L/min par le facteur 28,316846592 ; arrondi à 0,001 L/min."
+          },
+          {
+            "id": "ingersoll-rand-61h150g4-20260926-workingpressurebar-1",
+            "sourceUrl": "https://powertools.ingersollrand.com/en-gb/asset-library/#page=26",
+            "sourceLabel": "Ingersoll Rand, IR Industrial Air Surface Preparation Tool Catalog.pdf, bibliothèque officielle, p. 26",
+            "sourceType": "manufacturer",
+            "retrievedAt": "2026-09-26",
+            "confidence": "A",
+            "notes": "Consigne de fonctionnement à 90 psi avec l’équivalence de 6,2 bar, et tableaux de performances à 90 psi."
+          }
+        ],
+        "fieldSources": {
+          "mpn": [
+            "ingersoll-rand-61h150g4-20260926"
+          ],
+          "workingPressureBar": [
+            "ingersoll-rand-61h150g4-20260926-workingpressurebar-1"
+          ],
+          "airflowLpm": [
+            "ingersoll-rand-61h150g4-20260926"
+          ]
+        },
+        "airflowLpm": {
+          "min": 1132.674,
+          "typical": 1132.674,
+          "max": 1132.674
+        }
+      },
+      "after": {
+        "demandModel": "variable-volume",
+        "workingPressureBar": {},
+        "image": {
+          "src": "/images/products/ingersoll-rand-61h150g4.svg",
+          "alt": "Repères techniques Ingersoll Rand 61H150G4, référence 61H150G4",
+          "sourceUrl": "https://irtechpubs.com/ir_pdfs/Tools/Finishing%20-%20Surface%20Prep/Die%20Grinders/16576126_ed1.pdf#page=3",
+          "sourceLabel": "Carte technique CompatAir, valeurs déclarées par le fabricant ; pas une photographie du produit"
+        },
+        "editorial": {
+          "overview": "Meuleuse droite 61H150G4, 15 000 tr/min à vide et pince de 1/4 pouce. La 61H120G4 utilise la même taille de pince à 12 000 tr/min. La vitesse admissible de l’accessoire distingue le choix des deux variantes.",
+          "verifiedFacts": [
+            "Vitesse à vide de la 61H150G4 : 15 000 tr/min.",
+            "Pince de 1/4 pouce.",
+            "Tableau d’installation commun : flexible de 1/2 pouce, raccord d’entrée 3/8 NPT."
+          ],
+          "limitations": [
+            "La notice applicable documente la vitesse à vide et le montage. Le débit en charge et la pression d’essai restent à confirmer.",
+            "Le relevé historique conserve les valeurs de débit et de pression pour la traçabilité."
+          ]
+        },
+        "specifications": [
+          {
+            "label": "Vitesse à vide",
+            "value": "15 000 tr/min",
+            "evidenceIds": [
+              "review-december5-2026-ingersoll-rand-61h150g4"
+            ]
+          },
+          {
+            "label": "Diamètre de pince",
+            "value": "1/4 pouce",
+            "evidenceIds": [
+              "review-december5-2026-ingersoll-rand-61h150g4"
+            ]
+          },
+          {
+            "label": "Diamètre intérieur du flexible préconisé",
+            "value": "1/2 pouce (13 mm)",
+            "evidenceIds": [
+              "review-december5-2026-ingersoll-rand-61h150g4"
+            ]
+          },
+          {
+            "label": "Filetage d’entrée de la notice",
+            "value": "3/8 NPT",
+            "evidenceIds": [
+              "review-december5-2026-ingersoll-rand-61h150g4"
+            ]
+          },
+          {
+            "label": "Condition de pression (relevé historique)",
+            "value": "Le fabricant donne les performances à 90 psi, avec l’équivalence publiée de 6,2 bar dans les consignes du même catalogue.",
+            "evidenceIds": [
+              "ingersoll-rand-61h150g4-20260926-workingpressurebar-1"
+            ]
+          },
+          {
+            "label": "Condition de consommation (relevé historique)",
+            "value": "Valeur de la colonne CFM : 40. Conversion en L/min par le facteur 28,316846592 ; arrondi à 0,001 L/min.",
+            "evidenceIds": [
+              "ingersoll-rand-61h150g4-20260926"
+            ]
+          },
+          {
+            "label": "Puissance publiée (relevé historique)",
+            "value": "1.33 hp",
+            "evidenceIds": [
+              "ingersoll-rand-61h150g4-20260926"
+            ]
+          },
+          {
+            "label": "Vitesse à vide (relevé historique)",
+            "value": "15000 tr/min",
+            "evidenceIds": [
+              "ingersoll-rand-61h150g4-20260926"
+            ]
+          },
+          {
+            "label": "Échappement (relevé historique)",
+            "value": "Latéral",
+            "evidenceIds": [
+              "ingersoll-rand-61h150g4-20260926"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "ingersoll-rand-61h150g4-20260926",
+            "sourceUrl": "https://powertools.ingersollrand.com/en-gb/asset-library/#page=13",
+            "sourceLabel": "Ingersoll Rand, IR Industrial Air Surface Preparation Tool Catalog.pdf, bibliothèque officielle, p. 13, réf. 61H150G4",
+            "sourceType": "manufacturer",
+            "retrievedAt": "2026-09-26",
+            "confidence": "A",
+            "notes": "Valeur de la colonne CFM : 40. Conversion en L/min par le facteur 28,316846592 ; arrondi à 0,001 L/min."
+          },
+          {
+            "id": "ingersoll-rand-61h150g4-20260926-workingpressurebar-1",
+            "sourceUrl": "https://powertools.ingersollrand.com/en-gb/asset-library/#page=26",
+            "sourceLabel": "Ingersoll Rand, IR Industrial Air Surface Preparation Tool Catalog.pdf, bibliothèque officielle, p. 26",
+            "sourceType": "manufacturer",
+            "retrievedAt": "2026-09-26",
+            "confidence": "A",
+            "notes": "Consigne de fonctionnement à 90 psi avec l’équivalence de 6,2 bar, et tableaux de performances à 90 psi."
+          },
+          {
+            "id": "review-december5-2026-ingersoll-rand-61h150g4",
+            "sourceUrl": "https://irtechpubs.com/ir_pdfs/Tools/Finishing%20-%20Surface%20Prep/Die%20Grinders/16576126_ed1.pdf#page=3",
+            "sourceLabel": "Ingersoll Rand, notice 16576126 édition 1, tableau 61H150G4 et installation, p. 2–3",
+            "sourceType": "manual",
+            "sourceRole": "primary",
+            "retrievedAt": "2026-12-05",
+            "confidence": "A",
+            "notes": "Notice intégrale SHA-256 1eb9a3d9ec0b959e5a358ab0b3d325df40bfcf3b8dcefd9d2e607dbfc108b48a. Ligne de cette référence relue avec la variante voisine."
+          }
+        ],
+        "fieldSources": {
+          "mpn": [
+            "review-december5-2026-ingersoll-rand-61h150g4"
+          ],
+          "workingPressureBar": [
+            "review-december5-2026-ingersoll-rand-61h150g4"
+          ],
+          "demandExplanation": [
+            "review-december5-2026-ingersoll-rand-61h150g4"
+          ]
+        },
+        "demandExplanation": "Le débit en charge et sa pression de mesure restent à documenter avant de dimensionner le compresseur pour cet outil."
+      },
+      "beforeFileSha256": "0bfb528d22289b41da588c493f3cf36ebbc323ed1489ede8a8fab66672f2402c",
+      "afterFileSha256": "fbe11474316a236f31c4d8c8260126b1d5ae181c874ba8c8aac79e5f9013fd49",
+      "sources": [
+        {
+          "url": "https://irtechpubs.com/ir_pdfs/Tools/Finishing%20-%20Surface%20Prep/Die%20Grinders/16576126_ed1.pdf#page=3",
+          "sha256": "1eb9a3d9ec0b959e5a358ab0b3d325df40bfcf3b8dcefd9d2e607dbfc108b48a"
+        }
+      ],
+      "neighbors": [
+        "/outils-pneumatiques/ingersoll-rand-61h120g4/"
+      ],
+      "note": "Notice originale Ingersoll Rand 16576126, édition 1, p. 2–3, relue pour la version 61H150G4 sans suffixe EU. Le 61H150G4 donne 15 000 tr/min à vide et une pince de 1/4 pouce, contre 12 000 tr/min et pince identique pour le 61H120G4. La vitesse admissible de l’accessoire distingue le choix. Flexible de 1/2 pouce (13 mm) et entrée 3/8 NPT dans le tableau commun. Le régime et la pression d’essai du débit historique de 40 CFM restent inconnus. Le calcul natif et runtime retourne insufficient_data."
+    },
+    {
+      "path": "/outils-pneumatiques/ingersoll-rand-88s45w109/",
+      "kind": "tools",
+      "id": "ingersoll-rand-88s45w109",
+      "mode": "remove-dimensioning-flow",
+      "fields": [
+        "demandModel",
+        "workingPressureBar",
+        "image",
+        "editorial",
+        "specifications",
+        "evidence",
+        "fieldSources",
+        "airflowLpm",
+        "demandExplanation"
+      ],
+      "indentation": "\t",
+      "blankLineBeforeExport": true,
+      "before": {
+        "demandModel": "fixed-flow",
+        "workingPressureBar": {
+          "min": 6.2,
+          "typical": 6.2,
+          "max": 6.2
+        },
+        "image": {
+          "src": "/images/products/ingersoll-rand-88s45w109.webp",
+          "alt": "Repères techniques Ingersoll Rand 88S45W109, référence 88S45W109",
+          "sourceUrl": "https://powertools.ingersollrand.com/en-gb/asset-library/#page=16",
+          "sourceLabel": "Carte technique CompatAir, valeurs déclarées par le fabricant ; pas une photographie du produit"
+        },
+        "editorial": {
+          "overview": "Ingersoll Rand 88S45W109, référence 88S45W109. Le tableau fabricant publie 1 415,842 L/min et une plage d’utilisation de 6,2 à 6,2 bar. Puissance publiée : 1.5 hp. Vitesse à vide : 4500 tr/min.",
+          "verifiedFacts": [
+            "Le fabricant donne les performances à 90 psi, avec l’équivalence publiée de 6,2 bar dans les consignes du même catalogue.",
+            "Valeur de la colonne CFM : 50. Conversion en L/min par le facteur 28,316846592 ; arrondi à 0,001 L/min.",
+            "Référence fabricant : 88S45W109.",
+            "Puissance publiée : 1.5 hp.",
+            "Vitesse à vide : 4500 tr/min.",
+            "Échappement : Latéral."
+          ],
+          "limitations": [
+            "Le catalogue est conservé dans la bibliothèque du fabricant ; la disponibilité commerciale du modèle doit être confirmée.",
+            "Les valeurs sont déclarées par le fabricant. Les débits en CFM ne sont pas des mesures indépendantes CompatAir."
+          ]
+        },
+        "specifications": [
+          {
+            "label": "Condition de pression",
+            "value": "Le fabricant donne les performances à 90 psi, avec l’équivalence publiée de 6,2 bar dans les consignes du même catalogue.",
+            "evidenceIds": [
+              "ingersoll-rand-88s45w109-20260926-workingpressurebar-1"
+            ]
+          },
+          {
+            "label": "Condition de consommation",
+            "value": "Valeur de la colonne CFM : 50. Conversion en L/min par le facteur 28,316846592 ; arrondi à 0,001 L/min.",
+            "evidenceIds": [
+              "ingersoll-rand-88s45w109-20260926"
+            ]
+          },
+          {
+            "label": "Puissance publiée",
+            "value": "1.5 hp",
+            "evidenceIds": [
+              "ingersoll-rand-88s45w109-20260926"
+            ]
+          },
+          {
+            "label": "Vitesse à vide",
+            "value": "4500 tr/min",
+            "evidenceIds": [
+              "ingersoll-rand-88s45w109-20260926"
+            ]
+          },
+          {
+            "label": "Échappement",
+            "value": "Latéral",
+            "evidenceIds": [
+              "ingersoll-rand-88s45w109-20260926"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "ingersoll-rand-88s45w109-20260926",
+            "sourceUrl": "https://powertools.ingersollrand.com/en-gb/asset-library/#page=16",
+            "sourceLabel": "Ingersoll Rand, IR Industrial Air Surface Preparation Tool Catalog.pdf, bibliothèque officielle, p. 16, réf. 88S45W109",
+            "sourceType": "manufacturer",
+            "retrievedAt": "2026-09-26",
+            "confidence": "A",
+            "notes": "Valeur de la colonne CFM : 50. Conversion en L/min par le facteur 28,316846592 ; arrondi à 0,001 L/min."
+          },
+          {
+            "id": "ingersoll-rand-88s45w109-20260926-workingpressurebar-1",
+            "sourceUrl": "https://powertools.ingersollrand.com/en-gb/asset-library/#page=26",
+            "sourceLabel": "Ingersoll Rand, IR Industrial Air Surface Preparation Tool Catalog.pdf, bibliothèque officielle, p. 26",
+            "sourceType": "manufacturer",
+            "retrievedAt": "2026-09-26",
+            "confidence": "A",
+            "notes": "Consigne de fonctionnement à 90 psi avec l’équivalence de 6,2 bar, et tableaux de performances à 90 psi."
+          }
+        ],
+        "fieldSources": {
+          "mpn": [
+            "ingersoll-rand-88s45w109-20260926"
+          ],
+          "workingPressureBar": [
+            "ingersoll-rand-88s45w109-20260926-workingpressurebar-1"
+          ],
+          "airflowLpm": [
+            "ingersoll-rand-88s45w109-20260926"
+          ]
+        },
+        "airflowLpm": {
+          "min": 1415.842,
+          "typical": 1415.842,
+          "max": 1415.842
+        }
+      },
+      "after": {
+        "demandModel": "variable-volume",
+        "workingPressureBar": {},
+        "image": {
+          "src": "/images/products/ingersoll-rand-88s45w109.svg",
+          "alt": "Repères techniques Ingersoll Rand 88S45W109, référence 88S45W109",
+          "sourceUrl": "https://azure-na-assets.contentstack.com/v3/assets/bltd89674ca5491ef9a/blte6dbd5c79ad00054/680ba1b6653efd0c03719fe6/80152879ed2b.pdf#page=3",
+          "sourceLabel": "Carte technique CompatAir, valeurs déclarées par le fabricant ; pas une photographie du produit"
+        },
+        "editorial": {
+          "overview": "Ponceuse rotative 88S45W109 à plateau de 9 pouces et vitesse libre de 4 500 tr/min, avec broche 5/8–11. La 88S60W107 associe un plateau de 7 pouces à 6 000 tr/min. Le diamètre du plateau et la vitesse admissible orientent le choix du consommable.",
+          "verifiedFacts": [
+            "Plateau de 9 pouces et broche 5/8–11.",
+            "Vitesse à vide : 4 500 tr/min.",
+            "Pression acoustique déclarée : 74,6 dB(A), ISO 15744."
+          ],
+          "limitations": [
+            "La notice applicable documente la vitesse à vide et le montage. Le débit en charge et la pression d’essai restent à confirmer.",
+            "Le relevé historique conserve les valeurs de débit et de pression pour la traçabilité."
+          ]
+        },
+        "specifications": [
+          {
+            "label": "Vitesse à vide",
+            "value": "4 500 tr/min",
+            "evidenceIds": [
+              "review-december5-2026-ingersoll-rand-88s45w109"
+            ]
+          },
+          {
+            "label": "Plateau",
+            "value": "9 pouces",
+            "evidenceIds": [
+              "review-december5-2026-ingersoll-rand-88s45w109"
+            ]
+          },
+          {
+            "label": "Filetage de broche",
+            "value": "5/8–11",
+            "evidenceIds": [
+              "review-december5-2026-ingersoll-rand-88s45w109"
+            ]
+          },
+          {
+            "label": "Pression acoustique d’essai",
+            "value": "74,6 dB(A), ISO 15744",
+            "evidenceIds": [
+              "review-december5-2026-ingersoll-rand-88s45w109"
+            ]
+          },
+          {
+            "label": "Condition de pression (relevé historique)",
+            "value": "Le fabricant donne les performances à 90 psi, avec l’équivalence publiée de 6,2 bar dans les consignes du même catalogue.",
+            "evidenceIds": [
+              "ingersoll-rand-88s45w109-20260926-workingpressurebar-1"
+            ]
+          },
+          {
+            "label": "Condition de consommation (relevé historique)",
+            "value": "Valeur de la colonne CFM : 50. Conversion en L/min par le facteur 28,316846592 ; arrondi à 0,001 L/min.",
+            "evidenceIds": [
+              "ingersoll-rand-88s45w109-20260926"
+            ]
+          },
+          {
+            "label": "Puissance publiée (relevé historique)",
+            "value": "1.5 hp",
+            "evidenceIds": [
+              "ingersoll-rand-88s45w109-20260926"
+            ]
+          },
+          {
+            "label": "Vitesse à vide (relevé historique)",
+            "value": "4500 tr/min",
+            "evidenceIds": [
+              "ingersoll-rand-88s45w109-20260926"
+            ]
+          },
+          {
+            "label": "Échappement (relevé historique)",
+            "value": "Latéral",
+            "evidenceIds": [
+              "ingersoll-rand-88s45w109-20260926"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "ingersoll-rand-88s45w109-20260926",
+            "sourceUrl": "https://powertools.ingersollrand.com/en-gb/asset-library/#page=16",
+            "sourceLabel": "Ingersoll Rand, IR Industrial Air Surface Preparation Tool Catalog.pdf, bibliothèque officielle, p. 16, réf. 88S45W109",
+            "sourceType": "manufacturer",
+            "retrievedAt": "2026-09-26",
+            "confidence": "A",
+            "notes": "Valeur de la colonne CFM : 50. Conversion en L/min par le facteur 28,316846592 ; arrondi à 0,001 L/min."
+          },
+          {
+            "id": "ingersoll-rand-88s45w109-20260926-workingpressurebar-1",
+            "sourceUrl": "https://powertools.ingersollrand.com/en-gb/asset-library/#page=26",
+            "sourceLabel": "Ingersoll Rand, IR Industrial Air Surface Preparation Tool Catalog.pdf, bibliothèque officielle, p. 26",
+            "sourceType": "manufacturer",
+            "retrievedAt": "2026-09-26",
+            "confidence": "A",
+            "notes": "Consigne de fonctionnement à 90 psi avec l’équivalence de 6,2 bar, et tableaux de performances à 90 psi."
+          },
+          {
+            "id": "review-december5-2026-ingersoll-rand-88s45w109",
+            "sourceUrl": "https://azure-na-assets.contentstack.com/v3/assets/bltd89674ca5491ef9a/blte6dbd5c79ad00054/680ba1b6653efd0c03719fe6/80152879ed2b.pdf#page=3",
+            "sourceLabel": "Ingersoll Rand, notice 80152879 édition 2, tableau 88S45W109 et installation, p. 2–3",
+            "sourceType": "manual",
+            "sourceRole": "primary",
+            "retrievedAt": "2026-12-05",
+            "confidence": "A",
+            "notes": "Notice intégrale SHA-256 8aa1bced4dccf40d184e2a2db59cb875efcbb4f93d2c9c6846e78a651067389b. Ligne de cette référence relue avec la variante voisine."
+          }
+        ],
+        "fieldSources": {
+          "mpn": [
+            "review-december5-2026-ingersoll-rand-88s45w109"
+          ],
+          "workingPressureBar": [
+            "review-december5-2026-ingersoll-rand-88s45w109"
+          ],
+          "demandExplanation": [
+            "review-december5-2026-ingersoll-rand-88s45w109"
+          ]
+        },
+        "demandExplanation": "Le débit en charge et sa pression de mesure restent à documenter avant de dimensionner le compresseur pour cet outil."
+      },
+      "beforeFileSha256": "36da504c44060a22cd20df82f13d7c386da0602418d3dbc7b3eba54b78111020",
+      "afterFileSha256": "e1fd93beccc03c40b1203d3b3c050b7a247aae89494d768df1f86cff8c348131",
+      "sources": [
+        {
+          "url": "https://azure-na-assets.contentstack.com/v3/assets/bltd89674ca5491ef9a/blte6dbd5c79ad00054/680ba1b6653efd0c03719fe6/80152879ed2b.pdf#page=3",
+          "sha256": "8aa1bced4dccf40d184e2a2db59cb875efcbb4f93d2c9c6846e78a651067389b"
+        }
+      ],
+      "neighbors": [
+        "/outils-pneumatiques/ingersoll-rand-88s60w107/"
+      ],
+      "note": "Notice originale Ingersoll Rand 80152879, édition 2, p. 2–3, relue sur le rang 88S45W109 sans suffixe EU. Plateau 9 pouces à 4 500 tr/min à vide et broche 5/8–11. La 88S60W107 associe 7 pouces à 6 000 tr/min. Le choix du plateau et de sa vitesse admissible diffère. 74,6 dB(A) de pression acoustique aux conditions ISO 15744 de la notice. Le régime et la pression d’essai du débit historique de 50 CFM restent inconnus. Le moteur natif et le runtime retournent insufficient_data."
+    }
+  ],
+  "evidenceHistoryAppend": {
+    "previousEventCount": 39293,
+    "previousEventsSha256": "5826aa7b53882a8450614597c4be32768b803e08e263510889594794829454a6",
+    "addedEvents": 5
+  }
+}
