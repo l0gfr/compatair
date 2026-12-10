@@ -296,6 +296,27 @@ describe('installed dependency security boundaries', () => {
 		assert.ok(stringifyAnimation({ name: 'fade', duration: 'calc(1s + var(--delay, 200ms))' }).includes('calc(1s + var(--delay, 200ms))'));
 	});
 
+	it('uses the patched selector parser through SVGO and css-select', () => {
+		for (const chain of [['svgo'], ['svgo', 'css-select']]) {
+			checkInstalledDependency('astro/package.json', chain, 'css-what', `
+				assert.equal(installedVersion('css-what'), '8.1.0');
+				const selector = 'g > rect.accent';
+				assert.deepEqual(library.parse(library.stringify(library.parse(selector))), library.parse(selector));
+				assert.throws(() => library.parse('g > ['), Error);
+			`);
+		}
+	});
+
+	it('still applies valid styles through the Astro SVG optimizer', async () => {
+		const { svgoOptimizer } = await import('astro/config');
+		const svg = '<svg xmlns="http://www.w3.org/2000/svg"><style>g > rect.accent{fill:#123456}</style><g><rect class="accent" width="10" height="6"/><circle r="2"/></g></svg>';
+		const optimizer = svgoOptimizer({ plugins: ['inlineStyles'] });
+		const optimized = await optimizer.optimize(svg, 'security-test.svg');
+
+		assert.match(optimized, /<rect\b[^>]*style="fill:#123456"/);
+		assert.match(optimized, /<circle r="2"\/>/);
+	});
+
 	it('uses fixed dependency versions and rejects spoofed proxy ranges and oversized source-map offsets', () => {
 		checkInstalledDependency('@lhci/cli/package.json', ['express'], 'proxy-addr', `
 			assert.equal(installedVersion('proxy-addr'), '2.0.8');

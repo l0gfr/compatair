@@ -18,6 +18,7 @@ const EXPECTED_OVERRIDES = new Map([
   ['basic-ftp', '6.2.6'],
   ['body-parser@1', '1.20.9'],
   ['compression', '1.8.2'],
+  ['css-what', '8.1.0'],
   ['devalue', '6.0.3'],
   ['fast-uri', '3.1.9'],
   ['http-cache-semantics', '4.3.0'],
