@@ -362,15 +362,44 @@ test('post-commit marker or cleanup failures leave the healthy activation commit
 	const start = deploy.lastIndexOf('\nprintf \'%s\\n\' "$release_id" > "$deployed_sha"');
 	assert(start > 0);
 	const tail = deploy.slice(start).replaceAll('/opt/compatair/node/bin/node', '/bin/bash "$TEST_NODE"');
-	for (const failingCommand of ['record', 'prune']) {
+	const failures = [
+		['record', /retention skipped/, 'record\nretain-code\n'],
+		['prune', /retention failed and requires review/, 'record\nprune\nretain-code\n'],
+		['retain-code', /verified release remains active/, 'record\nprune\nretain-code\n'],
+	];
+	for (const [failingCommand, warning, calls] of failures) {
 		const root = fixture();
 		const fakeNode = join(root, 'node');
 		writeFileSync(fakeNode, '#!/bin/sh\nprintf "%s\\n" "$2" >> "$TEST_CALLS"\nif [ "$2" = "$TEST_FAILURE" ]; then exit 42; fi\n', { mode: 0o755 });
-		const script = `set -Eeuo pipefail\nactivation_pending=true\ndeployment_profile=production\nprevious_release_id=${sha(1)}\nrelease_id=${sha(0)}\ndeploy_root="$TEST_ROOT"\ndeployed_sha="$TEST_ROOT/DEPLOYED_SHA"\nretention_helper=unused\narchive="$TEST_ROOT/archive.tar.xz"\ntrap 'if [[ "$activation_pending" == true ]]; then printf rollback > "$TEST_ROOT/rolled-back"; fi' EXIT\n${tail}`;
-		const result = spawnSync('/bin/bash', ['-c', script], { encoding: 'utf8', env: { ...process.env, TEST_ROOT: root, TEST_NODE: fakeNode, TEST_CALLS: join(root, 'calls'), TEST_FAILURE: failingCommand } });
+		mkdirSync(join(root, 'deploy'));
+		writeFileSync(join(root, 'deploy', 'retain-code-release.py'), `import os
+import sys
+from pathlib import Path
+
+assert sys.argv[1:] == [os.environ['TEST_RELEASE']]
+with Path(os.environ['TEST_CALLS']).open('a') as calls:
+    calls.write('retain-code\\n')
+sys.exit(42 if os.environ['TEST_FAILURE'] == 'retain-code' else 0)
+`);
+		const script = `set -Eeuo pipefail
+script_dir="$TEST_ROOT"
+activation_pending=true
+deployment_profile=production
+previous_release_id=${sha(1)}
+release_id="$TEST_RELEASE"
+deploy_root="$TEST_ROOT"
+deployed_sha="$TEST_ROOT/DEPLOYED_SHA"
+retention_helper=unused
+archive="$TEST_ROOT/archive.tar.xz"
+trap 'if [[ "$activation_pending" == true ]]; then printf rollback > "$TEST_ROOT/rolled-back"; fi' EXIT
+${tail}`;
+		const result = spawnSync('/bin/bash', ['-c', script], {
+			encoding: 'utf8',
+			env: { ...process.env, TEST_ROOT: root, TEST_RELEASE: sha(0), TEST_NODE: fakeNode, TEST_CALLS: join(root, 'calls'), TEST_FAILURE: failingCommand },
+		});
 		assert.equal(result.status, 0, result.stderr);
 		assert.equal(existsSync(join(root, 'rolled-back')), false);
-		assert.match(result.stderr, failingCommand === 'record' ? /retention skipped/ : /retention failed/);
-		assert.equal(readFileSync(join(root, 'calls'), 'utf8'), failingCommand === 'record' ? 'record\n' : 'record\nprune\n');
+		assert.match(result.stderr, warning);
+		assert.equal(readFileSync(join(root, 'calls'), 'utf8'), calls);
 	}
 });
