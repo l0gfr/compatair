@@ -1024,7 +1024,7 @@ for (const file of htmlFiles) {
 	}
 	for (const match of html.matchAll(/(?:href|src)="(\/[^\"]*)"/g)) {
 		const value = match[1].split(/[?#]/)[0];
-		if (!value || value.startsWith('//') || value.startsWith('/_assets/') || value.startsWith('/images/') || value === '/favicon.svg' || value === '/favicon.ico') continue;
+		if (!value || value.startsWith('//') || value.startsWith('/images/') || value === '/favicon.svg' || value === '/favicon.ico') continue;
 		if (value.startsWith('/go/')) continue;
 		const local = value.endsWith('/') ? value : value.match(/\.[a-z0-9]+$/i) ? value : `${value}/`;
 		if (!sitePaths.has(local) && !artifactPaths.has(value) && !archivePaths.has(value) && !['/robots.txt', '/sitemap-index.xml', '/.well-known/security.txt'].includes(value)) errors.push(`${label}: lien interne introuvable ${value}`);
