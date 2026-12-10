@@ -242,7 +242,10 @@ if [[ "$deployment_profile" == production && "$activation_committed" == true && 
 	# Retention runs only after all smokes and the commit point. Its failure must
 	# never roll back a healthy activation or discard the preceding rollback.
 	if /opt/compatair/node/bin/node "$retention_helper" record "$deploy_root" "$previous_release_id" "$release_id"; then
-		if ! /opt/compatair/node/bin/node "$retention_helper" prune "$deploy_root" --artifacts "$(dirname -- "$archive")" --apply; then
+		if ! /opt/compatair/node/bin/node "$retention_helper" prune-transfers "$deploy_root" "$(dirname -- "$archive")"; then
+			echo "Release activated; transfer package cleanup failed and requires review" >&2
+		fi
+		if ! /opt/compatair/node/bin/node "$retention_helper" prune "$deploy_root" --apply; then
 			echo "Release activated; retention failed and requires review" >&2
 		fi
 	else

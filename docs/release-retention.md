@@ -23,6 +23,23 @@ cohérents. Si l'enregistrement ou la purge échoue après le commit, la version
 saine reste active et une erreur est signalée pour intervention. Un marqueur
 ancien lié à une autre version courante interdit toute purge ultérieure.
 
+Après la même validation, `prune-transfers` retire les paquets de transfert
+obsolètes et leurs sommes de contrôle. Il conserve les paquets de la production
+et des deux retours arrière suivis par `RELEASE_RETENTION.json` et
+`RELEASE_TRANSFER_RETENTION.json`. Le deuxième retour arrière provient du
+marqueur cohérent de l’activation précédente. En l’absence de deux retours
+arrière vérifiables, la purge attend le prochain déploiement distinct.
+
+Avant de retirer un paquet, la purge vérifie les empreintes des trois paquets
+à garder. Elle exige que la release correspondant au paquet à retirer soit
+encore installée, avec son catalogue, et qu’elle reste dans la rétention native.
+Le deuxième retour arrière reste protégé même s’il est plus ancien que les
+cinq releases habituelles. La purge contrôle les métadonnées du catalogue sans
+ouvrir la base. Le lot du 27 septembre 2026 (`8a44bd7dcb64c037de310363c10db1236927bc36`)
+reste protégé, y compris ses variantes et sommes de contrôle.
+Le journal du déploiement indique les trois SHA vérifiés, les fichiers de ce
+lot encore présents et les octets alloués des paquets retirés.
+
 Après la vérification HTTPS du SHA et la fin du garde de rollback, le compte
 `compatair-deploy` archive les modules MCP et les scripts d’exploitation, les
 scripts et feuilles de style Astro, et le code des widgets dans
@@ -82,7 +99,7 @@ l'état du serveur ; la commande effective revalide l'inventaire sous verrou.
 ## Validation
 
 ```sh
-node --test scripts/prune-releases.node-test.mjs
+node --test scripts/prune-releases.node-test.mjs scripts/prune-transfer-packages.node-test.mjs
 python3 scripts/retain-code-release.test.py
 bash -n scripts/deploy-remote.sh scripts/rollback-remote.sh
 ```

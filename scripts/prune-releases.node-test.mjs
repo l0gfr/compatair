@@ -351,9 +351,10 @@ test('deployment and rollback hold the common lock, and cleanup follows the succ
 		assert.match(script, /with-lock "\$deploy_root" -- \/bin\/bash "\$0" "\$@"/);
 		assert(script.indexOf('check "$deploy_root"') < script.indexOf('ln -sfn "$release"'));
 	}
-	assert(deploy.lastIndexOf('activation_pending=false') < deploy.indexOf('prune "$deploy_root" --artifacts'));
+	assert(deploy.indexOf('activation_committed=true') < deploy.indexOf('prune-transfers "$deploy_root"'));
 	assert(deploy.indexOf('run_public_smoke "$release_id"') < deploy.indexOf('activation_committed=true'));
-	assert.match(deploy, /if ! .*prune "\$deploy_root" --artifacts .* --apply; then/);
+	assert(deploy.indexOf('prune-transfers "$deploy_root"') < deploy.indexOf('prune "$deploy_root" --apply'));
+	assert.doesNotMatch(deploy, /prune "\$deploy_root" --artifacts/);
 	assert.match(readFileSync(new URL('../.github/workflows/deploy-production.yml', import.meta.url), 'utf8'), /scripts\/prune-releases\.mjs \\/);
 });
 
@@ -364,8 +365,9 @@ test('post-commit marker or cleanup failures leave the healthy activation commit
 	const tail = deploy.slice(start).replaceAll('/opt/compatair/node/bin/node', '/bin/bash "$TEST_NODE"');
 	const failures = [
 		['record', /retention skipped/, 'record\nretain-code\n'],
-		['prune', /retention failed and requires review/, 'record\nprune\nretain-code\n'],
-		['retain-code', /verified release remains active/, 'record\nprune\nretain-code\n'],
+		['prune-transfers', /transfer package cleanup failed/, 'record\nprune-transfers\nprune\nretain-code\n'],
+		['prune', /retention failed and requires review/, 'record\nprune-transfers\nprune\nretain-code\n'],
+		['retain-code', /verified release remains active/, 'record\nprune-transfers\nprune\nretain-code\n'],
 	];
 	for (const [failingCommand, warning, calls] of failures) {
 		const root = fixture();
