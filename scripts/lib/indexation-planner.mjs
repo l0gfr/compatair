@@ -113,18 +113,27 @@ export function analyzeCandidates(candidates, admitted, policy, { onProgress } =
 	return analyzed;
 }
 
-function diverseSelection(entries, limit, share) {
+function diverseSelection(entries, limit, share, preferredPaths) {
 	const groups = new Map();
-	for (const entry of entries) {
-		if (!groups.has(entry.topic)) groups.set(entry.topic, []);
-		groups.get(entry.topic).push(entry);
+	for (const { path, topic } of entries) {
+		if (!groups.has(topic)) groups.set(topic, { qualified: [], pending: [], count: 0 });
+		const group = groups.get(topic);
+		const queue = preferredPaths.has(path) ? group.qualified : group.pending;
+		queue.push(path);
 	}
 	const selected = [];
 	const perTopic = Math.max(1, Math.ceil(limit * share));
-	for (let round = 0; round < perTopic && selected.length < limit; round += 1) {
-		for (const group of groups.values()) {
-			if (selected.length >= limit) break;
-			if (group[round]) selected.push(group[round].path);
+	for (const queue of ['qualified', 'pending']) {
+		const eligible = [...groups.values()].filter(group => group[queue].length && group.count < perTopic);
+		for (let round = 0; round < perTopic && selected.length < limit; round += 1) {
+			for (const group of eligible) {
+				if (selected.length === limit) return selected;
+				const path = group[queue][round];
+				if (path && group.count < perTopic) {
+					selected.push(path);
+					group.count += 1;
+				}
+			}
 		}
 	}
 	return selected;
@@ -153,7 +162,9 @@ export function planIndexation({ candidates, baseline, previous, policy, now = n
 	}));
 	const selected = [];
 	if (allowRelease && !policy.paused && ready) for (const family of daily ? ['guides', 'compressors', 'tools'] : ['catalog', 'guides']) {
-		selected.push(...diverseSelection(analyzed.filter((entry) => (daily ? candidateQuotaGroup(entry.path) : entry.family) === family && !admitted.has(entry.path) && !held.has(entry.path) && !reserved.has(entry.path) && !entry.reason).sort((a, b) => Number(preferred.has(b.path)) - Number(preferred.has(a.path))), limits[family], policy.maximumTopicShare));
+		const eligible = analyzed.filter((entry) => (daily ? candidateQuotaGroup(entry.path) : entry.family) === family
+			&& !admitted.has(entry.path) && !held.has(entry.path) && !reserved.has(entry.path) && !entry.reason);
+		selected.push(...diverseSelection(eligible, limits[family], policy.maximumTopicShare, preferred));
 	}
 	// Apply explicit editorial approval only after the ordinary quota/diversity
 	// selection. Rejected or deferred pages never select replacement candidates.

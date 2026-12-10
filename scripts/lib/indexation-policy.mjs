@@ -4,6 +4,7 @@ export const INDEXATION_MANIFEST_PATH = '/data/indexation.json';
 export const MAX_INDEXATION_ARTIFACT_AGE_MS = 86_400_000;
 export const INDEXATION_TIME_ZONE = 'Europe/Paris';
 const dailyGroups = ['guides', 'compressors', 'tools'];
+const maximumDailyProductAdmissions = 2_000;
 const dayFormatter = new Intl.DateTimeFormat('en-CA', { timeZone: INDEXATION_TIME_ZONE, year: 'numeric', month: '2-digit', day: '2-digit' });
 const pathPattern = /^\/(?:[a-z0-9-]+\/)*$/;
 
@@ -21,7 +22,8 @@ export function candidateQuotaGroup(path) {
 
 function validateDailyLimits(limits) {
 	if (!limits || Object.keys(limits).length !== dailyGroups.length
-		|| dailyGroups.some(group => !Number.isInteger(limits[group]) || limits[group] < 1 || limits[group] > 500)) throw new Error('Plafonds quotidiens invalides.');
+		|| dailyGroups.some(group => !Number.isSafeInteger(limits[group]) || limits[group] < 1)
+		|| limits.guides > 500 || limits.compressors + limits.tools > maximumDailyProductAdmissions) throw new Error('Plafonds quotidiens invalides.');
 }
 
 export function validateSupplementalPublication(value) {
@@ -74,15 +76,18 @@ export function assertSupplementalPublicationBase(previous, candidate, policy) {
  for (const batch of added) {
   const sameDay = previous.batches.filter(entry => indexationDay(new Date(entry.openedAt)) === batch.publicationDay);
   if (sameDay.length && !batch.supplementalPublication) throw new Error('Lot supplémentaire sans autorisation explicite.');
-  if (!batch.supplementalPublication) continue;
-  const authorization = validateSupplementalPublication(batch.supplementalPublication);
-  if (authorization.sourceReleaseSha !== previous.gitSha || !sameDay.length
-   || authorization.publicationDay !== batch.publicationDay || Date.parse(authorization.authorizedAt) > Date.parse(batch.openedAt)
-   || sameDay.some(entry => entry.supplementalPublication)
-   || (policy && !isDeepStrictEqual(authorization, policy.supplementalPublication))) throw new Error('Base ou autorisation du lot complémentaire divergente.');
+  if (batch.supplementalPublication) {
+   const authorization = validateSupplementalPublication(batch.supplementalPublication);
+   if (authorization.sourceReleaseSha !== previous.gitSha || !sameDay.length
+    || authorization.publicationDay !== batch.publicationDay || Date.parse(authorization.authorizedAt) > Date.parse(batch.openedAt)
+    || sameDay.some(entry => entry.supplementalPublication)
+    || (policy && !isDeepStrictEqual(authorization, policy.supplementalPublication))) throw new Error('Base ou autorisation du lot complémentaire divergente.');
+  }
+  if (policy?.schemaVersion === 2 && !isDeepStrictEqual(batch.dailyLimits, policy.dailyLimits)) throw new Error('Plafonds du lot différents de la politique.');
+  if (batch.publicationDay === undefined) continue;
   validateDailyLimits(batch.dailyLimits);
   const paths = sameDay.flatMap(entry => entry.paths).concat(batch.paths);
-  if (new Set(paths).size !== paths.length) throw new Error('URL déjà ouverte dans le complément.');
+  if (new Set(paths).size !== paths.length) throw new Error('URL présente plusieurs fois dans les admissions du jour.');
   for (const group of dailyGroups) if (paths.filter(path => candidateQuotaGroup(path) === group).length > batch.dailyLimits[group]) throw new Error('Quota quotidien dépassé (cumulé).');
  }
 }

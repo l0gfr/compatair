@@ -116,6 +116,21 @@ describe('bounded planner preserves the pinned admission decisions', () => {
 });
 
 describe('automatic progressive indexation', () => {
+	it('exhausts qualified candidates before other topics while enforcing the topic cap', () => {
+		const catalog = Array.from({ length: 9 }, (_, i) => candidate(i, 'catalog'));
+		for (const i of [0, 1, 2, 3]) catalog[i].topic = 'same-brand-and-kind';
+		const preferredPaths = [0, 1, 2, 4].map(i => catalog[i].path);
+		const result = plan({
+			candidates: catalog,
+			policy: { ...policy, stages: [{ catalog: 4, guides: 5 }], maximumTopicShare: 0.5 },
+			preferredPaths,
+		});
+		const released = result.report.filter(entry => entry.status === 'released').map(entry => entry.path);
+		expect(released).toHaveLength(4);
+		expect(released).toEqual(expect.arrayContaining([catalog[0].path, catalog[1].path, catalog[4].path]));
+		expect(released).not.toContain(catalog[2].path);
+		expect(released).not.toContain(catalog[3].path);
+	});
 	it('caps guides and catalog separately and keeps thousands of new pages out', () => {
 		const result = plan({ candidates: [...candidates, ...Array.from({ length: 1000 }, (_, i) => candidate(i, 'catalog'))] });
 		expect(result.report.filter((entry) => entry.status === 'released' && entry.family === 'guides')).toHaveLength(5);

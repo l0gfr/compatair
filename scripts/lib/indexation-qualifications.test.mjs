@@ -92,7 +92,7 @@ describe('reusable factual qualifications', () => {
   const hash = await qualificationRulesHash(process.cwd());
   expect(hash).toMatch(/^[a-f0-9]{64}$/);
   expect(await qualificationRulesHash(process.cwd())).toBe(hash);
-  expect(JSON.parse(await readFile('config/indexation-policy.json', 'utf8')).dailyLimits).toEqual(policy.dailyLimits);
+  expect(JSON.parse(await readFile('config/indexation-policy.json', 'utf8')).dailyLimits).toEqual({ guides: 10, compressors: 400, tools: 1600 });
  });
 });
 

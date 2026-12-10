@@ -4,8 +4,8 @@
   "timeZone": "Europe/Paris",
   "dailyLimits": {
     "guides": 10,
-    "compressors": 100,
-    "tools": 400
+    "compressors": 400,
+    "tools": 1600
   },
   "maximumTopicShare": 0.25,
   "similarityThreshold": 0.82,

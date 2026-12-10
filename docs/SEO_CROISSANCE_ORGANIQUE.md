@@ -12,25 +12,23 @@ Les URL déjà indexables sont conservées : la base initiale contient les 4 373
 
 La publication concurrente de 55 nouveaux guides en `4870e1e` est enregistrée séparément comme transition initiale. Elle ne contourne pas les quotas : ces 55 ajouts restent candidats, dont 5 admis au premier lot et 50 en attente. Ils ont été temporairement exposés comme indexables avant l’activation du contrôle ; le prochain déploiement demandera donc leur exclusion temporaire, sans garantie de prise en compte immédiate par Google. Les bibliothèques et leur pagination restent ouvertes.
 
-## Rythme automatique
+## Rythme de publication
 
-Depuis le 31 octobre 2026, les plafonds demandés sont de 10 guides, 100 compresseurs et 400 outils par jour. Les plafonds précédents restent conservés dans chaque lot historique. Ils sont communs à tous les imports, pas renouvelés par fichier, marque ou commande de build.
+Depuis le 10 décembre 2026, un lot manuel peut ouvrir jusqu’à 2 000 fiches produit par jour. Le plafond des guides est de 10. Les plafonds appliqués aux lots antérieurs restent inscrits dans leur historique. Les imports, les marques et les nouvelles commandes de build partagent les mêmes plafonds.
 
 | Famille | Nouvelles pages par jour au maximum |
 | --- | ---: |
 | Guides | 10 |
-| Compresseurs | 100 |
-| Outils pneumatiques | 400 |
+| Compresseurs | 400 |
+| Outils pneumatiques | 1 600 |
 
 Un seul lot peut s’ouvrir par jour civil dans le fuseau `Europe/Paris`, y compris aux changements d’heure. Le délai historique de huit jours est remplacé par ce calendrier quotidien. Les anciennes admissions restent conservées. Un quota inutilisé n’est transféré ni à une autre famille ni au lendemain. Si les contrôles ne laissent pas assez de candidats, le lot est plus petit.
 
-Un même groupe ne peut occuper plus de 25 % de son quota, arrondi à l’entier supérieur : marque et catégorie pour les fiches, catégorie éditoriale et premier métier déclaré pour les guides. Cela limite chaque groupe à trois guides, vingt-cinq compresseurs ou cent outils dans le lot quotidien. Le rapprochement avec le panel éditorial figé de 100 requêtes donne une priorité explicite, puis l’ancienneté départage les candidats. Ce rapprochement est une hypothèse éditoriale ; aucune demande, position ni audience mesurée n’est inventée.
+Un même groupe peut occuper au plus 25 % du quota de sa famille, arrondi à l’entier supérieur. Pour les fiches, le groupe associe marque et catégorie. Pour les guides, il associe catégorie éditoriale et premier métier déclaré. Chaque groupe peut donc apporter jusqu’à trois guides, cent compresseurs ou quatre cents outils par jour. Le plan donne d’abord la priorité aux qualifications en cours de validité dans ces limites. Le panel éditorial figé de 100 requêtes et l’ancienneté départagent les candidats.
 
 Le build lit `/data/indexation.json` et `/data/release.json` sur le site public. Il part du dernier lot réellement déployé. Plusieurs builds locaux n’épuisent pas des quotas et ne débloquent pas plusieurs lots. Après plusieurs semaines d’arrêt, un seul lot peut s’ouvrir au build suivant : aucun rattrapage cumulatif.
 
-Le site étant statique, l’ouverture suivante intervient au prochain build et déploiement d’un jour encore disponible, avec une nouvelle révision immuable. L’automatisation Codex « Publier les lots SEO CompatAir » contrôle chaque jour à 20 h 15 (heure locale) si un lot est éligible. Elle ne lance une publication que si aucun lot n’a déjà été ouvert ce jour, si des pages passent les contrôles et si aucune autre publication n’est en cours. Elle utilise un checkout isolé de la révision déjà publiée, conserve les validations de production et vérifie ensuite les directives réellement servies. Un commit vide donne une nouvelle identité à la release lorsque seul le lot d’indexation évolue. Aucun quota n’est cumulé après une interruption.
-
-Cette automatisation locale requiert le Mac allumé et l’application Codex ouverte ; ses passages utilisent le quota Codex. Elle ne génère aucun contenu et ne lance aucune recherche IA récurrente ni demande d’indexation Google. Une publication ordinaire peut faire progresser la file uniquement avec une revue éditoriale versionnée du lot exact. En cas de pause, de file vide, de journée déjà consommée ou de contrôle en échec, aucun lot supplémentaire n’est publié.
+Le site ouvre le lot lors d’un déploiement manuel, à partir d’une révision immuable et d’une revue éditoriale versionnée des URL exactes. L’automatisation Codex « Publier les lots SEO CompatAir » est en pause. L’activation exige un jour éligible, la disponibilité de la production et la réussite des contrôles. La vérification publique confirme ensuite le SHA déployé et les directives effectivement servies.
 
 Ces plafonds sont des réglages internes modifiables dans `config/indexation-policy.json`, pas des seuils de sécurité Google. La montée suit les lots publiés et les contrôles techniques ; elle ne prétend pas lire automatiquement les signaux Search Console. `paused: true` suspend les nouvelles admissions à partir du prochain déploiement tout en conservant les URL déjà admises.
 

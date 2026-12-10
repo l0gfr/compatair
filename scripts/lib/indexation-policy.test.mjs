@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { createIndexationPolicy, validateHeldPaths, validateManifest } from './indexation-policy.mjs';
+import { assertSupplementalPublicationBase, createIndexationPolicy, validateHeldPaths, validateManifest, validatePolicy } from './indexation-policy.mjs';
 
 const now = new Date('2026-10-07T12:00:00Z');
 const baseline = { schemaVersion: 1, sourceSha: 'a'.repeat(40), paths: ['/', '/guides/baseline/', '/quel-compresseur-pour/baseline-tool/'] };
@@ -54,5 +54,41 @@ describe('validated editorial hold projection in the public manifest', () => {
 		expect(createIndexationPolicy(baseline, current)('/outils-pneumatiques/alias/')).toBe(false);
 		expect(createIndexationPolicy(baseline, current)('/outils-pneumatiques/admitted/')).toBe(true);
 		expect(() => validateManifest({ ...current, heldPaths: [...current.heldPaths, '/outils-pneumatiques/admitted/'] }, baseline, now)).toThrow('canonique');
+	});
+});
+
+describe('2,000 daily product admissions', () => {
+	const dailyLimits = { guides: 10, compressors: 400, tools: 1600 };
+	const policy = { schemaVersion: 2, paused: false, timeZone: 'Europe/Paris', dailyLimits, maximumTopicShare: 0.25, similarityThreshold: 0.82, containmentThreshold: 0.92 };
+	const previous = { ...manifest, batches: [], pending: [] };
+	const batch = {
+		...manifest.batches[0], dailyLimits,
+		paths: [
+			...Array.from({ length: 400 }, (_, i) => '/compresseurs/qualified-' + i + '/'),
+			...Array.from({ length: 1600 }, (_, i) => '/outils-pneumatiques/qualified-' + i + '/'),
+			'/guides/qualified/',
+		],
+	};
+	const release = { ...previous, batches: [batch] };
+
+	it('accepts 400 compressors and 1,600 tools with a separate guide quota', () => {
+		expect(validatePolicy(policy)).toEqual(policy);
+		expect(validateManifest(release, baseline, now)).toEqual(release);
+		expect(() => assertSupplementalPublicationBase(previous, release, policy)).not.toThrow();
+	});
+
+	it('rejects a product quota above 2,000 at policy, manifest and activation time', () => {
+		const invalidLimits = { ...dailyLimits, tools: 1601 };
+		const oversized = { ...previous, batches: [{ ...batch, dailyLimits: invalidLimits }] };
+		expect(() => validatePolicy({ ...policy, dailyLimits: invalidLimits })).toThrow('Plafonds quotidiens invalides');
+		expect(() => validateManifest(oversized, baseline, now)).toThrow('Plafonds quotidiens invalides');
+		expect(() => assertSupplementalPublicationBase(previous, oversized)).toThrow('Plafonds quotidiens invalides');
+	});
+
+	it('keeps family counts and the policy split at the deployment checkpoint', () => {
+		const wrongLimits = { ...previous, batches: [{ ...batch, dailyLimits: { ...dailyLimits, compressors: 401, tools: 1599 } }] };
+		const wrongPaths = { ...previous, batches: [{ ...batch, paths: [...batch.paths, '/compresseurs/extra/'] }] };
+		expect(() => assertSupplementalPublicationBase(previous, wrongLimits, policy)).toThrow('différents de la politique');
+		expect(() => assertSupplementalPublicationBase(previous, wrongPaths)).toThrow('Quota quotidien dépassé');
 	});
 });
