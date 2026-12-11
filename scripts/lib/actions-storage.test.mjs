@@ -2,6 +2,15 @@ import { describe, expect, it } from 'vitest';
 import { planActionsStorage, planCodeqlCacheCleanup } from './actions-storage.mjs';
 
 const shas = ['a', 'b', 'c', 'd'].map((value) => value.repeat(40));
+
+function trapCache(id, language, version, createdAt) {
+	const sha = id.toString(16).padStart(40, '0');
+	return {
+		id, key: `codeql-trap-1-${version}-${language}-${sha}`, ref: 'refs/heads/main',
+		size_in_bytes: 50 * 2 ** 20, created_at: createdAt,
+	};
+}
+
 function fixture() {
 	const runs = shas.map((head_sha, id) => ({ id, head_sha, head_branch: 'main', status: 'completed', conclusion: 'success', created_at: `2026-09-${26 - id}T00:00:00Z` }));
 	const artifacts = runs.flatMap((run) => ['compatair-production-', 'lighthouse-production-', 'compatair-invariants-', 'source-anomalies-', 'lighthouse-summary-production-'].map((prefix) => ({
@@ -97,10 +106,14 @@ describe('bounded Actions storage cleanup', () => {
 	it('preserves production, rollback, signed invariants and source/security evidence', () => {
 		const input = fixture();
 		input.artifacts.push({ id: 99, name: 'sarif-artifact', workflow_run: input.runs[2] });
+		input.caches.push(
+			trapCache(500, 'javascript', '2.27.6', input.runs[0].created_at),
+			trapCache(501, 'javascript', '2.27.6', input.runs[1].created_at),
+		);
 		const plan = planActionsStorage(input);
 		expect(plan.protectedShas).toEqual(shas.slice(0, 2));
 		expect(plan.deleteArtifacts.map((artifact) => artifact.name)).toEqual(shas.slice(2).flatMap((sha) => [`compatair-production-${sha}`, `lighthouse-production-${sha}`]));
-		expect(plan.deleteCaches.map((cache) => cache.id)).toEqual([2, 3, 4]);
+		expect(plan.deleteCaches.map((cache) => cache.id)).toEqual([2, 3, 4, 501]);
 	});
 	it('refuses cleanup when the live SHA, production archive or rollback identity is unavailable', () => {
 		expect(() => planActionsStorage({ ...fixture(), liveSha: shas[1] })).toThrow(/Live release/);
@@ -193,4 +206,43 @@ describe('bounded CodeQL overlay caches', () => {
   expect(planCodeqlCacheCleanup([row,{...row,id:2}],now)).toEqual([]);
   expect(planCodeqlCacheCleanup([row,{...row,created_at:'2026-10-28T08:00:00Z'}],now)).toEqual([]);
  });
+});
+
+describe('CodeQL TRAP cache retention', () => {
+	const now = Date.parse('2026-12-11T14:00:00Z');
+	const newestDate = '2026-12-11T13:24:10.297209Z';
+	const olderDate = '2026-12-10T18:04:44.151726Z';
+
+	it('keeps the newest cache per language across CLI upgrades, including a large TRAP cache', () => {
+		const oldJavaScript = trapCache(1, 'javascript', '2.27.5', olderDate);
+		const latestJavaScript = { ...trapCache(2, 'javascript', '2.27.6', newestDate), size_in_bytes: 300 * 2 ** 20 };
+		const oldPython = trapCache(3, 'python', '2.27.6', olderDate);
+		const latestPython = trapCache(4, 'python', '2.27.6', newestDate);
+		expect(planCodeqlCacheCleanup([oldJavaScript, latestPython, oldPython, latestJavaScript], now))
+			.toEqual([oldJavaScript, oldPython]);
+	});
+
+	it('preserves non-main refs, unrecognized TRAP formats and other caches', () => {
+		const rewritePair = (transform) => [
+			transform(trapCache(1, 'javascript', '2.27.6', olderDate)),
+			transform(trapCache(2, 'javascript', '2.27.6', newestDate)),
+		];
+		for (const transform of [
+			(row) => ({ ...row, ref: 'refs/pull/42/merge' }),
+			(row) => ({ ...row, key: row.key.replace('codeql-trap-1-', 'codeql-trap-2-') }),
+			(row) => ({ ...row, key: row.key.replace('-javascript-', '-unknown-') }),
+			(row) => ({ ...row, key: row.key.slice(0, -1) }),
+			(row) => ({ ...row, key: 'dependency-cache' }),
+		]) {
+			expect(planCodeqlCacheCleanup(rewritePair(transform), now)).toEqual([]);
+		}
+	});
+
+	it('preserves a group with conflicting IDs, invalid dates or a tie for newest', () => {
+		const old = trapCache(1, 'javascript', '2.27.6', olderDate);
+		const latest = trapCache(2, 'javascript', '2.27.6', newestDate);
+		expect(planCodeqlCacheCleanup([old, latest, { ...old, key: 'dependency-cache' }], now)).toEqual([]);
+		expect(planCodeqlCacheCleanup([old, { ...latest, created_at: 'invalid' }], now)).toEqual([]);
+		expect(planCodeqlCacheCleanup([old, { ...latest, created_at: olderDate }], now)).toEqual([]);
+	});
 });

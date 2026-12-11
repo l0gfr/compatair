@@ -7,13 +7,15 @@ function timestamp(value) {
 	return Number.isFinite(parsed) && new Date(parsed).toISOString().slice(0, 19) === value.slice(0, 19) ? parsed : NaN;
 }
 
-// Overlay bases are disposable accelerators, never security evidence. Group by
-// language across CLI upgrades so old versions cannot accumulate indefinitely.
-export function planCodeqlCacheCleanup(caches, now = Date.now()) {
+const codeqlOverlayCachePattern = /^codeql-overlay-base-database-\d+-[A-Za-z0-9]+-(javascript|python)-\d+\.\d+\.\d+-[a-f0-9]{40}-\d+-\d+$/;
+const codeqlTrapCachePattern = /^codeql-trap-1-\d+\.\d+\.\d+-(actions|cpp|csharp|go|java|javascript|python|ruby|rust|swift)-[a-f0-9]{40}$/;
+
+function planCodeqlCacheFamily(caches, keyPattern, now, maxNewestBytes) {
 	const groups = new Map();
 	for (const cache of caches) {
-		const match = /^codeql-overlay-base-database-\d+-[A-Za-z0-9]+-(javascript|python)-\d+\.\d+\.\d+-[a-f0-9]{40}-\d+-\d+$/.exec(cache.key);
-		if (!match || cache.ref !== 'refs/heads/main') continue;
+		if (cache.ref !== 'refs/heads/main' || typeof cache.key !== 'string') continue;
+		const match = keyPattern.exec(cache.key);
+		if (!match) continue;
 		const group = groups.get(match[1]) ?? [];
 		group.push(cache);
 		groups.set(match[1], group);
@@ -25,10 +27,17 @@ export function planCodeqlCacheCleanup(caches, now = Date.now()) {
 			&& Number.isFinite(timestamp(cache.created_at)) && timestamp(cache.created_at) <= now)) return [];
 		group.sort((a, b) => timestamp(b.created_at) - timestamp(a.created_at));
 		if (group.length > 1 && timestamp(group[0].created_at) === timestamp(group[1].created_at)) return [];
-		// Keep only a bounded latest base. If it is oversized, keep no stale
-		// fallback: CodeQL performs its normal full analysis on a cache miss.
-		return group.filter((cache, index) => index > 0 || cache.size_in_bytes > 256 * 2 ** 20);
+		return group.filter((cache, index) => index > 0 || cache.size_in_bytes > maxNewestBytes);
 	});
+}
+
+export function planCodeqlCacheCleanup(caches, now = Date.now()) {
+	// Group each family by language across CLI upgrades. The latest overlay
+	// can exceed its size limit, in which case CodeQL runs a full analysis.
+	return [
+		...planCodeqlCacheFamily(caches, codeqlOverlayCachePattern, now, 256 * 2 ** 20),
+		...planCodeqlCacheFamily(caches, codeqlTrapCachePattern, now, Infinity),
+	];
 }
 
 // Only generated release archives, full Lighthouse reports and disposable CodeQL
