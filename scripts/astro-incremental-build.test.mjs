@@ -9,6 +9,48 @@ import { expect, it } from 'vitest';
 const run = promisify(execFile);
 const astro = dirname(createRequire(import.meta.url).resolve('astro/package.json'));
 
+const fixtureConfig = `import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const generatedCss = fileURLToPath(new URL('./src/generated.css', import.meta.url));
+const cssInput = new URL('./src/fixture.css', import.meta.url);
+const cssPostByOutput = new Map();
+
+// The stylesheet contents change after the prerender dependency graph sees the placeholder.
+const lateStyles = {
+	name: 'test:late-styles',
+	configResolved(config) {
+		cssPostByOutput.set(resolve(config.root, config.build.outDir),
+			config.plugins.find((plugin) => plugin.name === 'vite:css-post'));
+	},
+	resolveId(id) {
+		if (id === 'virtual:fixture.css') return generatedCss;
+	},
+	load(id) {
+		if (id === generatedCss) return 'h1 {}';
+	},
+	async renderChunk(_, chunk, output) {
+		if (!(generatedCss in chunk.modules)) return;
+		const { transform } = cssPostByOutput.get(output.dir);
+		const handle = typeof transform === 'function' ? transform : transform.handler;
+		await handle.call(this, readFileSync(cssInput, 'utf8'), generatedCss);
+	},
+};
+
+export default {
+	output: 'static',
+	experimental: { incrementalBuild: true },
+	build: { assets: '_assets', inlineStylesheets: 'never' },
+	integrations: [{
+		name: 'test:page-script',
+		hooks: {
+			'astro:config:setup': ({ injectScript }) => injectScript('page', "import '/src/fixture.js';"),
+		},
+	}],
+	vite: { plugins: [lateStyles], build: { assetsInlineLimit: 0 } },
+};`;
+
 async function buildAndCheckAssets(root, expectRestoredPage = false) {
 	const dist = join(root, 'dist');
 	await rm(dist, { recursive: true, force: true });
@@ -44,7 +86,10 @@ async function buildAndCheckAssets(root, expectRestoredPage = false) {
 	return { updated, retained };
 }
 
-it('restores a cached Astro page and keeps every CSS and JS reference valid after either source changes', async () => {
+it.each([
+	['stylesheet', 'src/fixture.css', 'h1 { color: blue }'],
+	['script', 'src/fixture.js', 'document.documentElement.dataset.probe = "second";'],
+])('keeps every generated HTML asset reference valid after changing the %s', async (asset, input, content) => {
 	const root = await mkdtemp(join(tmpdir(), 'compatair-incremental-build-'));
 	try {
 		const pages = join(root, 'src/pages');
@@ -54,23 +99,15 @@ it('restores a cached Astro page and keeps every CSS and JS reference valid afte
 		await mkdir(join(root, 'node_modules'));
 		await symlink(astro, join(root, 'node_modules/astro'), 'dir');
 		await writeFile(join(root, 'package.json'), '{"type":"module"}');
-		await writeFile(join(root, 'astro.config.mjs'), [
-			'export default {',
-			'  output: "static",',
-			'  experimental: { incrementalBuild: true },',
-			'  build: { assets: "_assets", inlineStylesheets: "never" },',
-			'  vite: { build: { assetsInlineLimit: 0 } },',
-			'};',
-		].join('\n'));
+		await writeFile(join(root, 'astro.config.mjs'), fixtureConfig);
 		await writeFile(join(pages, '[slug].astro'), [
 			'---',
-			'import "../fixture.css";',
+			'import "virtual:fixture.css";',
 			'export function getStaticPaths() {',
 			'  return [{ params: { slug: "update" }, cacheKey: "update" }];',
 			'}',
 			'---',
 			'<h1>Page with assets</h1>',
-			'<script src="../fixture.js"></script>',
 		].join('\n'));
 		await writeFile(join(pages, 'retained/[slug].astro'), [
 			'---',
@@ -80,24 +117,22 @@ it('restores a cached Astro page and keeps every CSS and JS reference valid afte
 			'}',
 			'---',
 			'<h1>Page retained from cache</h1>',
-			'<script src="../../retained.js"></script>',
 		].join('\n'));
 		await writeFile(join(root, 'src/retained.css'), 'h1 { color: green }');
-		await writeFile(join(root, 'src/retained.js'), 'document.documentElement.dataset.retained = "unchanged";');
 		await writeFile(css, 'h1 { color: red }');
 		await writeFile(js, 'document.documentElement.dataset.probe = "first";');
 
 		const cold = await buildAndCheckAssets(root);
+		await writeFile(join(root, input), content);
+		const rebuilt = await buildAndCheckAssets(root, asset === 'stylesheet');
+		expect(rebuilt.updated[asset]).not.toBe(cold.updated[asset]);
 
-		await writeFile(css, 'h1 { color: blue }');
-		const afterCss = await buildAndCheckAssets(root, true);
-		expect(afterCss.updated.stylesheet).not.toBe(cold.updated.stylesheet);
-		expect(afterCss.retained).toEqual(cold.retained);
-
-		await writeFile(js, 'document.documentElement.dataset.probe = "second";');
-		const afterJs = await buildAndCheckAssets(root, true);
-		expect(afterJs.updated.script).not.toBe(afterCss.updated.script);
-		expect(afterJs.retained).toEqual(cold.retained);
+		if (asset === 'stylesheet') {
+			expect(rebuilt.retained).toEqual(cold.retained);
+		} else {
+			expect(rebuilt.retained.script).toBe(rebuilt.updated.script);
+			expect(await buildAndCheckAssets(root, true)).toEqual(rebuilt);
+		}
 	} finally {
 		await rm(root, { recursive: true, force: true });
 	}
