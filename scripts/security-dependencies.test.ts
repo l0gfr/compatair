@@ -272,7 +272,7 @@ describe('installed dependency security boundaries', () => {
 		const { renderJSX } = await import(pathToFileURL(root.resolve('astro/runtime/server/jsx.js')).href);
 		const { stringifyAnimation } = await import(pathToFileURL(root.resolve('astro/runtime/server/transition.js')).href);
 
-		assert.equal(manifest.version, '7.4.7');
+		assert.equal(manifest.version, '7.5.0');
 		const maliciousTag = 'div/onmouseover="globalThis.__compatairInjected=true"';
 		const dynamicTag = String(await renderJSX({ pathname: '/security-fixture' }, jsx(maliciousTag, { children: 'safe' })));
 		assert.equal(dynamicTag, '<div>safe</div>');

@@ -14,7 +14,9 @@ const puppeteer = createRequire(lighthouse.resolve('puppeteer-core/package.json'
 const bidi = createRequire(puppeteer.resolve('chromium-bidi'));
 const consumerPath = await realpath(bidi.resolve('zod'));
 const directPath = await realpath(rootRequire.resolve('zod'));
-const astroPath = await realpath(createRequire(rootRequire.resolve('astro/package.json')).resolve('zod'));
+const astro = createRequire(rootRequire.resolve('astro/package.json'));
+const astroPath = await realpath(astro.resolve('zod'));
+const vitePluginPath = await realpath(createRequire(astro.resolve('@astrojs/vite-plugin-astro')).resolve('zod'));
 const sitemapPath = await realpath(createRequire(rootRequire.resolve('@astrojs/sitemap/package.json')).resolve('zod'));
 const workspaceText = await readFile(new URL('pnpm-workspace.yaml', root), 'utf8');
 const lockText = await readFile(new URL('pnpm-lock.yaml', root), 'utf8');
@@ -36,7 +38,10 @@ const fixture = {
 		{ version: '4.6.7', entryPath: sitemapPath, files: Object.fromEntries(await Promise.all(
 			Object.keys(ZOD_OFFICIAL_COLLECTION_FILES).map(async (name) => [name, await readFile(join(dirname(sitemapPath), name))]),
 		)) },
-	], consumerPath, directPath, astroPath, sitemapPath,
+		{ version: '4.6.7', entryPath: vitePluginPath, files: Object.fromEntries(await Promise.all(
+			Object.keys(ZOD_OFFICIAL_COLLECTION_FILES).map(async (name) => [name, await readFile(join(dirname(vitePluginPath), name))]),
+		)) },
+	], consumerPath, directPath, astroPath, sitemapPath, vitePluginPath,
 };
 const advisory = { packageName: 'zod', severity: 'high', title: 'Zod can exhaust memory while validating oversized constrained collections', url: 'https://github.com/advisories/GHSA-mrhx-c7xc-m3w5', ghsaId: 'GHSA-mrhx-c7xc-m3w5', vulnerableVersionRanges: ['< 4.6.6'], firstPatchedVersions: ['4.6.6'], queriedVersions: ['3.25.76', '4.4.3', '4.6.7'] };
 
@@ -78,6 +83,13 @@ describe('attested Zod collection corrections for both patched versions', () => 
 		['unpatched direct lock edge', (f) => { f.lockfile.importers['.'].dependencies.zod.version = '4.4.3'; }],
 		['unexpected consumer edge', (f) => { f.lockfile.snapshots['other@1'] = { dependencies: { zod: '4.6.7' } }; }],
 		['different Astro resolution', (f) => { f.astroPath = directPath; }],
+		['different Astro Vite plugin resolution', (f) => { f.vitePluginPath = directPath; }],
+		['unpatched Astro Vite plugin edge', (f) => {
+			Object.entries(f.lockfile.snapshots).find(([name]) => name.startsWith('@astrojs/vite-plugin-astro@'))[1].dependencies.zod = '3.25.76';
+		}],
+		['missing Astro Vite plugin edge', (f) => {
+			delete Object.entries(f.lockfile.snapshots).find(([name]) => name.startsWith('@astrojs/vite-plugin-astro@'))[1].dependencies.zod;
+		}],
 		['different sitemap resolution', (f) => { f.sitemapPath = directPath; }],
 		['unexpected sitemap edge', (f) => { Object.entries(f.lockfile.snapshots).find(([name]) => name.startsWith('@astrojs/sitemap@'))[1].dependencies.zod = f.lockfile.importers['.'].dependencies.zod.version; }],
 	])('fails closed for %s', (_, mutate) => {

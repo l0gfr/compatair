@@ -18,8 +18,6 @@ const catalogSnapshot = createCatalogSnapshot({ compressors, tools, toolTaxonomy
 const scope = catalogSnapshot.scope;
 const verdictSnapshot = getCurrentVerdictAudit();
 const formatNumber = (value: number) => value.toLocaleString('fr-FR');
-// Astro ne déclare pas encore l’attribut natif loading sur les vidéos.
-const lazyVideoAttributes = { loading: 'lazy' };
 ---
 
 <BaseLayout title="CompatAir : quel compresseur pour vos outils ?" description="Vérifiez si un compresseur peut alimenter vos outils pneumatiques : débit restitué (FAD), pression, sources constructeur et données manquantes visibles.">
@@ -105,7 +103,7 @@ const lazyVideoAttributes = { loading: 'lazy' };
 					<summary>Démonstration vidéo</summary>
 					<p id="home-demo-description">Identifier une référence et vérifier une configuration.</p>
 					<div class="home-video-stage" data-home-video-stage>
-						<video data-home-video controls preload="none" {...lazyVideoAttributes} width="1920" height="1080" playsinline aria-label="Démonstration de CompatAir" aria-describedby="home-demo-description">
+						<video data-home-video controls preload="none" loading="lazy" width="1920" height="1080" playsinline aria-label="Démonstration de CompatAir" aria-describedby="home-demo-description">
 							<source src="/media/compatair-parcours-utilisateur-complet.mp4" type="video/mp4" />
 							Votre navigateur ne permet pas de lire cette vidéo.
 						</video>

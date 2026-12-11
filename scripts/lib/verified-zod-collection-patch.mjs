@@ -132,7 +132,7 @@ function yamlValue(value) {
 	return parsed.toJS();
 }
 
-export function validateZodCollectionPatch({ packageJson, workspace, lockfile, patch, patchV4, installedCopies, consumerPath, directPath, astroPath, sitemapPath }) {
+export function validateZodCollectionPatch({ packageJson, workspace, lockfile, patch, patchV4, installedCopies, consumerPath, directPath, astroPath, sitemapPath, vitePluginPath }) {
 	const fail = (reason) => { throw new Error(`Correctif Zod non attesté: ${reason}`); };
 	for (const [definition, bytes] of [[ZOD_COLLECTION_PATCH, patch], [ZOD4_COLLECTION_PATCH, patchV4]]) {
 		const declaration = workspace.patchedDependencies?.[definition.reference];
@@ -146,7 +146,12 @@ export function validateZodCollectionPatch({ packageJson, workspace, lockfile, p
 	if (lockfile.packages['zod@4.6.7'].resolution?.integrity !== 'sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==') fail('intégrité du paquet officiel');
 	const snapshots = Object.keys(lockfile.snapshots ?? {}).filter((key) => key.startsWith('zod@')).sort();
 	if (JSON.stringify(snapshots) !== JSON.stringify([`zod@${patchedVersion}`, `zod@${patchedV4Version}`, 'zod@4.6.7'].sort())) fail('copies verrouillées');
-	const expectedConsumers = new Map([['chromium-bidi@', patchedVersion], ['astro@', '4.6.7'], ['@astrojs/sitemap@', '4.6.7']]);
+	const expectedConsumers = new Map([
+		['chromium-bidi@', patchedVersion],
+		['astro@', '4.6.7'],
+		['@astrojs/sitemap@', '4.6.7'],
+		['@astrojs/vite-plugin-astro@', '4.6.7'],
+	]);
 	const seenConsumers = new Set();
 	for (const [name, snapshot] of Object.entries(lockfile.snapshots ?? {})) {
 		for (const dependencies of [snapshot.dependencies, snapshot.optionalDependencies]) {
@@ -173,7 +178,13 @@ export function validateZodCollectionPatch({ packageJson, workspace, lockfile, p
 			if (!copy.files?.[name] || digest(copy.files[name]) !== hash) fail(`copie installée ${name}`);
 		}
 	}
-	for (const [version, path, label] of [['3.25.76', consumerPath, 'chromium-bidi'], ['4.4.3', directPath, 'directe'], ['4.6.7', astroPath, 'Astro'], ['4.6.7', sitemapPath, 'sitemap']]) {
+	for (const [version, path, label] of [
+		['3.25.76', consumerPath, 'chromium-bidi'],
+		['4.4.3', directPath, 'directe'],
+		['4.6.7', astroPath, 'Astro'],
+		['4.6.7', sitemapPath, 'sitemap'],
+		['4.6.7', vitePluginPath, 'plugin Vite Astro'],
+	]) {
 		if (!installedCopies.some(copy => copy.version === version && copy.entryPath === path)) fail(`résolution ${label}`);
 	}
 	return ZOD_COLLECTION_PATCH_ATTESTATION;
@@ -197,7 +208,9 @@ export async function attestInstalledZodCollectionPatch({ root, workspace, lockf
 	const bidiRequire = createRequire(puppeteerRequire.resolve('chromium-bidi'));
 	const consumerPath = await realpath(bidiRequire.resolve('zod'));
 	const directPath = await realpath(rootRequire.resolve('zod'));
-	const astroPath = await realpath(createRequire(rootRequire.resolve('astro/package.json')).resolve('zod'));
+	const astroRequire = createRequire(rootRequire.resolve('astro/package.json'));
+	const astroPath = await realpath(astroRequire.resolve('zod'));
+	const vitePluginPath = await realpath(createRequire(astroRequire.resolve('@astrojs/vite-plugin-astro')).resolve('zod'));
 	const sitemapPath = await realpath(createRequire(rootRequire.resolve('@astrojs/sitemap/package.json')).resolve('zod'));
 	const store = join(root, 'node_modules', '.pnpm');
 	const installedCopies = [];
@@ -219,6 +232,6 @@ export async function attestInstalledZodCollectionPatch({ root, workspace, lockf
 		workspace: yamlValue(workspace), lockfile: yamlValue(lockfile),
 		patch: await readFile(join(root, ZOD_COLLECTION_PATCH.patchPath)),
 		patchV4: await readFile(join(root, ZOD4_COLLECTION_PATCH.patchPath)),
-		installedCopies, consumerPath, directPath, astroPath, sitemapPath,
+		installedCopies, consumerPath, directPath, astroPath, sitemapPath, vitePluginPath,
 	});
 }
