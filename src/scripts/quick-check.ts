@@ -1,5 +1,5 @@
 import type { Compressor, ToolProfile } from '../domain/catalog';
-import { checkProducts, relatedProducts } from '../domain/catalog-client';
+import { checkProducts, relatedProducts } from '../domain/quick-catalog';
 import { activities, basis, describePair, example, ratedFlow, sampleMachines } from '../domain/quick-check';
 import { readTrials, storeTrials, trialLimit } from '../domain/trials';
 import { attachSearch, homeDestination, searchForm } from './quick-search';

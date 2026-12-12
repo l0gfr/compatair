@@ -1,4 +1,4 @@
-import { suggestProducts } from '../domain/catalog-client';
+import { suggestProducts } from '../domain/quick-catalog';
 import { button, category, el, icon, link, path, photo, title, type Product } from './quick-view';
 
 type Options = {

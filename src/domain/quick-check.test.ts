@@ -4,7 +4,7 @@ import rawMachine from '../data/products/compressors/einhell-te-ac-430-90-10';
 import tooSmall from '../data/products/compressors/einhell-tc-ac-190-24-8';
 import missingCycle from '../data/products/compressors/einhell-tc-ac-420-50-10-v';
 import { compressorSchema, toolProfileSchema } from './catalog';
-import { checkProducts, relatedProducts, suggestProducts } from './catalog-client';
+import { checkProducts, relatedProducts, suggestProducts } from './quick-catalog';
 import { CALCULATION_VERSION } from '../../server/air-sizing.mjs';
 import { describePair, example, ratedFlow } from './quick-check';
 import { readTrials, storeTrials, trialLimit } from './trials';
