@@ -70,15 +70,13 @@ const verifiedDateLabel = verifiedAt.split('-').reverse().join('/');
 				{ label: 'Réserve proposée', value: marginTarget !== undefined ? `${marginTarget} L/min` : 'À calculer selon l’usage', detail: marginTarget !== undefined ? 'Consommation publiée + 25 %' : usageLabel },
 				{ label: 'Qualité des données', value: sourceQualityLabel(tool.confidence), detail: `Grade technique ${tool.confidence}` },
 			]}
-			actions={incompleteFlow ? [
-				{ href: '#donnees-techniques', label: 'Voir les données et leurs limites', primary: true },
-				{ href: relatedGuide, label: 'Lire le guide métier' },
-			] : fixedFlow ? [
-				{ href: `/quel-compresseur-pour/${tool.slug}/`, label: 'Voir les compresseurs proches du besoin', primary: true },
-				{ href: `/calculateur/#outil=${tool.id}`, label: 'Affiner avec mon usage' },
-			] : [
-				{ href: `/calculateur/#outil=${tool.id}`, label: 'Renseigner mon usage', primary: true },
-				{ href: relatedGuide, label: 'Lire le guide métier' },
+			actions={[
+				{ href: `/#duo?outil=${tool.id}`, label: 'Vérifier avec mon compresseur', primary: true },
+				incompleteFlow
+					? { href: '#donnees-techniques', label: 'Voir les données et leurs limites' }
+					: fixedFlow
+						? { href: `/quel-compresseur-pour/${tool.slug}/`, label: 'Trouver un compresseur' }
+						: { href: `/calculateur/#outil=${tool.id}`, label: 'Renseigner mon usage' },
 			]}
 		/>
 

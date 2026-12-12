@@ -10,7 +10,7 @@ import ContextHelp from './ContextHelp.astro';
 				<label for="scanner-identifier">Numéro indiqué sur l’étiquette</label>
 				<input id="scanner-identifier" data-identifier type="text" maxlength="160" autocomplete="off" list="scanner-photo-candidates" placeholder="Ex. 4010393 ou 4006825597295" aria-describedby="scanner-identifier-help" required />
 				<datalist id="scanner-photo-candidates" data-photo-candidates></datalist>
-				<small id="scanner-identifier-help" data-candidate-origin>Saisissez la référence fabricant, le MPN, l’EAN, le GTIN ou un SKU distributeur documenté.</small>
+				<small id="scanner-identifier-help" data-candidate-origin>Référence fabricant, numéro sous le code-barres ou code distributeur.</small>
 			</div>
 			<button class="button primary" type="submit" data-scanner-submit>Identifier la référence</button>
 		</div>
@@ -55,7 +55,10 @@ import ContextHelp from './ContextHelp.astro';
 				</div>
 				<p data-match-detail></p>
 			</div>
-			<a class="button" data-product-link href="/">Voir la fiche et ses sources</a>
+			<div class="scanner-duo-actions">
+				<a class="button primary" href="/#duo" data-quick-duo>Vérifier mon duo</a>
+				<a class="button" data-product-link href="/">Voir la fiche et ses sources</a>
+			</div>
 		</header>
 
 		<nav class="result-local-nav" aria-label="Navigation dans la réponse">
@@ -131,6 +134,7 @@ import ContextHelp from './ContextHelp.astro';
 	type ResultCard = { product: ResultProduct; type: 'compressor' | 'tool'; result: CompatibilityResult; requiredPressureBar?: number; qualityGrade?: ResultProduct['confidence'] };
 
 	const root = document.querySelector<HTMLElement>('[data-scanner]');
+	const previous = new URLSearchParams(location.hash.slice(1));
 	const form = root?.querySelector<HTMLFormElement>('[data-scanner-form]');
 	const photo = root?.querySelector<HTMLInputElement>('[data-photo]');
 	const readPhoto = root?.querySelector<HTMLButtonElement>('[data-read-photo]');
@@ -379,6 +383,12 @@ import ContextHelp from './ContextHelp.astro';
 		const verifiedAt = sourceDates.at(-1) ?? product.evidence.map((source) => source.retrievedAt).sort().at(-1);
 		setText('[data-source-verified]', verifiedAt ? `Source constructeur vérifiée le ${new Intl.DateTimeFormat('fr-FR', { dateStyle: 'long' }).format(new Date(`${verifiedAt}T12:00:00Z`))}` : 'Date de vérification indisponible');
 		query<HTMLAnchorElement>('[data-product-link]')?.setAttribute('href', linkFor(match.type, product.slug));
+		const pair = new URLSearchParams();
+		const partner = match.type === 'tool' ? 'compresseur' : 'outil';
+		const previousId = previous.get(partner);
+		if (previousId && /^[a-z0-9-]{1,160}$/.test(previousId) && previousId !== product.id) pair.set(partner, previousId);
+		pair.set(match.type === 'tool' ? 'outil' : 'compresseur', product.id);
+		query<HTMLAnchorElement>('[data-quick-duo]')?.setAttribute('href', `/#duo?${pair}`);
 		const publishedNeedLabel = publishedNeed(product, match.type);
 		let journeyCompressorIds: string[] = [];
 		let journeyConfiguration: string | undefined;
@@ -519,3 +529,7 @@ import ContextHelp from './ContextHelp.astro';
 	queueMicrotask(restoreScannerResult);
 	window.addEventListener('pageshow', restoreScannerResult);
 </script>
+
+<style>
+	.scanner-duo-actions { display: grid; gap: .6rem; }
+</style>

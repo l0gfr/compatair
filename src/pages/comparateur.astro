@@ -11,22 +11,26 @@ import { compressorDisplayName, compressorOilLabel } from '../domain/product-dis
 	<div class="decision-page compare-page-shell">
 		<section class="decision-hero">
 			<div class="container decision-hero-grid">
-				<div class="decision-hero-copy"><p class="decision-index">03 / Comparer les solutions</p><h1>Comparer des compresseurs</h1><p>Ajoutez les références par marque, modèle, MPN, EAN/GTIN ou SKU distributeur sourcé. CompatAir aligne les caractéristiques publiées, distingue le débit aspiré du débit restitué et laisse chaque information manquante visible.</p><div class="decision-hero-points"><span>2 à 3 modèles</span><span>Débits avec pression</span><span>Qualité des sources</span></div></div>
-				<DecisionHeroVisual mode="compare" />
+				<div class="decision-hero-copy">
+					<h1>Comparer des compresseurs</h1>
+					<p>Comparez les débits à la même pression, la cuve et le cycle de service de deux ou trois modèles.</p>
+					<a class="button" href="/#comparer">Comparer pour mon outil →</a>
+				</div>
+				<details class="compare-explainer"><summary>Comment lire les débits ?</summary><DecisionHeroVisual mode="compare" /></details>
 			</div>
 		</section>
 
 		<section class="section compare-workspace-section" data-compare-page data-ui-state="idle">
 			<div class="container">
-				<header class="decision-section-head"><p class="decision-index">Sélection</p><h2>Ajoutez uniquement les modèles qui vous intéressent.</h2><p>Une sélection transmise depuis le scanner est déjà remplie. Sinon, recherchez une référence exacte ci-dessous.</p></header>
+				<h2 class="sr-only">Choisir les modèles</h2>
 				<div class="compare-workspace">
 					<form class="compare-search-panel" id="compare-form" data-compare-form aria-describedby="compare-search-help compare-error">
-						<label for="compare-search">Marque, modèle, MPN, EAN/GTIN ou SKU</label>
+						<label for="compare-search">Marque, modèle ou référence</label>
 						<div><input id="compare-search" data-compare-search type="search" list="compare-compressors" autocomplete="off" placeholder="Ex. Metabo Basic 250 ou 601532000" aria-describedby="compare-search-help" /><button class="button primary" type="submit">Ajouter</button></div>
-						<small id="compare-search-help">La référence brute est acceptée. CompatAir exige une correspondance exacte.</small>
+						<small id="compare-search-help">Vous pouvez aussi saisir le numéro sous le code-barres.</small>
 						<p class="form-error" id="compare-error" role="alert" aria-atomic="true" data-compare-error hidden></p>
 					</form>
-					<aside class="compare-rule"><span>Règle de lecture</span><strong>Comparer n’est pas classer.</strong><p>Cette page ne désigne pas un «&nbsp;meilleur&nbsp;» produit. Elle rend les écarts techniques et documentaires lisibles pour votre usage.</p><a href="/calculateur/">Vérifier un besoin précis →</a></aside>
+					<aside class="compare-rule"><span>Règle de lecture</span><strong>Regardez la pression indiquée</strong><p>Cette page ne désigne pas un «&nbsp;meilleur&nbsp;» produit. Elle rend les écarts techniques et documentaires lisibles pour votre usage.</p><a href="/calculateur/">Vérifier un besoin précis →</a></aside>
 				</div>
 
 				<section class="compare-selection" id="compare-selection" aria-labelledby="compare-selection-title">
@@ -423,3 +427,16 @@ import { compressorDisplayName, compressorOilLabel } from '../domain/product-dis
 		void initializeContext();
 	</script>
 </BaseLayout>
+
+<style>
+	.compare-page-shell .decision-hero { padding-block: clamp(1.25rem, 3vw, 2rem); background: #f6f8f2; }
+	.compare-page-shell .decision-hero-grid { align-items: center; gap: 1.5rem; }
+	.compare-page-shell .decision-hero-copy h1 { font: 780 clamp(2rem,4vw,3.35rem)/1.08 "Manrope Variable", sans-serif; letter-spacing: -.05em; }
+	.compare-page-shell .decision-hero-copy p { margin-block: 1rem; font-size: 1.05rem; }
+	.compare-explainer summary { color: var(--brand-dark); font-weight: 720; cursor: pointer; }
+	.compare-page-shell .compare-workspace-section { padding-top: 1.5rem; }
+	@media (max-width: 760px) {
+		.compare-page-shell .decision-hero-copy p { margin-block: .6rem; font-size: .97rem; }
+		.compare-page-shell .decision-hero-grid { gap: .75rem; }
+	}
+</style>

@@ -1,4 +1,5 @@
 ---
+import QuickCheck from '../components/QuickCheck.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
 import { CATALOG_VERIFIED_AT, compressors, tools } from '../data/catalog';
@@ -21,27 +22,21 @@ const formatNumber = (value: number) => value.toLocaleString('fr-FR');
 ---
 
 <BaseLayout title="CompatAir : quel compresseur pour vos outils ?" description="Vérifiez si un compresseur peut alimenter vos outils pneumatiques : débit restitué (FAD), pression, sources constructeur et données manquantes visibles.">
-	<div class="home-canvas">
-		<section class="home-hero">
+	<QuickCheck />
+	<div class="home-canvas" data-home-resources>
+		<section class="home-directory" aria-label="Tout le catalogue">
 			<div class="container">
-				<div class="home-hero-copy">
-					<h1>Quel compresseur pour vos <em>outils pneumatiques&nbsp;?</em></h1>
-					<p class="home-lead">Comparez le besoin en air de vos outils aux caractéristiques publiées des compresseurs.</p>
-					<div class="actions home-primary-actions">
-						<a class="button primary" href="/calculateur/">Vérifier la compatibilité</a>
-						<a class="button" href="/scanner/">Identifier une référence</a>
-					</div>
-					<nav class="home-shortcuts" aria-label="Autres outils CompatAir">
-						<a href="/comparateur/">Comparer des compresseurs</a>
-						<a href="/recherche/">Chercher un modèle</a>
-						<a href="/pcp/">PCP et haute pression</a>
-						<a href="/guides/professionnels/">Guides pour les professionnels</a>
-					</nav>
-				</div>
 				<nav class="home-catalog-counts" aria-label="Catalogues et guides">
 					<a href="/compresseurs/"><strong>{formatNumber(compressors.length)}</strong><span>compresseurs</span></a>
 					<a href="/outils-pneumatiques/"><strong>{formatNumber(tools.length)}</strong><span>outils pneumatiques</span></a>
 					<a href="/guides/"><strong>{formatNumber(allGuides.length)}</strong><span>guides techniques</span></a>
+				</nav>
+				<nav class="home-shortcuts" aria-label="Autres outils CompatAir">
+					<a href="/calculateur/">Calculateur avancé</a>
+					<a href="/comparateur/">Comparer des compresseurs</a>
+					<a href="/recherche/">Chercher un modèle</a>
+					<a href="/pcp/">PCP et haute pression</a>
+					<a href="/guides/professionnels/">Guides pour les professionnels</a>
 				</nav>
 			</div>
 		</section>
@@ -115,13 +110,9 @@ const formatNumber = (value: number) => value.toLocaleString('fr-FR');
 </BaseLayout>
 
 <style>
-	.home-canvas { --home-paper: #f3f0e8; --home-ink: #102a20; --home-line: rgba(16, 42, 32, .18); background: var(--home-paper); }
-	.home-hero { padding: clamp(2rem, 5vw, 4.5rem) 0 0; background: radial-gradient(circle at 15% 4%, rgba(211, 235, 86, .16), transparent 24rem), #f7f4ec; }
-	.home-hero-copy { max-width: 58rem; padding-bottom: clamp(2rem, 4vw, 3.5rem); }
-	.home-hero-copy h1 { margin: 0; color: var(--home-ink); font-size: clamp(2.3rem, 5.3vw, 4.4rem); font-weight: 480; line-height: 1.05; letter-spacing: -.035em; text-wrap: balance; }
-	.home-hero-copy h1 em { color: var(--brand); font-weight: inherit; }
-	.home-lead { max-width: 42rem; margin: 1.25rem 0 0; color: #455c51; font-size: 1.06rem; line-height: 1.6; }
-	.home-primary-actions { margin-top: 1.5rem; }
+	.home-canvas { --home-paper: #f7f9f4; --home-ink: #102a20; --home-line: rgba(16, 42, 32, .18); background: var(--home-paper); }
+	.home-directory { background: white; padding-bottom: 1.5rem; }
+	.home-directory .container { width: min(1200px, 88%); }
 	.home-shortcuts { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; margin-top: 1rem; }
 	.home-shortcuts a { display: inline-flex; align-items: center; min-height: 44px; color: var(--brand-dark); font-size: .85rem; text-underline-offset: .2em; }
 	.home-catalog-counts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-block: 1px solid var(--home-line); }
@@ -135,12 +126,6 @@ const formatNumber = (value: number) => value.toLocaleString('fr-FR');
 	.home-section-head h2 { margin: 0; color: var(--home-ink); font-size: clamp(1.8rem, 3.3vw, 2.7rem); font-weight: 500; line-height: 1.15; }
 	.home-section-head > a { display: inline-flex; align-items: center; gap: .6rem; min-height: 44px; color: var(--brand-dark); font-size: .9rem; font-weight: 750; text-underline-offset: .2em; }
 	.home-reading-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); border-block: 1px solid var(--home-line); }
-	.home-lead-story { padding: 1.6rem 2rem 1.6rem 0; border-right: 1px solid var(--home-line); }
-	.home-lead-story > p:first-child, .home-story-list article p { margin: 0 0 .6rem; color: var(--brand-dark); font-size: .75rem; }
-	.home-lead-story h3 { margin: 0 0 .9rem; font-size: clamp(1.65rem, 3vw, 2.4rem); font-weight: 500; line-height: 1.15; }
-	.home-lead-story h3 a, .home-story-list h3 a { color: var(--home-ink); text-decoration: none; }
-	.home-lead-story h3 a:hover, .home-story-list h3 a:hover { text-decoration: underline; text-underline-offset: .15em; }
-	.home-lead-story > p:last-child { margin-bottom: 0; color: #455c51; }
 	.home-story-list { display: grid; align-content: start; padding-left: 2rem; }
 	.home-story-list article { padding: 1.3rem 0; }
 	.home-story-list article + article { border-top: 1px solid var(--home-line); }
@@ -164,14 +149,11 @@ const formatNumber = (value: number) => value.toLocaleString('fr-FR');
 
 	@media (max-width: 760px) {
 		.home-reading-layout { grid-template-columns: 1fr; }
-		.home-lead-story { padding-right: 0; border-right: 0; }
 		.home-story-list { padding-left: 0; border-top: 1px solid var(--home-line); }
 		.home-data-links, .home-verdict-mix { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 	}
 
 	@media (max-width: 480px) {
-		.home-primary-actions { display: grid; }
-		.home-primary-actions .button { width: 100%; }
 		.home-shortcuts { display: grid; gap: 0; }
 		.home-catalog-counts a { padding: 1rem .55rem; }
 		.home-catalog-counts strong { font-size: clamp(1.4rem, 6vw, 1.8rem); white-space: nowrap; }

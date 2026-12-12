@@ -4,6 +4,7 @@ import '@fontsource-variable/newsreader/index.css';
 import manropeLatinWghtUrl from '@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2?url';
 import newsreaderLatinWghtUrl from '@fontsource-variable/newsreader/files/newsreader-latin-wght-normal.woff2?url';
 import '../styles/global.css';
+import '../styles/navigation.css';
 import SiteSearch from '../components/SiteSearch.astro';
 import BrandMark from '../components/BrandMark.astro';
 import JourneyContextBar from '../components/JourneyContextBar.astro';
@@ -63,13 +64,15 @@ const currentYear = new Date().getFullYear();
 const catalogCount = compressors.length + tools.length;
 const isCurrent = (href: string) => currentPath.startsWith(href);
 const exploreItems = [
+	{ href: '/scanner/', label: 'Scanner la plaque', detail: 'Identifier une référence' },
+	{ href: '/calculateur/', label: 'Calculateur avancé', detail: 'Durée, pression et outils simultanés' },
 	{ href: '/compresseurs/', label: 'Compresseurs', detail: 'Débits et sources documentés' },
 	{ href: '/outils-pneumatiques/', label: 'Outils pneumatiques', detail: 'Besoins publiés par usage' },
 	{ href: '/pcp/', label: 'PCP et haute pression', detail: 'Fiches et documentation de remplissage' },
 	{ href: '/marques/', label: 'Marques', detail: 'Couverture des catalogues' },
 	{ href: '/glossaire/', label: 'Glossaire', detail: 'Définitions techniques sourcées' },
 ];
-const exploreIsCurrent = exploreItems.some((item) => isCurrent(item.href));
+const exploreIsCurrent = exploreItems.some((item) => item.href !== '/calculateur/' && isCurrent(item.href));
 const journeyContextIsRelevant = ['/scanner/', '/calculateur/', '/comparateur/'].some((path) => currentPath.startsWith(path));
 const websiteJsonLd = {
 	'@context': 'https://schema.org',
@@ -158,28 +161,33 @@ const breadcrumbJsonLd = breadcrumbs.length ? {
 		<header class="site-header" lang="fr">
 			<nav class="container nav" aria-label="Navigation principale">
 				<div class="brand-cluster">
-					<a class="brand" href="/" aria-label="CompatAir, accueil"><BrandMark /><span class="brand-name"><span class="brand-wordmark"><span>Compat</span><strong>Air</strong></span><small>Quel compresseur pour vos outils&nbsp;?</small></span></a>
-					<span class="brand-corpus"><small>Catalogue</small><strong>{catalogCount}</strong><i>réf.</i></span>
+					<a class="brand" href="/" aria-label="CompatAir, accueil"><BrandMark /><span class="brand-name"><span class="brand-wordmark"><span>Compat</span><strong>Air</strong></span></span></a>
 				</div>
 				<div class="desktop-nav">
 					<div class="nav-links nav-task-links">
-						<a class:list={['nav-cta', isCurrent('/scanner/') && 'active']} href="/scanner/" aria-current={isCurrent('/scanner/') ? 'page' : undefined}>Identifier</a>
-						<a href="/calculateur/" class:list={{ active: isCurrent('/calculateur/') }} aria-current={isCurrent('/calculateur/') ? 'page' : undefined}>Vérifier un besoin</a>
+						<a href="/#duo" data-verify-link class:list={{ active: currentPath === '/' || isCurrent('/calculateur/') }}>Vérifier</a>
+						<a href="/comparateur/" data-compare-link class:list={{ active: isCurrent('/comparateur/') }}>Comparer</a>
 						<details class:list={['nav-explorer', exploreIsCurrent && 'active']}>
 							<summary>Explorer <span aria-hidden="true">⌄</span></summary>
-							<div class="nav-explorer-panel">{exploreItems.map((item) => <a href={item.href} aria-current={isCurrent(item.href) ? 'page' : undefined}><strong>{item.label}</strong><small>{item.detail}</small></a>)}</div>
+							<div class="nav-explorer-panel"><span class="brand-corpus"><small>Catalogue</small><strong>{catalogCount}</strong><i>réf.</i></span>{exploreItems.map((item) => <a href={item.href} aria-current={isCurrent(item.href) ? 'page' : undefined}><strong>{item.label}</strong><small>{item.detail}</small></a>)}</div>
 						</details>
 						<a href="/guides/" class:list={{ active: isCurrent('/guides/') }} aria-current={isCurrent('/guides/') ? 'page' : undefined}>Guides</a>
-						<a href="/professionnels/" class:list={{ active: isCurrent('/professionnels/') }} aria-current={isCurrent('/professionnels/') ? 'page' : undefined}>Professionnels</a>
+						<a href="/professionnels/" class:list={{ active: isCurrent('/professionnels/') }} aria-current={isCurrent('/professionnels/') ? 'page' : undefined}>Espace pro</a>
 					</div>
 					<SiteSearch />
 				</div>
+				<a class="trials-link" href="/#essais" aria-label="Mes essais">
+					<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 5Q5 3 7 3H17Q19 3 19 5V21L12 16L5 21Z" stroke-linejoin="round"/></svg>
+					<span>Mes essais</span><b hidden data-trial-count></b>
+				</a>
 				<details class="mobile-menu">
 					<summary>Menu <span aria-hidden="true"></span></summary>
 					<div class="mobile-menu-panel">
 						<div class="mobile-menu-priority" aria-label="Commencer">
-							<a href="/scanner/"><strong>Identifier une référence</strong><small>MPN, EAN/GTIN ou SKU sourcé</small></a>
-							<a href="/calculateur/"><strong>Vérifier un besoin</strong><small>Outil, usage et compresseur</small></a>
+							<a href="/#duo" data-verify-link><strong>Vérifier un duo</strong><small>Un outil et un compresseur</small></a>
+							<a href="/comparateur/" data-compare-link><strong>Comparer</strong><small>Jusqu’à trois compresseurs</small></a>
+							<a href="/scanner/">Scanner la plaque</a>
+							<a href="/calculateur/">Calculateur avancé</a>
 						</div>
 						<a href="/guides/" aria-current={isCurrent('/guides/') ? 'page' : undefined}>Guides</a>
 						<a class="mobile-pro-link" href="/professionnels/" aria-current={isCurrent('/professionnels/') ? 'page' : undefined}><strong>Professionnels</strong><small>Catalogues, distribution et ateliers</small></a>
@@ -191,6 +199,7 @@ const breadcrumbJsonLd = breadcrumbs.length ? {
 				</details>
 			</nav>
 		</header>
+		<script src="../scripts/trials-nav.ts"></script>
 		{journeyContextIsRelevant && <JourneyContextBar />}
 		<main id="contenu" tabindex="-1"><slot /></main>
 		<footer class="site-footer" lang="fr" aria-label="Pied de page">

@@ -1,0 +1,52 @@
+/* Shared navigation, including catalogue and search shortcuts. */
+.site-header { color: #112f26; background: white; border-bottom: 1px solid #dce4dc; box-shadow: none; }
+.site-header .nav { width: min(1200px, 88%); min-height: 80px; gap: clamp(.85rem, 2vw, 2.2rem); }
+.site-header .brand { gap: .6rem; font-size: 1.62rem; }
+.site-header .brand-symbol { color: #11251c; filter: none; }
+.site-header .brand-wordmark { letter-spacing: -.06em; font-weight: 800; }
+.site-header .brand-wordmark > span { color: #112f26; }
+.site-header .brand-wordmark strong { color: #116447; font-weight: inherit; }
+.site-header .desktop-nav { flex: 1; justify-content: space-between; gap: 1rem; }
+.site-header .nav-links { margin-inline: auto; gap: clamp(.8rem, 1.9vw, 2.1rem); }
+.site-header .nav-links > a, .site-header .nav-explorer > summary,
+.site-header .site-search > summary { color: #112f26; padding-inline: 0; font-size: .94rem; font-weight: 700; letter-spacing: -.018em; }
+.site-header .nav-links > a:hover, .site-header .nav-links > a.active,
+.site-header .nav-explorer > summary:hover, .site-header .nav-explorer[open] > summary,
+.site-header .site-search > summary:hover { background: transparent; color: #116447; border-bottom-color: #116447; }
+.site-header .nav-links > a::after, .site-header .site-search > summary::after { display: none; }
+.site-header .nav-explorer summary span { color: #116447; }
+.site-header .brand-corpus { grid-column: 1/-1; display: flex; padding: .6rem; gap: .4rem; border: 0; align-items: baseline; }
+.site-header .brand-corpus > * { color: #116447; font-size: .86rem; }
+.site-header .site-search summary kbd { border-color: #cad9cd; color: #116447; }
+.site-header .search-panel { max-width: min(440px, 85vw); }
+.trials-link { flex: none; display: flex; align-items: center; gap: 9px; border: 1px solid #cdd9ce; border-radius: 25px; padding: 0 17px; min-height: 44px; font-size: .9rem; font-weight: 710; text-decoration: none; }
+.trials-link b { background: #112f26; color: white; border-radius: 20px; font-size: 12px; padding: 1px 6px; }
+.trials-link:hover { background: #eff7ee; border-color: #76a891; }
+.site-header :is(summary, a):focus-visible { outline: 3px solid #167454; outline-offset: 3px; }
+@media (max-width: 1200px) {
+	.site-header .nav { width: 92%; gap: 1rem; }
+	.site-header .nav-links { gap: 1rem; }
+	.site-header .nav-links > a, .site-header .nav-explorer > summary, .site-header .site-search > summary { font-size: .85rem; }
+}
+@media (max-width: 1100px) {
+	.site-header .nav { min-height: 65px; gap: 7px; }
+	.site-header .desktop-nav { display: none; }
+	.site-header .mobile-menu { display: block; }
+	.site-header .mobile-menu > summary { background: none; color: #112f26; border: 0; box-shadow: none; font-size: 0; width: 44px; min-height: 44px; display: flex; justify-content: center; gap: 0; padding: 0; }
+	.site-header .mobile-menu > summary span { width: 18px; height: 2px; margin: 0; }
+	.site-header .mobile-menu-panel { color: #112f26; max-height: calc(100dvh - 90px); overflow: auto; }
+	.trials-link { margin-left: auto; }
+}
+@media (max-width: 730px) {
+	.site-header .nav { width: calc(100% - 36px); }
+	.site-header .brand { font-size: 1.36rem; gap: .45rem; }
+	.site-header .brand-symbol { width: 37px; height: 37px; }
+	.trials-link { position: relative; border: 0; padding: 0; min-width: 44px; justify-content: center; }
+	.trials-link span { display: none; }
+	.trials-link b { position: absolute; top: 0; right: 0; line-height: 1.5; padding: 0 5px; }
+}
+.product-decision-hero .product-decision-actions .button.primary { background: #116447; color: white; border-color: #116447; border-radius: .75rem; box-shadow: none; }
+.product-decision-hero .product-decision-actions .button.primary:hover { background: #112f26; }
+
+.site-header .nav-links > a.active { box-shadow: inset 0 -3px #116447; }
+.site-header .mobile-menu > summary span::before, .site-header .mobile-menu > summary span::after { width: 100%; }

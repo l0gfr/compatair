@@ -7,10 +7,14 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 	<div class="decision-page scanner-page">
 		<section class="decision-hero scanner-action-hero" data-compatair-surface="scanner">
 			<div class="container scanner-action-grid">
-				<div class="decision-hero-copy scanner-action-copy"><p class="decision-index">01 / Identifier une référence</p><h1>Identifier un outil ou un compresseur</h1><p>Saisissez une référence fabricant, un MPN, un EAN/GTIN ou un SKU distributeur documenté. La réponse apparaît uniquement si l’identifiant correspond exactement à une fiche sourcée.</p><div class="decision-hero-points"><span>Outil ou compresseur</span><span>Réponse immédiate</span><span>Sources datées</span></div></div>
+				<div class="decision-hero-copy scanner-action-copy">
+					<h1>Quel modèle avez-vous ?</h1>
+					<p>Recopiez le numéro de la plaque ou photographiez-la. Vérifiez le numéro proposé avant de lancer la recherche.</p>
+					<a class="button" href="/#duo">Choisir par marque ou modèle →</a>
+				</div>
 				<ProductScanner />
 			</div>
 		</section>
-		<section class="section scanner-method"><div class="container decision-assurance"><header><p class="decision-index">Frontière de confiance</p><h2 class="sr-only">Utilisation du scanner</h2></header><div class="decision-assurance-grid"><article><span>01</span><h3>Traitement local</h3><p>L’image reste dans votre navigateur et n’est ni envoyée ni enregistrée.</p></article><article><span>02</span><h3>Confirmation explicite</h3><p>Vous relisez le numéro proposé avant toute recherche dans le catalogue.</p></article><article><span>03</span><h3>Correspondance exacte</h3><p>Aucune ressemblance visuelle ou textuelle approximative ne devient un résultat.</p></article><article><span>04</span><h3>Limites visibles</h3><p>Une donnée absente reste indéterminée et ne devient jamais une estimation silencieuse.</p></article></div></div></section>
+		<section class="section scanner-method"><div class="container decision-assurance"><header><h2>Comment fonctionne le scanner ?</h2></header><div class="decision-assurance-grid"><article><span>01</span><h3>Traitement local</h3><p>L’image reste dans votre navigateur et n’est ni envoyée ni enregistrée.</p></article><article><span>02</span><h3>Confirmation explicite</h3><p>Vous relisez le numéro proposé avant toute recherche dans le catalogue.</p></article><article><span>03</span><h3>Correspondance exacte</h3><p>Aucune ressemblance visuelle ou textuelle approximative ne devient un résultat.</p></article><article><span>04</span><h3>Limites visibles</h3><p>Une donnée absente reste indéterminée et ne devient jamais une estimation silencieuse.</p></article></div></div></section>
 	</div>
 </BaseLayout>

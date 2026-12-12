@@ -96,7 +96,7 @@ const productJsonLd = productOffers.length ? {
 				{ label: 'Qualité des données', value: sourceQualityLabel(compressor.confidence), detail: `Grade technique ${compressor.confidence}` },
 			]}
 			actions={[
-				{ href: `/calculateur/#compresseur=${compressor.id}`, label: 'Vérifier avec mon outil', primary: true },
+				{ href: `/#duo?compresseur=${compressor.id}`, label: 'Vérifier avec mon outil', primary: true },
 				{ href: `/comparateur/#ids=${compressor.id},${alternatives[0].id}`, label: 'Comparer ce modèle' },
 			]}
 		/>

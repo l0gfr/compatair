@@ -1,5 +1,5 @@
 ---
-type IconName = 'arrow' | 'book' | 'calculator' | 'check' | 'compass' | 'database' | 'gauge' | 'scale' | 'shield' | 'tools';
+type IconName = 'search' | 'scan' | 'diagonal' | 'tick' | 'arrow' | 'book' | 'calculator' | 'check' | 'compass' | 'database' | 'gauge' | 'scale' | 'shield' | 'tools';
 
 type Props = {
 	name: IconName;
@@ -10,6 +10,10 @@ const { name, size = 20 } = Astro.props;
 ---
 
 <svg class="ui-icon" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+	{name === 'search' && <><circle cx="10.5" cy="10.5" r="8" /><path d="m16.5 16.5 5 5" /></>}
+	{name === 'scan' && <path d="M3 8V5Q3 3 5 3H8M16 3H19Q21 3 21 5V8M21 16V19Q21 21 19 21H16M8 21H5Q3 21 3 19V16M2 12H22" />}
+	{name === 'diagonal' && <path d="M6 18 18 6M6 6H18V18" />}
+	{name === 'tick' && <path d="m5 12 4 4 10-10" />}
 	{name === 'arrow' && <><path d="M5 12h14" /><path d="m14 7 5 5-5 5" /></>}
 	{name === 'book' && <><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H11v16H6.5A2.5 2.5 0 0 0 4 21.5z" /><path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H13v16h4.5a2.5 2.5 0 0 1 2.5 2.5z" /></>}
 	{name === 'calculator' && <><rect x="5" y="2.8" width="14" height="18.4" rx="2.4" /><path d="M8 6.5h8v3H8z" /><path d="M8.2 13h.1M12 13h.1M15.8 13h.1M8.2 17h.1M12 17h.1M15.8 17h.1" /></>}
