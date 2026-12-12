@@ -118,18 +118,19 @@ const formatNumber = (value: number) => value.toLocaleString('fr-FR');
 	.home-catalog-counts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-block: 1px solid var(--home-line); }
 	.home-catalog-counts a { display: grid; min-width: 0; gap: .4rem; padding: 1.4rem 1.5rem; color: var(--home-ink); text-decoration: none; }
 	.home-catalog-counts a + a { border-left: 1px solid var(--home-line); }
-	.home-catalog-counts strong { font: 520 clamp(2rem, 3.4vw, 3rem)/1.1 "Newsreader Variable", Georgia, serif; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+	.home-catalog-counts strong { font: 520 clamp(2rem, 3.4vw, 3rem)/1.1 "Manrope Variable", Arial, sans-serif; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
 	.home-catalog-counts span { font-size: .9rem; }
 	.home-catalog-counts a:hover span { text-decoration: underline; text-underline-offset: .2em; }
 	.home-reading, .home-data { padding-block: clamp(2.5rem, 5vw, 4rem); }
 	.home-section-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1.5rem; }
+	.home-canvas :is(h2,h3) { font-family: "Manrope Variable", Arial, sans-serif; }
 	.home-section-head h2 { margin: 0; color: var(--home-ink); font-size: clamp(1.8rem, 3.3vw, 2.7rem); font-weight: 500; line-height: 1.15; }
 	.home-section-head > a { display: inline-flex; align-items: center; gap: .6rem; min-height: 44px; color: var(--brand-dark); font-size: .9rem; font-weight: 750; text-underline-offset: .2em; }
 	.home-reading-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); border-block: 1px solid var(--home-line); }
 	.home-story-list { display: grid; align-content: start; padding-left: 2rem; }
 	.home-story-list article { padding: 1.3rem 0; }
 	.home-story-list article + article { border-top: 1px solid var(--home-line); }
-	.home-story-list h3 { margin: 0; font: 530 clamp(1.2rem, 2vw, 1.5rem)/1.2 "Newsreader Variable", Georgia, serif; }
+	.home-story-list h3 { margin: 0; font: 530 clamp(1.2rem, 2vw, 1.5rem)/1.2 "Manrope Variable", Arial, sans-serif; }
 	.home-glossary-line { display: flex; gap: 1rem; align-items: center; justify-content: space-between; min-height: 44px; padding-block: 1.25rem; color: var(--brand-dark); font-size: .9rem; text-underline-offset: .2em; }
 	.home-data { border-top: 1px solid var(--home-line); background: #f9f7f1; }
 	.home-data-intro { max-width: 50rem; margin: 0 0 1.25rem; color: #455c51; }

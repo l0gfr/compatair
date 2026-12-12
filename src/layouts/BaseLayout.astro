@@ -2,7 +2,8 @@
 import '@fontsource-variable/manrope/index.css';
 import '@fontsource-variable/newsreader/index.css';
 import manropeLatinWghtUrl from '@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2?url';
-import newsreaderLatinWghtUrl from '@fontsource-variable/newsreader/files/newsreader-latin-wght-normal.woff2?url';
+import newsreaderTitleUrl from '../fonts/newsreader-latin-500-italic.woff2?url';
+import newsreaderNormalUrl from '@fontsource-variable/newsreader/files/newsreader-latin-wght-normal.woff2?url';
 import '../styles/global.css';
 import '../styles/navigation.css';
 import SiteSearch from '../components/SiteSearch.astro';
@@ -59,6 +60,7 @@ const alternateLinks = alternates.length
 	];
 const socialImage = new URL(imagePath ?? `/social/${socialCardKey(canonical.pathname)}.png`, Astro.site);
 const currentPath = Astro.url.pathname;
+const newsreaderLatinWghtUrl = currentPath === '/' ? newsreaderTitleUrl : newsreaderNormalUrl;
 const excludeFromIndex = noindex || !isIndexablePath(currentPath);
 const currentYear = new Date().getFullYear();
 const catalogCount = compressors.length + tools.length;

@@ -1,10 +1,19 @@
+/* Newsreader Latin from @fontsource-variable/newsreader, pinned to the single
+   weight used by these titles (fonttools varLib.instancer wght=500). */
+@font-face {
+	font-family: "Newsreader Title";
+	font-style: italic;
+	font-weight: 500;
+	font-display: swap;
+	src: url("../fonts/newsreader-latin-500-italic.woff2") format("woff2");
+}
 .quick-check {
 	--ink: #112f26;
 	--muted: #51655c;
 	--green: #116447;
 	--lime: #d3f25c;
 	--line: #dce4dc;
-	--serif: "Newsreader Variable", Georgia, serif;
+	--serif: "Newsreader Title", Georgia, serif;
 	--sans: "Manrope Variable", Arial, sans-serif;
 	background: #fff;
 	color: var(--ink);

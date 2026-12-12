@@ -1,5 +1,4 @@
 ---
-import '@fontsource-variable/newsreader/wght-italic.css';
 import '../styles/quick-check.css';
 import { compressors, tools } from '../data/catalog';
 import { evaluateCompatibility } from '../domain/compatibility';
@@ -40,9 +39,9 @@ const demo = `/#resultat?outil=${sander.id}&compresseur=${machine.id}&exemple=1`
 				<div class="hero-art">
 					<span class="grid-art"></span><span class="orbit outer"></span><span class="orbit"></span><span class="disc"></span>
 					<span class="crosshair t1"></span><span class="crosshair t2"></span><span class="crosshair t3"></span>
-					<img class="hero-machine product" src={machine.image.src} alt={machine.image.alt} {...productImageDimensions(machine.image.src)} fetchpriority="high" />
+					<img class="hero-machine product" src={machine.image.src} alt={machine.image.alt} {...productImageDimensions(machine.image.src)} loading="lazy" />
 					<span class="tool-shadow"></span>
-					<img class="hero-tool product" src={sander.image.src} alt={sander.image.alt} {...productImageDimensions(sander.image.src)} />
+					<img class="hero-tool product" src={sander.image.src} alt={sander.image.alt} {...productImageDimensions(sander.image.src)} loading="lazy" />
 					<a class="ex-card" href={demo}>
 						<span class="excheck"><UiIcon name={continuous ? 'tick' : 'calculator'} size={22} /></span>
 						<span><small>Exemple avec cette ponceuse</small><strong>{continuous ? 'Oui, en continu' : 'Voir le résultat'}</strong></span>
@@ -60,7 +59,7 @@ const demo = `/#resultat?outil=${sander.id}&compresseur=${machine.id}&exemple=1`
 				{tiles.map((activity, index) => (
 					<a class={`tile tile${index}`} href={`/#choisir?type=tool&activite=${activity.key}`}>
 						<span class="tile-title">{activity.title}</span><small>{activity.label}</small>
-						<img class="product" src={activity.image.src} {...productImageDimensions(activity.image.src)} alt="" decoding="async" />
+						<img class="product" src={activity.image.src} {...productImageDimensions(activity.image.src)} alt="" loading="lazy" decoding="async" fetchpriority="low" />
 						<span class="tile-arrow"><UiIcon name="diagonal" size={18}/></span>
 					</a>
 				))}
@@ -68,8 +67,36 @@ const demo = `/#resultat?outil=${sander.id}&compresseur=${machine.id}&exemple=1`
 		</section>
 		<noscript><p class="wrap">La vérification interactive nécessite JavaScript. Consultez les <a href="/outils-pneumatiques/">outils</a> et les <a href="/compresseurs/">compresseurs</a> pour lire les résultats déjà calculés.</p></noscript>
 	</div>
+	<p class="wrap" data-load-error role="alert" hidden>La vérification n’a pas pu démarrer. <a href="/recherche/">Rechercher dans le catalogue</a></p>
 	<div class="wrap inner" data-screen hidden></div>
 	<div class="sr-only" data-announce role="status"></div>
 </div>
 
-<script src="../scripts/quick-check.ts"></script>
+<script>
+	const field = document.querySelector<HTMLInputElement>('#find-model')!;
+	const fallback = document.querySelector<HTMLElement>('[data-load-error]')!;
+	const bootstrap = new AbortController();
+	const options = { signal: bootstrap.signal };
+	let pending = false;
+	async function loadCheck() {
+		if (pending) return;
+		pending = true;
+		try {
+			await import('../scripts/quick-check');
+			bootstrap.abort();
+			fallback.hidden = true;
+		} catch {
+			pending = false;
+			fallback.hidden = false;
+		}
+	}
+	field.addEventListener('focus', loadCheck, options);
+	field.addEventListener('input', loadCheck, options);
+	field.form!.addEventListener('submit', event => {
+		event.preventDefault();
+		if (!field.value.trim()) location.hash = 'duo';
+		void loadCheck();
+	}, options);
+	window.addEventListener('hashchange', loadCheck, options);
+	if (location.hash || field.value || document.activeElement === field) void loadCheck();
+</script>

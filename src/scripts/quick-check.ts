@@ -227,6 +227,7 @@ async function trials(abort: AbortSignal) {
 function validId(id: string) { return /^[a-z0-9-]{1,160}$/.test(id); }
 
 async function navigate() {
+	const initial = !current;
 	current?.abort();
 	current = new AbortController();
 	const abort = current.signal;
@@ -240,8 +241,11 @@ async function navigate() {
 	document.querySelectorAll('[data-verify-link]').forEach(a => a.classList.toggle('active', route !== 'comparer' && route !== 'essais'));
 	document.querySelectorAll('[data-compare-link]').forEach(a => a.classList.toggle('active', route === 'comparer'));
 	if (!active) {
-		if (!location.hash) start.querySelector('input')!.value = '';
-		attachSearch(start.querySelector('form')!, start.querySelector('#quick-matches')!, { signal: abort, announce, destination: homeDestination });
+		const input = start.querySelector('input')!;
+		if (!initial && !location.hash) input.value = '';
+		const search = attachSearch(start.querySelector('form')!, start.querySelector('#quick-matches')!, { signal: abort, announce, destination: homeDestination });
+		// A model may already have been typed while the search module was loading.
+		if (initial && input.value.trim().length >= 2) search();
 		return;
 	}
 	window.scrollTo({ top: 0, behavior: 'instant' });
